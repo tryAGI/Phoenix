@@ -2326,15 +2326,23 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetSpansSort? Type572 { get; set; }
+        public global::Phoenix.SpanSearchSort? Type572 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetSpansOrder? Type573 { get; set; }
+        public global::Phoenix.SpanSearchOrder? Type573 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListProjectSessionsOrder? Type574 { get; set; }
+        public global::Phoenix.GetSpansSort? Type574 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Phoenix.GetSpansOrder? Type575 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Phoenix.ListProjectSessionsOrder? Type576 { get; set; }
 
         /// <summary>
         ///

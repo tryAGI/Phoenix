@@ -71,6 +71,8 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpansResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<string, int?>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<string, int?>), TypeInfoPropertyName = "AnyOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanSearchSort), TypeInfoPropertyName = "SpanSearchSort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanSearchOrder), TypeInfoPropertyName = "SpanSearchOrder2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetSpansSort), TypeInfoPropertyName = "GetSpansSort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetSpansOrder), TypeInfoPropertyName = "GetSpansOrder2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
@@ -87,6 +89,8 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanAnnotationDataAnnotatorKind?), TypeInfoPropertyName = "NullableSpanAnnotationDataAnnotatorKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanDocumentAnnotationDataAnnotatorKind?), TypeInfoPropertyName = "NullableSpanDocumentAnnotationDataAnnotatorKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<string, int?>?), TypeInfoPropertyName = "NullableAnyOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanSearchSort?), TypeInfoPropertyName = "NullableSpanSearchSort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanSearchOrder?), TypeInfoPropertyName = "NullableSpanSearchOrder2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetSpansSort?), TypeInfoPropertyName = "NullableGetSpansSort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetSpansOrder?), TypeInfoPropertyName = "NullableGetSpansOrder2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.SpanDocumentAnnotationData>))]
@@ -197,6 +201,14 @@ namespace Phoenix
 
                     || typeToConvert == typeof(global::Phoenix.SpanDocumentAnnotationDataAnnotatorKind?)
 
+                    || typeToConvert == typeof(global::Phoenix.SpanSearchSort)
+
+                    || typeToConvert == typeof(global::Phoenix.SpanSearchSort?)
+
+                    || typeToConvert == typeof(global::Phoenix.SpanSearchOrder)
+
+                    || typeToConvert == typeof(global::Phoenix.SpanSearchOrder?)
+
                     || typeToConvert == typeof(global::Phoenix.GetSpansSort)
 
                     || typeToConvert == typeof(global::Phoenix.GetSpansSort?)
@@ -248,6 +260,26 @@ namespace Phoenix
                 if (typeToConvert == typeof(global::Phoenix.SpanDocumentAnnotationDataAnnotatorKind?))
                 {
                     return new global::Phoenix.JsonConverters.SpanDocumentAnnotationDataAnnotatorKindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SpanSearchSort))
+                {
+                    return new global::Phoenix.JsonConverters.SpanSearchSortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SpanSearchSort?))
+                {
+                    return new global::Phoenix.JsonConverters.SpanSearchSortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SpanSearchOrder))
+                {
+                    return new global::Phoenix.JsonConverters.SpanSearchOrderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SpanSearchOrder?))
+                {
+                    return new global::Phoenix.JsonConverters.SpanSearchOrderNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Phoenix.GetSpansSort))

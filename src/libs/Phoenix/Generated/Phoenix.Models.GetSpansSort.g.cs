@@ -4,7 +4,7 @@
 namespace Phoenix
 {
     /// <summary>
-    /// Sort field. 'id' orders by insertion; 'start_time' orders by when the span started, breaking ties by id.<br/>
+    /// Sort field. 'id' orders by insertion; every other field breaks ties by id.<br/>
     /// Default Value: id
     /// </summary>
     public enum GetSpansSort
@@ -12,11 +12,31 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
+        CumulativeLlmTokenCountTotal,
+        /// <summary>
+        ///
+        /// </summary>
+        EndTime,
+        /// <summary>
+        ///
+        /// </summary>
         Id,
         /// <summary>
         ///
         /// </summary>
+        LatencyMs,
+        /// <summary>
+        ///
+        /// </summary>
+        Name,
+        /// <summary>
+        ///
+        /// </summary>
         StartTime,
+        /// <summary>
+        ///
+        /// </summary>
+        StatusCode,
     }
 
     /// <summary>
@@ -31,8 +51,13 @@ namespace Phoenix
         {
             return value switch
             {
+                GetSpansSort.CumulativeLlmTokenCountTotal => "cumulative_llm_token_count_total",
+                GetSpansSort.EndTime => "end_time",
                 GetSpansSort.Id => "id",
+                GetSpansSort.LatencyMs => "latency_ms",
+                GetSpansSort.Name => "name",
                 GetSpansSort.StartTime => "start_time",
+                GetSpansSort.StatusCode => "status_code",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -43,8 +68,13 @@ namespace Phoenix
         {
             return value switch
             {
+                "cumulative_llm_token_count_total" => GetSpansSort.CumulativeLlmTokenCountTotal,
+                "end_time" => GetSpansSort.EndTime,
                 "id" => GetSpansSort.Id,
+                "latency_ms" => GetSpansSort.LatencyMs,
+                "name" => GetSpansSort.Name,
                 "start_time" => GetSpansSort.StartTime,
+                "status_code" => GetSpansSort.StatusCode,
                 _ => null,
             };
         }

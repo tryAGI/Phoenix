@@ -629,6 +629,8 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DeleteSessionAnnotationsAnnotatorKind), TypeInfoPropertyName = "DeleteSessionAnnotationsAnnotatorKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ListProjectTracesSort), TypeInfoPropertyName = "ListProjectTracesSort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ListProjectTracesOrder), TypeInfoPropertyName = "ListProjectTracesOrder2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanSearchSort), TypeInfoPropertyName = "SpanSearchSort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanSearchOrder), TypeInfoPropertyName = "SpanSearchOrder2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetSpansSort), TypeInfoPropertyName = "GetSpansSort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetSpansOrder), TypeInfoPropertyName = "GetSpansOrder2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ListProjectSessionsOrder), TypeInfoPropertyName = "ListProjectSessionsOrder2")]
@@ -762,6 +764,8 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DeleteSessionAnnotationsAnnotatorKind?), TypeInfoPropertyName = "NullableDeleteSessionAnnotationsAnnotatorKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ListProjectTracesSort?), TypeInfoPropertyName = "NullableListProjectTracesSort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ListProjectTracesOrder?), TypeInfoPropertyName = "NullableListProjectTracesOrder2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanSearchSort?), TypeInfoPropertyName = "NullableSpanSearchSort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanSearchOrder?), TypeInfoPropertyName = "NullableSpanSearchOrder2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetSpansSort?), TypeInfoPropertyName = "NullableGetSpansSort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetSpansOrder?), TypeInfoPropertyName = "NullableGetSpansOrder2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ListProjectSessionsOrder?), TypeInfoPropertyName = "NullableListProjectSessionsOrder2")]
@@ -1316,6 +1320,14 @@ namespace Phoenix
                     || typeToConvert == typeof(global::Phoenix.ListProjectTracesOrder)
 
                     || typeToConvert == typeof(global::Phoenix.ListProjectTracesOrder?)
+
+                    || typeToConvert == typeof(global::Phoenix.SpanSearchSort)
+
+                    || typeToConvert == typeof(global::Phoenix.SpanSearchSort?)
+
+                    || typeToConvert == typeof(global::Phoenix.SpanSearchOrder)
+
+                    || typeToConvert == typeof(global::Phoenix.SpanSearchOrder?)
 
                     || typeToConvert == typeof(global::Phoenix.GetSpansSort)
 
@@ -2232,6 +2244,26 @@ namespace Phoenix
                 if (typeToConvert == typeof(global::Phoenix.ListProjectTracesOrder?))
                 {
                     return new global::Phoenix.JsonConverters.ListProjectTracesOrderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SpanSearchSort))
+                {
+                    return new global::Phoenix.JsonConverters.SpanSearchSortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SpanSearchSort?))
+                {
+                    return new global::Phoenix.JsonConverters.SpanSearchSortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SpanSearchOrder))
+                {
+                    return new global::Phoenix.JsonConverters.SpanSearchOrderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SpanSearchOrder?))
+                {
+                    return new global::Phoenix.JsonConverters.SpanSearchOrderNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Phoenix.GetSpansSort))
