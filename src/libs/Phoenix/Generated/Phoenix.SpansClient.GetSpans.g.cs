@@ -82,7 +82,7 @@ namespace Phoenix
         /// Default Value: 100
         /// </param>
         /// <param name="sort">
-        /// Sort field. 'id' orders by insertion; 'start_time' orders by when the span started, breaking ties by id.<br/>
+        /// Sort field. 'id' orders by insertion; every other field breaks ties by id.<br/>
         /// Default Value: id
         /// </param>
         /// <param name="order">
@@ -173,7 +173,7 @@ namespace Phoenix
         /// Default Value: 100
         /// </param>
         /// <param name="sort">
-        /// Sort field. 'id' orders by insertion; 'start_time' orders by when the span started, breaking ties by id.<br/>
+        /// Sort field. 'id' orders by insertion; every other field breaks ties by id.<br/>
         /// Default Value: id
         /// </param>
         /// <param name="order">
