@@ -610,23 +610,23 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.CreatePromptResponseBody? Type143 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.PromptVersionTagData>? Type143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersion? Type144 { get; set; }
+        public global::Phoenix.PromptVersionTagData? Type144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.CreatePromptVersionRequestBody? Type145 { get; set; }
+        public global::Phoenix.CreatePromptResponseBody? Type145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.PromptVersionTagData>? Type146 { get; set; }
+        public global::Phoenix.PromptVersion? Type146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionTagData? Type147 { get; set; }
+        public global::Phoenix.CreatePromptVersionRequestBody? Type147 { get; set; }
         /// <summary>
         ///
         /// </summary>
