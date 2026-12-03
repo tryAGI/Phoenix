@@ -513,12 +513,14 @@ namespace Phoenix
         /// </summary>
         /// <param name="prompt"></param>
         /// <param name="version"></param>
+        /// <param name="tags"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
         public async global::System.Threading.Tasks.Task<global::Phoenix.CreatePromptResponseBody> PostPromptVersionAsync(
             global::Phoenix.PromptData prompt,
             global::Phoenix.PromptVersionData version,
+            global::System.Collections.Generic.IList<global::Phoenix.PromptVersionTagData>? tags = default,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -526,6 +528,7 @@ namespace Phoenix
             {
                 Prompt = prompt,
                 Version = version,
+                Tags = tags,
             };
 
             return await PostPromptVersionAsync(
