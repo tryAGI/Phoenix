@@ -6,7 +6,7 @@ namespace Phoenix
     {
         /// <summary>
         /// Delete traces from a project<br/>
-        /// Delete traces from a project without deleting the project or its configuration. Only traces whose start time is within the required `[start_time, end_time)` interval are deleted. Associated spans are cascade deleted, and project sessions left with no remaining traces are also deleted. Naive datetimes are interpreted as UTC.
+        /// Delete traces from a project without deleting the project or its configuration. Only traces whose start time is within the required `[start_time, end_time)` interval are deleted. Associated spans are cascade deleted, and project sessions left with no remaining traces are also deleted. Naive datetimes are interpreted as UTC. Traces are deleted in batches, each committed on its own. Returns 409 when some traces stay in use by another operation; part of the clear may already be done, and the same request can be run again to finish it.
         /// </summary>
         /// <param name="projectIdentifier">
         /// The project identifier: either project ID or project name.
@@ -28,7 +28,7 @@ namespace Phoenix
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Delete traces from a project<br/>
-        /// Delete traces from a project without deleting the project or its configuration. Only traces whose start time is within the required `[start_time, end_time)` interval are deleted. Associated spans are cascade deleted, and project sessions left with no remaining traces are also deleted. Naive datetimes are interpreted as UTC.
+        /// Delete traces from a project without deleting the project or its configuration. Only traces whose start time is within the required `[start_time, end_time)` interval are deleted. Associated spans are cascade deleted, and project sessions left with no remaining traces are also deleted. Naive datetimes are interpreted as UTC. Traces are deleted in batches, each committed on its own. Returns 409 when some traces stay in use by another operation; part of the clear may already be done, and the same request can be run again to finish it.
         /// </summary>
         /// <param name="projectIdentifier">
         /// The project identifier: either project ID or project name.

@@ -26,12 +26,22 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.CustomModelProvider>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetModelProvidersResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.BuiltInModelProvider>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.HTTPValidationError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.ValidationError>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ValidationError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<string, int?>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<string, int?>), TypeInfoPropertyName = "AnyOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetModelProvidersModelType), TypeInfoPropertyName = "GetModelProvidersModelType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ModelProvider?), TypeInfoPropertyName = "NullableModelProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderSdk?), TypeInfoPropertyName = "NullableCustomModelProviderSdk2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<string, int?>?), TypeInfoPropertyName = "NullableAnyOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetModelProvidersModelType?), TypeInfoPropertyName = "NullableGetModelProvidersModelType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.CustomModelProvider>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.BuiltInModelProvider>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.ValidationError>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<string, int?>>))]
     internal sealed partial class ModelProvidersSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -115,7 +125,11 @@ namespace Phoenix
 
                     || typeToConvert == typeof(global::Phoenix.ModelProvider)
 
-                    || typeToConvert == typeof(global::Phoenix.ModelProvider?);
+                    || typeToConvert == typeof(global::Phoenix.ModelProvider?)
+
+                    || typeToConvert == typeof(global::Phoenix.GetModelProvidersModelType)
+
+                    || typeToConvert == typeof(global::Phoenix.GetModelProvidersModelType?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -140,6 +154,16 @@ namespace Phoenix
                 if (typeToConvert == typeof(global::Phoenix.ModelProvider?))
                 {
                     return new global::Phoenix.JsonConverters.ModelProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.GetModelProvidersModelType))
+                {
+                    return new global::Phoenix.JsonConverters.GetModelProvidersModelTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.GetModelProvidersModelType?))
+                {
+                    return new global::Phoenix.JsonConverters.GetModelProvidersModelTypeNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }

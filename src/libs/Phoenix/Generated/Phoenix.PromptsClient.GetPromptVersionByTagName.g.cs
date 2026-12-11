@@ -348,19 +348,19 @@ namespace Phoenix
                             {
                                 string? __content_403 = null;
                                 global::System.Exception? __exception_403 = null;
-                                string? __value_403 = null;
+                                global::Phoenix.ProblemDetail? __value_403 = null;
                                 try
                                 {
                                     if (__effectiveReadResponseAsString)
                                     {
                                         __content_403 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
-                                        __value_403 = __content_403 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_403, typeof(string), JsonSerializerContext);
+                                        __value_403 = __content_403 is not { Length: > 0 } ? null : global::Phoenix.ProblemDetail.FromJson(__content_403, JsonSerializerContext);
                                     }
                                     else
                                     {
                                         __content_403 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
 
-                                        __value_403 = __content_403 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_403, typeof(string), JsonSerializerContext);
+                                        __value_403 = __content_403 is not { Length: > 0 } ? null : global::Phoenix.ProblemDetail.FromJson(__content_403, JsonSerializerContext);
                                     }
                                 }
                                 catch (global::System.Exception __ex)
@@ -369,7 +369,7 @@ namespace Phoenix
                                 }
 
 
-                                throw global::Phoenix.ApiException<string>.Create(
+                                throw global::Phoenix.ApiException<global::Phoenix.ProblemDetail>.Create(
                                     statusCode: __response.StatusCode,
                                     message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_403,
@@ -385,19 +385,19 @@ namespace Phoenix
                             {
                                 string? __content_404 = null;
                                 global::System.Exception? __exception_404 = null;
-                                string? __value_404 = null;
+                                global::Phoenix.ProblemDetail? __value_404 = null;
                                 try
                                 {
                                     if (__effectiveReadResponseAsString)
                                     {
                                         __content_404 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
-                                        __value_404 = __content_404 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_404, typeof(string), JsonSerializerContext);
+                                        __value_404 = __content_404 is not { Length: > 0 } ? null : global::Phoenix.ProblemDetail.FromJson(__content_404, JsonSerializerContext);
                                     }
                                     else
                                     {
                                         __content_404 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
 
-                                        __value_404 = __content_404 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_404, typeof(string), JsonSerializerContext);
+                                        __value_404 = __content_404 is not { Length: > 0 } ? null : global::Phoenix.ProblemDetail.FromJson(__content_404, JsonSerializerContext);
                                     }
                                 }
                                 catch (global::System.Exception __ex)
@@ -406,7 +406,7 @@ namespace Phoenix
                                 }
 
 
-                                throw global::Phoenix.ApiException<string>.Create(
+                                throw global::Phoenix.ApiException<global::Phoenix.ProblemDetail>.Create(
                                     statusCode: __response.StatusCode,
                                     message: __content_404 is { Length: > 0 } ? __content_404 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_404,
@@ -422,19 +422,19 @@ namespace Phoenix
                             {
                                 string? __content_422 = null;
                                 global::System.Exception? __exception_422 = null;
-                                string? __value_422 = null;
+                                global::Phoenix.ProblemDetail? __value_422 = null;
                                 try
                                 {
                                     if (__effectiveReadResponseAsString)
                                     {
                                         __content_422 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
-                                        __value_422 = __content_422 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_422, typeof(string), JsonSerializerContext);
+                                        __value_422 = __content_422 is not { Length: > 0 } ? null : global::Phoenix.ProblemDetail.FromJson(__content_422, JsonSerializerContext);
                                     }
                                     else
                                     {
                                         __content_422 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
 
-                                        __value_422 = __content_422 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_422, typeof(string), JsonSerializerContext);
+                                        __value_422 = __content_422 is not { Length: > 0 } ? null : global::Phoenix.ProblemDetail.FromJson(__content_422, JsonSerializerContext);
                                     }
                                 }
                                 catch (global::System.Exception __ex)
@@ -443,7 +443,7 @@ namespace Phoenix
                                 }
 
 
-                                throw global::Phoenix.ApiException<string>.Create(
+                                throw global::Phoenix.ApiException<global::Phoenix.ProblemDetail>.Create(
                                     statusCode: __response.StatusCode,
                                     message: __content_422 is { Length: > 0 } ? __content_422 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_422,

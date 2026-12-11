@@ -6,7 +6,7 @@ namespace Phoenix
     {
         /// <summary>
         /// Add tag to prompt version<br/>
-        /// Add a new tag to a specific prompt version. Tags help identify and categorize different versions of a prompt.
+        /// Point a tag at a prompt version. Tag names are unique within a prompt: if the version's prompt already has a tag of this name, it moves to this version. Returns 201 with the tag when it was created, or 200 when an existing tag moved.
         /// </summary>
         /// <param name="promptVersionId">
         /// The ID of the prompt version.
@@ -15,7 +15,7 @@ namespace Phoenix
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Phoenix.ApiException"></exception>
-        global::System.Threading.Tasks.Task CreatePromptVersionTagAsync(
+        global::System.Threading.Tasks.Task<global::Phoenix.CreatePromptVersionTagResponseBody> CreatePromptVersionTagAsync(
             string promptVersionId,
 
             global::Phoenix.PromptVersionTagData request,
@@ -23,7 +23,7 @@ namespace Phoenix
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Add tag to prompt version<br/>
-        /// Add a new tag to a specific prompt version. Tags help identify and categorize different versions of a prompt.
+        /// Point a tag at a prompt version. Tag names are unique within a prompt: if the version's prompt already has a tag of this name, it moves to this version. Returns 201 with the tag when it was created, or 200 when an existing tag moved.
         /// </summary>
         /// <param name="promptVersionId">
         /// The ID of the prompt version.
@@ -32,7 +32,7 @@ namespace Phoenix
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Phoenix.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::Phoenix.AutoSDKHttpResponse> CreatePromptVersionTagAsResponseAsync(
+        global::System.Threading.Tasks.Task<global::Phoenix.AutoSDKHttpResponse<global::Phoenix.CreatePromptVersionTagResponseBody>> CreatePromptVersionTagAsResponseAsync(
             string promptVersionId,
 
             global::Phoenix.PromptVersionTagData request,
@@ -40,7 +40,7 @@ namespace Phoenix
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Add tag to prompt version<br/>
-        /// Add a new tag to a specific prompt version. Tags help identify and categorize different versions of a prompt.
+        /// Point a tag at a prompt version. Tag names are unique within a prompt: if the version's prompt already has a tag of this name, it moves to this version. Returns 201 with the tag when it was created, or 200 when an existing tag moved.
         /// </summary>
         /// <param name="promptVersionId">
         /// The ID of the prompt version.
@@ -50,7 +50,7 @@ namespace Phoenix
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
-        global::System.Threading.Tasks.Task CreatePromptVersionTagAsync(
+        global::System.Threading.Tasks.Task<global::Phoenix.CreatePromptVersionTagResponseBody> CreatePromptVersionTagAsync(
             string promptVersionId,
             string name,
             string? description = default,

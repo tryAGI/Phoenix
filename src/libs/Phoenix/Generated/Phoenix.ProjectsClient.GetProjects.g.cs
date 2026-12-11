@@ -31,6 +31,7 @@ namespace Phoenix
             ref int? limit,
             ref bool? includeExperimentProjects,
             ref bool? includeDatasetEvaluatorProjects,
+            ref bool? includeProjectEvaluatorTraceProjects,
             ref string? nameContains);
         partial void PrepareGetProjectsRequest(
             global::System.Net.Http.HttpClient httpClient,
@@ -39,6 +40,7 @@ namespace Phoenix
             int? limit,
             bool? includeExperimentProjects,
             bool? includeDatasetEvaluatorProjects,
+            bool? includeProjectEvaluatorTraceProjects,
             string? nameContains);
         partial void ProcessGetProjectsResponse(
             global::System.Net.Http.HttpClient httpClient,
@@ -68,6 +70,10 @@ namespace Phoenix
         /// Include dataset evaluator projects in the response. Dataset evaluator projects are created when running experiments with persisted evaluators.<br/>
         /// Default Value: false
         /// </param>
+        /// <param name="includeProjectEvaluatorTraceProjects">
+        /// Include project evaluator trace projects in the response. These projects hold the execution traces of online evaluators and are created with each evaluator.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="nameContains">
         /// Return only projects whose name contains this substring (case-insensitive).
         /// </param>
@@ -79,6 +85,7 @@ namespace Phoenix
             int? limit = default,
             bool? includeExperimentProjects = default,
             bool? includeDatasetEvaluatorProjects = default,
+            bool? includeProjectEvaluatorTraceProjects = default,
             string? nameContains = default,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -88,6 +95,7 @@ namespace Phoenix
                 limit: limit,
                 includeExperimentProjects: includeExperimentProjects,
                 includeDatasetEvaluatorProjects: includeDatasetEvaluatorProjects,
+                includeProjectEvaluatorTraceProjects: includeProjectEvaluatorTraceProjects,
                 nameContains: nameContains,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
@@ -114,6 +122,10 @@ namespace Phoenix
         /// Include dataset evaluator projects in the response. Dataset evaluator projects are created when running experiments with persisted evaluators.<br/>
         /// Default Value: false
         /// </param>
+        /// <param name="includeProjectEvaluatorTraceProjects">
+        /// Include project evaluator trace projects in the response. These projects hold the execution traces of online evaluators and are created with each evaluator.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="nameContains">
         /// Return only projects whose name contains this substring (case-insensitive).
         /// </param>
@@ -125,6 +137,7 @@ namespace Phoenix
             int? limit = default,
             bool? includeExperimentProjects = default,
             bool? includeDatasetEvaluatorProjects = default,
+            bool? includeProjectEvaluatorTraceProjects = default,
             string? nameContains = default,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -137,6 +150,7 @@ namespace Phoenix
                 limit: ref limit,
                 includeExperimentProjects: ref includeExperimentProjects,
                 includeDatasetEvaluatorProjects: ref includeDatasetEvaluatorProjects,
+                includeProjectEvaluatorTraceProjects: ref includeProjectEvaluatorTraceProjects,
                 nameContains: ref nameContains);
 
 
@@ -170,6 +184,7 @@ namespace Phoenix
                                 .AddOptionalParameter("limit", limit?.ToString())
                                 .AddOptionalParameter("include_experiment_projects", includeExperimentProjects?.ToString().ToLowerInvariant())
                                 .AddOptionalParameter("include_dataset_evaluator_projects", includeDatasetEvaluatorProjects?.ToString().ToLowerInvariant())
+                                .AddOptionalParameter("include_project_evaluator_trace_projects", includeProjectEvaluatorTraceProjects?.ToString().ToLowerInvariant())
                                 .AddOptionalParameter("name_contains", nameContains)
                                 ;
                             var __path = __pathBuilder.ToString();
@@ -216,6 +231,7 @@ namespace Phoenix
                     limit: limit,
                     includeExperimentProjects: includeExperimentProjects,
                     includeDatasetEvaluatorProjects: includeDatasetEvaluatorProjects,
+                    includeProjectEvaluatorTraceProjects: includeProjectEvaluatorTraceProjects,
                     nameContains: nameContains);
 
                 return __httpRequest;

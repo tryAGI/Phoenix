@@ -4,7 +4,7 @@
 namespace Phoenix
 {
     /// <summary>
-    ///
+    /// Prompt content shared by prompt and evaluator APIs.
     /// </summary>
     public sealed partial class PromptVersionData
     {
@@ -80,6 +80,12 @@ namespace Phoenix
         public global::Phoenix.ResponseFormatVariant12? ResponseFormat { get; set; }
 
         /// <summary>
+        /// GlobalID of a custom model provider for this version, or null for the built-in provider. The provider's SDK must be compatible with model_provider.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("custom_provider_id")]
+        public string? CustomProviderId { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -100,6 +106,9 @@ namespace Phoenix
         /// </param>
         /// <param name="tools"></param>
         /// <param name="responseFormat"></param>
+        /// <param name="customProviderId">
+        /// GlobalID of a custom model provider for this version, or null for the built-in provider. The provider's SDK must be compatible with model_provider.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -113,7 +122,8 @@ namespace Phoenix
             string? description,
             object? metadata,
             global::Phoenix.PromptTools? tools,
-            global::Phoenix.ResponseFormatVariant12? responseFormat)
+            global::Phoenix.ResponseFormatVariant12? responseFormat,
+            string? customProviderId)
         {
             this.Description = description;
             this.Metadata = metadata;
@@ -125,6 +135,7 @@ namespace Phoenix
             this.InvocationParameters = invocationParameters;
             this.Tools = tools;
             this.ResponseFormat = responseFormat;
+            this.CustomProviderId = customProviderId;
         }
 
         /// <summary>

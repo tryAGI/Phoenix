@@ -28,6 +28,10 @@ namespace Phoenix
         ///
         /// </summary>
         Openai,
+        /// <summary>
+        ///
+        /// </summary>
+        Typesafe,
     }
 
     /// <summary>
@@ -47,6 +51,7 @@ namespace Phoenix
                 CustomModelProviderSdk.AzureOpenai => "azure_openai",
                 CustomModelProviderSdk.GoogleGenai => "google_genai",
                 CustomModelProviderSdk.Openai => "openai",
+                CustomModelProviderSdk.Typesafe => "typesafe",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -62,6 +67,7 @@ namespace Phoenix
                 "azure_openai" => CustomModelProviderSdk.AzureOpenai,
                 "google_genai" => CustomModelProviderSdk.GoogleGenai,
                 "openai" => CustomModelProviderSdk.Openai,
+                "typesafe" => CustomModelProviderSdk.Typesafe,
                 _ => null,
             };
         }

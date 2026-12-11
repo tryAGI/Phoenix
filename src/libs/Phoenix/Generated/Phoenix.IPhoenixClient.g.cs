@@ -78,6 +78,16 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
+        public DecisionsClient Decisions { get; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public EvaluatorsClient Evaluators { get; }
+
+        /// <summary>
+        ///
+        /// </summary>
         public ExperimentsClient Experiments { get; }
 
         /// <summary>
@@ -94,6 +104,11 @@ namespace Phoenix
         ///
         /// </summary>
         public PromptsClient Prompts { get; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public SandboxConfigsClient SandboxConfigs { get; }
 
         /// <summary>
         ///

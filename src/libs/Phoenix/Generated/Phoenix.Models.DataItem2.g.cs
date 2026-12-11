@@ -12,220 +12,284 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetAnnotationConfigsResponseBodyDataItemDiscriminatorType? Type { get; }
+        public global::Phoenix.EvaluatorDefinitionsResponseBodyDataItemDiscriminatorType? Type { get; }
 
         /// <summary>
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        public global::Phoenix.CategoricalAnnotationConfig? Categorical { get; init; }
+        public global::Phoenix.CodeEvaluatorDefinition? Code { get; init; }
 #else
-        public global::Phoenix.CategoricalAnnotationConfig? Categorical { get; }
+        public global::Phoenix.CodeEvaluatorDefinition? Code { get; }
 #endif
 
         /// <summary>
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(Categorical))]
+        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(Code))]
 #endif
-        public bool IsCategorical => Categorical != null;
+        public bool IsCode => Code != null;
 
         /// <summary>
         ///
         /// </summary>
-        public bool TryPickCategorical(
+        public bool TryPickCode(
 #if NET6_0_OR_GREATER
             [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
 #endif
-            out global::Phoenix.CategoricalAnnotationConfig? value)
+            out global::Phoenix.CodeEvaluatorDefinition? value)
         {
-            value = Categorical;
-            return IsCategorical;
+            value = Code;
+            return IsCode;
         }
 
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.CategoricalAnnotationConfig PickCategorical() => Categorical is { } value
+        public global::Phoenix.CodeEvaluatorDefinition PickCode() => Code is { } value
             ? value
-            : throw new global::System.InvalidOperationException($"Expected union variant 'Categorical' but the value was {ToString()}.");
+            : throw new global::System.InvalidOperationException($"Expected union variant 'Code' but the value was {ToString()}.");
 
         /// <summary>
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        public global::Phoenix.ContinuousAnnotationConfig? Continuous { get; init; }
+        public global::Phoenix.LLMEvaluatorDefinition? Llm { get; init; }
 #else
-        public global::Phoenix.ContinuousAnnotationConfig? Continuous { get; }
+        public global::Phoenix.LLMEvaluatorDefinition? Llm { get; }
 #endif
 
         /// <summary>
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(Continuous))]
+        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(Llm))]
 #endif
-        public bool IsContinuous => Continuous != null;
+        public bool IsLlm => Llm != null;
 
         /// <summary>
         ///
         /// </summary>
-        public bool TryPickContinuous(
+        public bool TryPickLlm(
 #if NET6_0_OR_GREATER
             [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
 #endif
-            out global::Phoenix.ContinuousAnnotationConfig? value)
+            out global::Phoenix.LLMEvaluatorDefinition? value)
         {
-            value = Continuous;
-            return IsContinuous;
+            value = Llm;
+            return IsLlm;
         }
 
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ContinuousAnnotationConfig PickContinuous() => Continuous is { } value
+        public global::Phoenix.LLMEvaluatorDefinition PickLlm() => Llm is { } value
             ? value
-            : throw new global::System.InvalidOperationException($"Expected union variant 'Continuous' but the value was {ToString()}.");
+            : throw new global::System.InvalidOperationException($"Expected union variant 'Llm' but the value was {ToString()}.");
 
         /// <summary>
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        public global::Phoenix.FreeformAnnotationConfig? Freeform { get; init; }
+        public global::Phoenix.BuiltInEvaluatorDefinition? Builtin { get; init; }
 #else
-        public global::Phoenix.FreeformAnnotationConfig? Freeform { get; }
+        public global::Phoenix.BuiltInEvaluatorDefinition? Builtin { get; }
 #endif
 
         /// <summary>
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(Freeform))]
+        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(Builtin))]
 #endif
-        public bool IsFreeform => Freeform != null;
+        public bool IsBuiltin => Builtin != null;
 
         /// <summary>
         ///
         /// </summary>
-        public bool TryPickFreeform(
+        public bool TryPickBuiltin(
 #if NET6_0_OR_GREATER
             [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
 #endif
-            out global::Phoenix.FreeformAnnotationConfig? value)
+            out global::Phoenix.BuiltInEvaluatorDefinition? value)
         {
-            value = Freeform;
-            return IsFreeform;
+            value = Builtin;
+            return IsBuiltin;
         }
 
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.FreeformAnnotationConfig PickFreeform() => Freeform is { } value
+        public global::Phoenix.BuiltInEvaluatorDefinition PickBuiltin() => Builtin is { } value
             ? value
-            : throw new global::System.InvalidOperationException($"Expected union variant 'Freeform' but the value was {ToString()}.");
-        /// <summary>
-        ///
-        /// </summary>
-        public static implicit operator DataItem2(global::Phoenix.CategoricalAnnotationConfig value) => new DataItem2((global::Phoenix.CategoricalAnnotationConfig?)value);
+            : throw new global::System.InvalidOperationException($"Expected union variant 'Builtin' but the value was {ToString()}.");
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator global::Phoenix.CategoricalAnnotationConfig?(DataItem2 @this) => @this.Categorical;
+#if NET6_0_OR_GREATER
+        public global::Phoenix.DecisionEvaluatorDefinition? Decision { get; init; }
+#else
+        public global::Phoenix.DecisionEvaluatorDefinition? Decision { get; }
+#endif
 
         /// <summary>
         ///
         /// </summary>
-        public DataItem2(global::Phoenix.CategoricalAnnotationConfig? value)
+#if NET6_0_OR_GREATER
+        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(Decision))]
+#endif
+        public bool IsDecision => Decision != null;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public bool TryPickDecision(
+#if NET6_0_OR_GREATER
+            [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
+#endif
+            out global::Phoenix.DecisionEvaluatorDefinition? value)
         {
-            Categorical = value;
+            value = Decision;
+            return IsDecision;
         }
 
         /// <summary>
         ///
         /// </summary>
-        public static DataItem2 FromCategorical(global::Phoenix.CategoricalAnnotationConfig? value) => new DataItem2(value);
+        public global::Phoenix.DecisionEvaluatorDefinition PickDecision() => Decision is { } value
+            ? value
+            : throw new global::System.InvalidOperationException($"Expected union variant 'Decision' but the value was {ToString()}.");
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator DataItem2(global::Phoenix.CodeEvaluatorDefinition value) => new DataItem2((global::Phoenix.CodeEvaluatorDefinition?)value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator DataItem2(global::Phoenix.ContinuousAnnotationConfig value) => new DataItem2((global::Phoenix.ContinuousAnnotationConfig?)value);
+        public static implicit operator global::Phoenix.CodeEvaluatorDefinition?(DataItem2 @this) => @this.Code;
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator global::Phoenix.ContinuousAnnotationConfig?(DataItem2 @this) => @this.Continuous;
-
-        /// <summary>
-        ///
-        /// </summary>
-        public DataItem2(global::Phoenix.ContinuousAnnotationConfig? value)
+        public DataItem2(global::Phoenix.CodeEvaluatorDefinition? value)
         {
-            Continuous = value;
+            Code = value;
         }
 
         /// <summary>
         ///
         /// </summary>
-        public static DataItem2 FromContinuous(global::Phoenix.ContinuousAnnotationConfig? value) => new DataItem2(value);
+        public static DataItem2 FromCode(global::Phoenix.CodeEvaluatorDefinition? value) => new DataItem2(value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator DataItem2(global::Phoenix.FreeformAnnotationConfig value) => new DataItem2((global::Phoenix.FreeformAnnotationConfig?)value);
+        public static implicit operator DataItem2(global::Phoenix.LLMEvaluatorDefinition value) => new DataItem2((global::Phoenix.LLMEvaluatorDefinition?)value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator global::Phoenix.FreeformAnnotationConfig?(DataItem2 @this) => @this.Freeform;
+        public static implicit operator global::Phoenix.LLMEvaluatorDefinition?(DataItem2 @this) => @this.Llm;
 
         /// <summary>
         ///
         /// </summary>
-        public DataItem2(global::Phoenix.FreeformAnnotationConfig? value)
+        public DataItem2(global::Phoenix.LLMEvaluatorDefinition? value)
         {
-            Freeform = value;
+            Llm = value;
         }
 
         /// <summary>
         ///
         /// </summary>
-        public static DataItem2 FromFreeform(global::Phoenix.FreeformAnnotationConfig? value) => new DataItem2(value);
+        public static DataItem2 FromLlm(global::Phoenix.LLMEvaluatorDefinition? value) => new DataItem2(value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator DataItem2(global::Phoenix.BuiltInEvaluatorDefinition value) => new DataItem2((global::Phoenix.BuiltInEvaluatorDefinition?)value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator global::Phoenix.BuiltInEvaluatorDefinition?(DataItem2 @this) => @this.Builtin;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public DataItem2(global::Phoenix.BuiltInEvaluatorDefinition? value)
+        {
+            Builtin = value;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static DataItem2 FromBuiltin(global::Phoenix.BuiltInEvaluatorDefinition? value) => new DataItem2(value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator DataItem2(global::Phoenix.DecisionEvaluatorDefinition value) => new DataItem2((global::Phoenix.DecisionEvaluatorDefinition?)value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator global::Phoenix.DecisionEvaluatorDefinition?(DataItem2 @this) => @this.Decision;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public DataItem2(global::Phoenix.DecisionEvaluatorDefinition? value)
+        {
+            Decision = value;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static DataItem2 FromDecision(global::Phoenix.DecisionEvaluatorDefinition? value) => new DataItem2(value);
 
         /// <summary>
         ///
         /// </summary>
         public DataItem2(
-            global::Phoenix.GetAnnotationConfigsResponseBodyDataItemDiscriminatorType? type,
-            global::Phoenix.CategoricalAnnotationConfig? categorical,
-            global::Phoenix.ContinuousAnnotationConfig? continuous,
-            global::Phoenix.FreeformAnnotationConfig? freeform
+            global::Phoenix.EvaluatorDefinitionsResponseBodyDataItemDiscriminatorType? type,
+            global::Phoenix.CodeEvaluatorDefinition? code,
+            global::Phoenix.LLMEvaluatorDefinition? llm,
+            global::Phoenix.BuiltInEvaluatorDefinition? builtin,
+            global::Phoenix.DecisionEvaluatorDefinition? decision
             )
         {
             Type = type;
 
-            Categorical = categorical;
-            Continuous = continuous;
-            Freeform = freeform;
+            Code = code;
+            Llm = llm;
+            Builtin = builtin;
+            Decision = decision;
         }
 
         /// <summary>
         ///
         /// </summary>
         public object? Object =>
-            Freeform as object ??
-            Continuous as object ??
-            Categorical as object
+            Decision as object ??
+            Builtin as object ??
+            Llm as object ??
+            Code as object
             ;
 
         /// <summary>
         ///
         /// </summary>
         public override string? ToString() =>
-            Categorical?.ToString() ??
-            Continuous?.ToString() ??
-            Freeform?.ToString()
+            Code?.ToString() ??
+            Llm?.ToString() ??
+            Builtin?.ToString() ??
+            Decision?.ToString()
             ;
 
         /// <summary>
@@ -233,16 +297,17 @@ namespace Phoenix
         /// </summary>
         public bool Validate()
         {
-            return IsCategorical && !IsContinuous && !IsFreeform || !IsCategorical && IsContinuous && !IsFreeform || !IsCategorical && !IsContinuous && IsFreeform;
+            return IsCode && !IsLlm && !IsBuiltin && !IsDecision || !IsCode && IsLlm && !IsBuiltin && !IsDecision || !IsCode && !IsLlm && IsBuiltin && !IsDecision || !IsCode && !IsLlm && !IsBuiltin && IsDecision;
         }
 
         /// <summary>
         ///
         /// </summary>
         public TResult? Match<TResult>(
-            global::System.Func<global::Phoenix.CategoricalAnnotationConfig, TResult>? categorical = null,
-            global::System.Func<global::Phoenix.ContinuousAnnotationConfig, TResult>? continuous = null,
-            global::System.Func<global::Phoenix.FreeformAnnotationConfig, TResult>? freeform = null,
+            global::System.Func<global::Phoenix.CodeEvaluatorDefinition, TResult>? code = null,
+            global::System.Func<global::Phoenix.LLMEvaluatorDefinition, TResult>? llm = null,
+            global::System.Func<global::Phoenix.BuiltInEvaluatorDefinition, TResult>? builtin = null,
+            global::System.Func<global::Phoenix.DecisionEvaluatorDefinition, TResult>? decision = null,
             bool validate = true)
         {
             if (validate)
@@ -250,17 +315,21 @@ namespace Phoenix
                 Validate();
             }
 
-            if (Categorical is { } __value0 && categorical != null)
+            if (Code is { } __value0 && code != null)
             {
-                return categorical(__value0);
+                return code(__value0);
             }
-            else if (Continuous is { } __value1 && continuous != null)
+            else if (Llm is { } __value1 && llm != null)
             {
-                return continuous(__value1);
+                return llm(__value1);
             }
-            else if (Freeform is { } __value2 && freeform != null)
+            else if (Builtin is { } __value2 && builtin != null)
             {
-                return freeform(__value2);
+                return builtin(__value2);
+            }
+            else if (Decision is { } __value3 && decision != null)
+            {
+                return decision(__value3);
             }
 
             return default(TResult);
@@ -270,11 +339,13 @@ namespace Phoenix
         ///
         /// </summary>
         public void Match(
-            global::System.Action<global::Phoenix.CategoricalAnnotationConfig>? categorical = null,
+            global::System.Action<global::Phoenix.CodeEvaluatorDefinition>? code = null,
 
-            global::System.Action<global::Phoenix.ContinuousAnnotationConfig>? continuous = null,
+            global::System.Action<global::Phoenix.LLMEvaluatorDefinition>? llm = null,
 
-            global::System.Action<global::Phoenix.FreeformAnnotationConfig>? freeform = null,
+            global::System.Action<global::Phoenix.BuiltInEvaluatorDefinition>? builtin = null,
+
+            global::System.Action<global::Phoenix.DecisionEvaluatorDefinition>? decision = null,
             bool validate = true)
         {
             if (validate)
@@ -282,17 +353,21 @@ namespace Phoenix
                 Validate();
             }
 
-            if (Categorical is { } __value0)
+            if (Code is { } __value0)
             {
-                categorical?.Invoke(__value0);
+                code?.Invoke(__value0);
             }
-            else if (Continuous is { } __value1)
+            else if (Llm is { } __value1)
             {
-                continuous?.Invoke(__value1);
+                llm?.Invoke(__value1);
             }
-            else if (Freeform is { } __value2)
+            else if (Builtin is { } __value2)
             {
-                freeform?.Invoke(__value2);
+                builtin?.Invoke(__value2);
+            }
+            else if (Decision is { } __value3)
+            {
+                decision?.Invoke(__value3);
             }
         }
 
@@ -300,9 +375,10 @@ namespace Phoenix
         ///
         /// </summary>
         public void Switch(
-            global::System.Action<global::Phoenix.CategoricalAnnotationConfig>? categorical = null,
-            global::System.Action<global::Phoenix.ContinuousAnnotationConfig>? continuous = null,
-            global::System.Action<global::Phoenix.FreeformAnnotationConfig>? freeform = null,
+            global::System.Action<global::Phoenix.CodeEvaluatorDefinition>? code = null,
+            global::System.Action<global::Phoenix.LLMEvaluatorDefinition>? llm = null,
+            global::System.Action<global::Phoenix.BuiltInEvaluatorDefinition>? builtin = null,
+            global::System.Action<global::Phoenix.DecisionEvaluatorDefinition>? decision = null,
             bool validate = true)
         {
             if (validate)
@@ -310,17 +386,21 @@ namespace Phoenix
                 Validate();
             }
 
-            if (Categorical is { } __value0)
+            if (Code is { } __value0)
             {
-                categorical?.Invoke(__value0);
+                code?.Invoke(__value0);
             }
-            else if (Continuous is { } __value1)
+            else if (Llm is { } __value1)
             {
-                continuous?.Invoke(__value1);
+                llm?.Invoke(__value1);
             }
-            else if (Freeform is { } __value2)
+            else if (Builtin is { } __value2)
             {
-                freeform?.Invoke(__value2);
+                builtin?.Invoke(__value2);
+            }
+            else if (Decision is { } __value3)
+            {
+                decision?.Invoke(__value3);
             }
         }
 
@@ -331,12 +411,14 @@ namespace Phoenix
         {
             var fields = new object?[]
             {
-                Categorical,
-                typeof(global::Phoenix.CategoricalAnnotationConfig),
-                Continuous,
-                typeof(global::Phoenix.ContinuousAnnotationConfig),
-                Freeform,
-                typeof(global::Phoenix.FreeformAnnotationConfig),
+                Code,
+                typeof(global::Phoenix.CodeEvaluatorDefinition),
+                Llm,
+                typeof(global::Phoenix.LLMEvaluatorDefinition),
+                Builtin,
+                typeof(global::Phoenix.BuiltInEvaluatorDefinition),
+                Decision,
+                typeof(global::Phoenix.DecisionEvaluatorDefinition),
             };
             const int offset = unchecked((int)2166136261);
             const int prime = 16777619;
@@ -353,9 +435,10 @@ namespace Phoenix
         public bool Equals(DataItem2 other)
         {
             return
-                global::System.Collections.Generic.EqualityComparer<global::Phoenix.CategoricalAnnotationConfig?>.Default.Equals(Categorical, other.Categorical) &&
-                global::System.Collections.Generic.EqualityComparer<global::Phoenix.ContinuousAnnotationConfig?>.Default.Equals(Continuous, other.Continuous) &&
-                global::System.Collections.Generic.EqualityComparer<global::Phoenix.FreeformAnnotationConfig?>.Default.Equals(Freeform, other.Freeform)
+                global::System.Collections.Generic.EqualityComparer<global::Phoenix.CodeEvaluatorDefinition?>.Default.Equals(Code, other.Code) &&
+                global::System.Collections.Generic.EqualityComparer<global::Phoenix.LLMEvaluatorDefinition?>.Default.Equals(Llm, other.Llm) &&
+                global::System.Collections.Generic.EqualityComparer<global::Phoenix.BuiltInEvaluatorDefinition?>.Default.Equals(Builtin, other.Builtin) &&
+                global::System.Collections.Generic.EqualityComparer<global::Phoenix.DecisionEvaluatorDefinition?>.Default.Equals(Decision, other.Decision)
                 ;
         }
 

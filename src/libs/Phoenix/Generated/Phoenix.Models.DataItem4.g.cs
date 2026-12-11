@@ -12,7 +12,7 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SetProjectAnnotationConfigsResponseBodyDataItemDiscriminatorType? Type { get; }
+        public global::Phoenix.GetProjectAnnotationConfigsResponseBodyDataItemDiscriminatorType? Type { get; }
 
         /// <summary>
         ///
@@ -197,7 +197,7 @@ namespace Phoenix
         ///
         /// </summary>
         public DataItem4(
-            global::Phoenix.SetProjectAnnotationConfigsResponseBodyDataItemDiscriminatorType? type,
+            global::Phoenix.GetProjectAnnotationConfigsResponseBodyDataItemDiscriminatorType? type,
             global::Phoenix.CategoricalAnnotationConfig? categorical,
             global::Phoenix.ContinuousAnnotationConfig? continuous,
             global::Phoenix.FreeformAnnotationConfig? freeform

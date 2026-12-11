@@ -19,6 +19,10 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
+        Decision,
+        /// <summary>
+        ///
+        /// </summary>
         Llm,
     }
 
@@ -36,6 +40,7 @@ namespace Phoenix
             {
                 PlaygroundEvaluatorUIContextKind.Builtin => "BUILTIN",
                 PlaygroundEvaluatorUIContextKind.Code => "CODE",
+                PlaygroundEvaluatorUIContextKind.Decision => "DECISION",
                 PlaygroundEvaluatorUIContextKind.Llm => "LLM",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -49,6 +54,7 @@ namespace Phoenix
             {
                 "BUILTIN" => PlaygroundEvaluatorUIContextKind.Builtin,
                 "CODE" => PlaygroundEvaluatorUIContextKind.Code,
+                "DECISION" => PlaygroundEvaluatorUIContextKind.Decision,
                 "LLM" => PlaygroundEvaluatorUIContextKind.Llm,
                 _ => null,
             };

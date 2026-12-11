@@ -16,7 +16,7 @@ namespace Phoenix
         public required global::Phoenix.PromptData Prompt { get; set; }
 
         /// <summary>
-        ///
+        /// Prompt content shared by prompt and evaluator APIs.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("version")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -38,7 +38,9 @@ namespace Phoenix
         /// Initializes a new instance of the <see cref="CreatePromptRequestBody" /> class.
         /// </summary>
         /// <param name="prompt"></param>
-        /// <param name="version"></param>
+        /// <param name="version">
+        /// Prompt content shared by prompt and evaluator APIs.
+        /// </param>
         /// <param name="tags"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
