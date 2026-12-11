@@ -71,6 +71,10 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
+        Typesafe,
+        /// <summary>
+        ///
+        /// </summary>
         Xai,
         /// <summary>
         ///
@@ -105,6 +109,7 @@ namespace Phoenix
                 ModelProvider.Openai => "OPENAI",
                 ModelProvider.Perplexity => "PERPLEXITY",
                 ModelProvider.Together => "TOGETHER",
+                ModelProvider.Typesafe => "TYPESAFE",
                 ModelProvider.Xai => "XAI",
                 ModelProvider.Zai => "ZAI",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
@@ -132,6 +137,7 @@ namespace Phoenix
                 "OPENAI" => ModelProvider.Openai,
                 "PERPLEXITY" => ModelProvider.Perplexity,
                 "TOGETHER" => ModelProvider.Together,
+                "TYPESAFE" => ModelProvider.Typesafe,
                 "XAI" => ModelProvider.Xai,
                 "ZAI" => ModelProvider.Zai,
                 _ => null,

@@ -9,7 +9,7 @@ namespace Phoenix
     public sealed partial class CreatePromptVersionRequestBody
     {
         /// <summary>
-        ///
+        /// Prompt content shared by prompt and evaluator APIs.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("version")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -30,7 +30,9 @@ namespace Phoenix
         /// <summary>
         /// Initializes a new instance of the <see cref="CreatePromptVersionRequestBody" /> class.
         /// </summary>
-        /// <param name="version"></param>
+        /// <param name="version">
+        /// Prompt content shared by prompt and evaluator APIs.
+        /// </param>
         /// <param name="tags"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

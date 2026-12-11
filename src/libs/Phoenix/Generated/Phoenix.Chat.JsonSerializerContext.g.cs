@@ -141,6 +141,8 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PhoenixUserMessageMetadataEditPermission), TypeInfoPropertyName = "PhoenixUserMessageMetadataEditPermission2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundBuiltinModelUIContext))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundCustomProviderModelUIContext))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundEvaluatorTaskUIContext))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundEvaluatorTaskUIContextEvaluatorKind), TypeInfoPropertyName = "PlaygroundEvaluatorTaskUIContextEvaluatorKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundEvaluatorUIContext))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundEvaluatorUIContextKind), TypeInfoPropertyName = "PlaygroundEvaluatorUIContextKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundExperimentScaffoldUIContext))]
@@ -148,6 +150,11 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ModelVariant1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundInstanceUIContextModelVariant1Discriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundInstanceUIContextModelVariant1DiscriminatorType), TypeInfoPropertyName = "PlaygroundInstanceUIContextModelVariant1DiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.TaskVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundPromptTaskUIContext))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundInstanceUIContextTaskVariant1Discriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundInstanceUIContextTaskVariant1DiscriminatorKind), TypeInfoPropertyName = "PlaygroundInstanceUIContextTaskVariant1DiscriminatorKind2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundUIContextTaskKind), TypeInfoPropertyName = "PlaygroundUIContextTaskKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.PlaygroundInstanceUIContext>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.PlaygroundEvaluatorUIContext>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ReasoningUIPartState), TypeInfoPropertyName = "ReasoningUIPartState2")]
@@ -177,8 +184,11 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.MessageMetadataPhoenixVariant1DiscriminatorType?), TypeInfoPropertyName = "NullableMessageMetadataPhoenixVariant1DiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PhoenixUIMessageRole?), TypeInfoPropertyName = "NullablePhoenixUIMessageRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PhoenixUserMessageMetadataEditPermission?), TypeInfoPropertyName = "NullablePhoenixUserMessageMetadataEditPermission2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundEvaluatorTaskUIContextEvaluatorKind?), TypeInfoPropertyName = "NullablePlaygroundEvaluatorTaskUIContextEvaluatorKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundEvaluatorUIContextKind?), TypeInfoPropertyName = "NullablePlaygroundEvaluatorUIContextKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundInstanceUIContextModelVariant1DiscriminatorType?), TypeInfoPropertyName = "NullablePlaygroundInstanceUIContextModelVariant1DiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundInstanceUIContextTaskVariant1DiscriminatorKind?), TypeInfoPropertyName = "NullablePlaygroundInstanceUIContextTaskVariant1DiscriminatorKind2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundUIContextTaskKind?), TypeInfoPropertyName = "NullablePlaygroundUIContextTaskKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ReasoningUIPartState?), TypeInfoPropertyName = "NullableReasoningUIPartState2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.TextUIPartState?), TypeInfoPropertyName = "NullableTextUIPartState2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<string, int?>?), TypeInfoPropertyName = "NullableAnyOfStringInt322")]
@@ -245,6 +255,7 @@ namespace Phoenix
             options.Converters.Add(new global::Phoenix.JsonConverters.LegacyChatRequestJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.PhoenixVariant1JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.ModelVariant1JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.TaskVariant1JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.AnyOfJsonConverter<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>());
             options.Converters.Add(new global::Phoenix.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Phoenix.JsonConverters.AnyOfJsonConverter<global::Phoenix.ToolApprovalRequested, global::Phoenix.ToolApprovalResponded>());
@@ -347,6 +358,10 @@ namespace Phoenix
 
                     || typeToConvert == typeof(global::Phoenix.PhoenixUserMessageMetadataEditPermission?)
 
+                    || typeToConvert == typeof(global::Phoenix.PlaygroundEvaluatorTaskUIContextEvaluatorKind)
+
+                    || typeToConvert == typeof(global::Phoenix.PlaygroundEvaluatorTaskUIContextEvaluatorKind?)
+
                     || typeToConvert == typeof(global::Phoenix.PlaygroundEvaluatorUIContextKind)
 
                     || typeToConvert == typeof(global::Phoenix.PlaygroundEvaluatorUIContextKind?)
@@ -354,6 +369,14 @@ namespace Phoenix
                     || typeToConvert == typeof(global::Phoenix.PlaygroundInstanceUIContextModelVariant1DiscriminatorType)
 
                     || typeToConvert == typeof(global::Phoenix.PlaygroundInstanceUIContextModelVariant1DiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.PlaygroundInstanceUIContextTaskVariant1DiscriminatorKind)
+
+                    || typeToConvert == typeof(global::Phoenix.PlaygroundInstanceUIContextTaskVariant1DiscriminatorKind?)
+
+                    || typeToConvert == typeof(global::Phoenix.PlaygroundUIContextTaskKind)
+
+                    || typeToConvert == typeof(global::Phoenix.PlaygroundUIContextTaskKind?)
 
                     || typeToConvert == typeof(global::Phoenix.ReasoningUIPartState)
 
@@ -488,6 +511,16 @@ namespace Phoenix
                     return new global::Phoenix.JsonConverters.PhoenixUserMessageMetadataEditPermissionNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Phoenix.PlaygroundEvaluatorTaskUIContextEvaluatorKind))
+                {
+                    return new global::Phoenix.JsonConverters.PlaygroundEvaluatorTaskUIContextEvaluatorKindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PlaygroundEvaluatorTaskUIContextEvaluatorKind?))
+                {
+                    return new global::Phoenix.JsonConverters.PlaygroundEvaluatorTaskUIContextEvaluatorKindNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Phoenix.PlaygroundEvaluatorUIContextKind))
                 {
                     return new global::Phoenix.JsonConverters.PlaygroundEvaluatorUIContextKindJsonConverter();
@@ -506,6 +539,26 @@ namespace Phoenix
                 if (typeToConvert == typeof(global::Phoenix.PlaygroundInstanceUIContextModelVariant1DiscriminatorType?))
                 {
                     return new global::Phoenix.JsonConverters.PlaygroundInstanceUIContextModelVariant1DiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PlaygroundInstanceUIContextTaskVariant1DiscriminatorKind))
+                {
+                    return new global::Phoenix.JsonConverters.PlaygroundInstanceUIContextTaskVariant1DiscriminatorKindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PlaygroundInstanceUIContextTaskVariant1DiscriminatorKind?))
+                {
+                    return new global::Phoenix.JsonConverters.PlaygroundInstanceUIContextTaskVariant1DiscriminatorKindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PlaygroundUIContextTaskKind))
+                {
+                    return new global::Phoenix.JsonConverters.PlaygroundUIContextTaskKindJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PlaygroundUIContextTaskKind?))
+                {
+                    return new global::Phoenix.JsonConverters.PlaygroundUIContextTaskKindNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Phoenix.ReasoningUIPartState))

@@ -17,39 +17,48 @@ namespace Phoenix.JsonConverters
 
 
             var readerCopy = reader;
-            var discriminatorTypeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.GetAnnotationConfigResponseBodyDataDiscriminator), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.GetAnnotationConfigResponseBodyDataDiscriminator> ??
-                            throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.GetAnnotationConfigResponseBodyDataDiscriminator)}");
+            var discriminatorTypeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.EvaluatorDefinitionResponseBodyDataDiscriminator), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.EvaluatorDefinitionResponseBodyDataDiscriminator> ??
+                            throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.EvaluatorDefinitionResponseBodyDataDiscriminator)}");
             var discriminator = global::System.Text.Json.JsonSerializer.Deserialize(ref readerCopy, discriminatorTypeInfo);
 
-            global::Phoenix.CategoricalAnnotationConfig? categorical = default;
-            if (discriminator?.Type == global::Phoenix.GetAnnotationConfigResponseBodyDataDiscriminatorType.Categorical)
+            global::Phoenix.CodeEvaluatorDefinition? code = default;
+            if (discriminator?.Type == global::Phoenix.EvaluatorDefinitionResponseBodyDataDiscriminatorType.Code)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.CategoricalAnnotationConfig), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.CategoricalAnnotationConfig> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.CategoricalAnnotationConfig)}");
-                categorical = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.CodeEvaluatorDefinition), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.CodeEvaluatorDefinition> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.CodeEvaluatorDefinition)}");
+                code = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
-            global::Phoenix.ContinuousAnnotationConfig? continuous = default;
-            if (discriminator?.Type == global::Phoenix.GetAnnotationConfigResponseBodyDataDiscriminatorType.Continuous)
+            global::Phoenix.LLMEvaluatorDefinition? llm = default;
+            if (discriminator?.Type == global::Phoenix.EvaluatorDefinitionResponseBodyDataDiscriminatorType.Llm)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.ContinuousAnnotationConfig), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.ContinuousAnnotationConfig> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.ContinuousAnnotationConfig)}");
-                continuous = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.LLMEvaluatorDefinition), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.LLMEvaluatorDefinition> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.LLMEvaluatorDefinition)}");
+                llm = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
-            global::Phoenix.FreeformAnnotationConfig? freeform = default;
-            if (discriminator?.Type == global::Phoenix.GetAnnotationConfigResponseBodyDataDiscriminatorType.Freeform)
+            global::Phoenix.BuiltInEvaluatorDefinition? builtin = default;
+            if (discriminator?.Type == global::Phoenix.EvaluatorDefinitionResponseBodyDataDiscriminatorType.Builtin)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.FreeformAnnotationConfig), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.FreeformAnnotationConfig> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.FreeformAnnotationConfig)}");
-                freeform = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.BuiltInEvaluatorDefinition), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.BuiltInEvaluatorDefinition> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.BuiltInEvaluatorDefinition)}");
+                builtin = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Phoenix.DecisionEvaluatorDefinition? decision = default;
+            if (discriminator?.Type == global::Phoenix.EvaluatorDefinitionResponseBodyDataDiscriminatorType.Decision)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.DecisionEvaluatorDefinition), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.DecisionEvaluatorDefinition> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.DecisionEvaluatorDefinition)}");
+                decision = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
 
             var __value = new global::Phoenix.Data3(
                 discriminator?.Type,
-                categorical,
+                code,
 
-                continuous,
+                llm,
 
-                freeform
+                builtin,
+
+                decision
                 );
 
             return __value;
@@ -64,23 +73,29 @@ namespace Phoenix.JsonConverters
             options = options ?? throw new global::System.ArgumentNullException(nameof(options));
             var typeInfoResolver = options.TypeInfoResolver ?? throw new global::System.InvalidOperationException("TypeInfoResolver is not set.");
 
-            if (value.IsCategorical)
+            if (value.IsCode)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.CategoricalAnnotationConfig), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.CategoricalAnnotationConfig?> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.CategoricalAnnotationConfig).Name}");
-                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickCategorical(), typeInfo);
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.CodeEvaluatorDefinition), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.CodeEvaluatorDefinition?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.CodeEvaluatorDefinition).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickCode(), typeInfo);
             }
-            else if (value.IsContinuous)
+            else if (value.IsLlm)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.ContinuousAnnotationConfig), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.ContinuousAnnotationConfig?> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.ContinuousAnnotationConfig).Name}");
-                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickContinuous(), typeInfo);
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.LLMEvaluatorDefinition), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.LLMEvaluatorDefinition?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.LLMEvaluatorDefinition).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLlm(), typeInfo);
             }
-            else if (value.IsFreeform)
+            else if (value.IsBuiltin)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.FreeformAnnotationConfig), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.FreeformAnnotationConfig?> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.FreeformAnnotationConfig).Name}");
-                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickFreeform(), typeInfo);
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.BuiltInEvaluatorDefinition), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.BuiltInEvaluatorDefinition?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.BuiltInEvaluatorDefinition).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickBuiltin(), typeInfo);
+            }
+            else if (value.IsDecision)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.DecisionEvaluatorDefinition), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.DecisionEvaluatorDefinition?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.DecisionEvaluatorDefinition).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickDecision(), typeInfo);
             }
         }
     }

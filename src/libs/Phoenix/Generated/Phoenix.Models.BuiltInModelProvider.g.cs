@@ -9,7 +9,7 @@ namespace Phoenix
     public sealed partial class BuiltInModelProvider
     {
         /// <summary>
-        /// The provider family identifier, accepted wherever a built-in model provider is specified (e.g. 'OPENAI').
+        /// The provider family identifier, accepted wherever a built-in model provider of the listed model type is specified (e.g. 'OPENAI'): prompts and chat completions for CHAT, decisions for DECISION.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("provider")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Phoenix.JsonConverters.ModelProviderJsonConverter))]
@@ -33,7 +33,7 @@ namespace Phoenix
         /// Initializes a new instance of the <see cref="BuiltInModelProvider" /> class.
         /// </summary>
         /// <param name="provider">
-        /// The provider family identifier, accepted wherever a built-in model provider is specified (e.g. 'OPENAI').
+        /// The provider family identifier, accepted wherever a built-in model provider of the listed model type is specified (e.g. 'OPENAI'): prompts and chat completions for CHAT, decisions for DECISION.
         /// </param>
         /// <param name="name">
         /// The human-readable name of the provider family (e.g. 'OpenAI').

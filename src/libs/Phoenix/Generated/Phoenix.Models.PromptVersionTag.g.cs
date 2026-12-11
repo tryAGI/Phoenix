@@ -29,6 +29,12 @@ namespace Phoenix
         public required string Id { get; set; }
 
         /// <summary>
+        /// The GlobalID of the version the tag points to. Always sent; optional in the schema for compatibility with types generated before it existed.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("prompt_version_id")]
+        public string? PromptVersionId { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -40,17 +46,22 @@ namespace Phoenix
         /// <param name="name"></param>
         /// <param name="id"></param>
         /// <param name="description"></param>
+        /// <param name="promptVersionId">
+        /// The GlobalID of the version the tag points to. Always sent; optional in the schema for compatibility with types generated before it existed.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public PromptVersionTag(
             string name,
             string id,
-            string? description)
+            string? description,
+            string? promptVersionId)
         {
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.Description = description;
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
+            this.PromptVersionId = promptVersionId;
         }
 
         /// <summary>

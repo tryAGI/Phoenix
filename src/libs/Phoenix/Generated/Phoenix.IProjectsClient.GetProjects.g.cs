@@ -23,6 +23,10 @@ namespace Phoenix
         /// Include dataset evaluator projects in the response. Dataset evaluator projects are created when running experiments with persisted evaluators.<br/>
         /// Default Value: false
         /// </param>
+        /// <param name="includeProjectEvaluatorTraceProjects">
+        /// Include project evaluator trace projects in the response. These projects hold the execution traces of online evaluators and are created with each evaluator.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="nameContains">
         /// Return only projects whose name contains this substring (case-insensitive).
         /// </param>
@@ -34,6 +38,7 @@ namespace Phoenix
             int? limit = default,
             bool? includeExperimentProjects = default,
             bool? includeDatasetEvaluatorProjects = default,
+            bool? includeProjectEvaluatorTraceProjects = default,
             string? nameContains = default,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
@@ -56,6 +61,10 @@ namespace Phoenix
         /// Include dataset evaluator projects in the response. Dataset evaluator projects are created when running experiments with persisted evaluators.<br/>
         /// Default Value: false
         /// </param>
+        /// <param name="includeProjectEvaluatorTraceProjects">
+        /// Include project evaluator trace projects in the response. These projects hold the execution traces of online evaluators and are created with each evaluator.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="nameContains">
         /// Return only projects whose name contains this substring (case-insensitive).
         /// </param>
@@ -67,6 +76,7 @@ namespace Phoenix
             int? limit = default,
             bool? includeExperimentProjects = default,
             bool? includeDatasetEvaluatorProjects = default,
+            bool? includeProjectEvaluatorTraceProjects = default,
             string? nameContains = default,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);

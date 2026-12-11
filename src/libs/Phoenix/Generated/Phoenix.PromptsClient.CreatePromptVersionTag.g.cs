@@ -38,9 +38,14 @@ namespace Phoenix
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
 
+        partial void ProcessCreatePromptVersionTagResponseContent(
+            global::System.Net.Http.HttpClient httpClient,
+            global::System.Net.Http.HttpResponseMessage httpResponseMessage,
+            ref string content);
+
         /// <summary>
         /// Add tag to prompt version<br/>
-        /// Add a new tag to a specific prompt version. Tags help identify and categorize different versions of a prompt.
+        /// Point a tag at a prompt version. Tag names are unique within a prompt: if the version's prompt already has a tag of this name, it moves to this version. Returns 201 with the tag when it was created, or 200 when an existing tag moved.
         /// </summary>
         /// <param name="promptVersionId">
         /// The ID of the prompt version.
@@ -49,24 +54,26 @@ namespace Phoenix
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Phoenix.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task CreatePromptVersionTagAsync(
+        public async global::System.Threading.Tasks.Task<global::Phoenix.CreatePromptVersionTagResponseBody> CreatePromptVersionTagAsync(
             string promptVersionId,
 
             global::Phoenix.PromptVersionTagData request,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
-            await CreatePromptVersionTagAsResponseAsync(
+            var __response = await CreatePromptVersionTagAsResponseAsync(
                 promptVersionId: promptVersionId,
 
                 request: request,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
             ).ConfigureAwait(false);
+
+            return __response.Body;
         }
         /// <summary>
         /// Add tag to prompt version<br/>
-        /// Add a new tag to a specific prompt version. Tags help identify and categorize different versions of a prompt.
+        /// Point a tag at a prompt version. Tag names are unique within a prompt: if the version's prompt already has a tag of this name, it moves to this version. Returns 201 with the tag when it was created, or 200 when an existing tag moved.
         /// </summary>
         /// <param name="promptVersionId">
         /// The ID of the prompt version.
@@ -75,7 +82,7 @@ namespace Phoenix
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Phoenix.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Phoenix.AutoSDKHttpResponse> CreatePromptVersionTagAsResponseAsync(
+        public async global::System.Threading.Tasks.Task<global::Phoenix.AutoSDKHttpResponse<global::Phoenix.CreatePromptVersionTagResponseBody>> CreatePromptVersionTagAsResponseAsync(
             string promptVersionId,
 
             global::Phoenix.PromptVersionTagData request,
@@ -348,19 +355,19 @@ namespace Phoenix
                             {
                                 string? __content_403 = null;
                                 global::System.Exception? __exception_403 = null;
-                                string? __value_403 = null;
+                                global::Phoenix.ProblemDetail? __value_403 = null;
                                 try
                                 {
                                     if (__effectiveReadResponseAsString)
                                     {
                                         __content_403 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
-                                        __value_403 = __content_403 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_403, typeof(string), JsonSerializerContext);
+                                        __value_403 = __content_403 is not { Length: > 0 } ? null : global::Phoenix.ProblemDetail.FromJson(__content_403, JsonSerializerContext);
                                     }
                                     else
                                     {
                                         __content_403 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
 
-                                        __value_403 = __content_403 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_403, typeof(string), JsonSerializerContext);
+                                        __value_403 = __content_403 is not { Length: > 0 } ? null : global::Phoenix.ProblemDetail.FromJson(__content_403, JsonSerializerContext);
                                     }
                                 }
                                 catch (global::System.Exception __ex)
@@ -369,7 +376,7 @@ namespace Phoenix
                                 }
 
 
-                                throw global::Phoenix.ApiException<string>.Create(
+                                throw global::Phoenix.ApiException<global::Phoenix.ProblemDetail>.Create(
                                     statusCode: __response.StatusCode,
                                     message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_403,
@@ -385,19 +392,19 @@ namespace Phoenix
                             {
                                 string? __content_404 = null;
                                 global::System.Exception? __exception_404 = null;
-                                string? __value_404 = null;
+                                global::Phoenix.ProblemDetail? __value_404 = null;
                                 try
                                 {
                                     if (__effectiveReadResponseAsString)
                                     {
                                         __content_404 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
-                                        __value_404 = __content_404 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_404, typeof(string), JsonSerializerContext);
+                                        __value_404 = __content_404 is not { Length: > 0 } ? null : global::Phoenix.ProblemDetail.FromJson(__content_404, JsonSerializerContext);
                                     }
                                     else
                                     {
                                         __content_404 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
 
-                                        __value_404 = __content_404 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_404, typeof(string), JsonSerializerContext);
+                                        __value_404 = __content_404 is not { Length: > 0 } ? null : global::Phoenix.ProblemDetail.FromJson(__content_404, JsonSerializerContext);
                                     }
                                 }
                                 catch (global::System.Exception __ex)
@@ -406,7 +413,7 @@ namespace Phoenix
                                 }
 
 
-                                throw global::Phoenix.ApiException<string>.Create(
+                                throw global::Phoenix.ApiException<global::Phoenix.ProblemDetail>.Create(
                                     statusCode: __response.StatusCode,
                                     message: __content_404 is { Length: > 0 } ? __content_404 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_404,
@@ -422,19 +429,19 @@ namespace Phoenix
                             {
                                 string? __content_422 = null;
                                 global::System.Exception? __exception_422 = null;
-                                string? __value_422 = null;
+                                global::Phoenix.ProblemDetail? __value_422 = null;
                                 try
                                 {
                                     if (__effectiveReadResponseAsString)
                                     {
                                         __content_422 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
-                                        __value_422 = __content_422 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_422, typeof(string), JsonSerializerContext);
+                                        __value_422 = __content_422 is not { Length: > 0 } ? null : global::Phoenix.ProblemDetail.FromJson(__content_422, JsonSerializerContext);
                                     }
                                     else
                                     {
                                         __content_422 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
 
-                                        __value_422 = __content_422 is not { Length: > 0 } ? null : (string?)global::System.Text.Json.JsonSerializer.Deserialize(__content_422, typeof(string), JsonSerializerContext);
+                                        __value_422 = __content_422 is not { Length: > 0 } ? null : global::Phoenix.ProblemDetail.FromJson(__content_422, JsonSerializerContext);
                                     }
                                 }
                                 catch (global::System.Exception __ex)
@@ -443,7 +450,7 @@ namespace Phoenix
                                 }
 
 
-                                throw global::Phoenix.ApiException<string>.Create(
+                                throw global::Phoenix.ApiException<global::Phoenix.ProblemDetail>.Create(
                                     statusCode: __response.StatusCode,
                                     message: __content_422 is { Length: > 0 } ? __content_422 : __response.ReasonPhrase ?? string.Empty,
                                     innerException: __exception_422,
@@ -467,15 +474,22 @@ namespace Phoenix
                                     client: HttpClient,
                                     response: __response,
                                     content: ref __content);
+                                ProcessCreatePromptVersionTagResponseContent(
+                                    httpClient: HttpClient,
+                                    httpResponseMessage: __response,
+                                    content: ref __content);
 
                                 try
                                 {
                                     __response.EnsureSuccessStatusCode();
 
-                return new global::Phoenix.AutoSDKHttpResponse(
+                                    var __value = global::Phoenix.CreatePromptVersionTagResponseBody.FromJson(__content, JsonSerializerContext) ??
+                                        throw new global::System.InvalidOperationException($"Response deserialization failed for \"{__content}\" ");
+                                    return new global::Phoenix.AutoSDKHttpResponse<global::Phoenix.CreatePromptVersionTagResponseBody>(
                                         statusCode: __response.StatusCode,
                                         headers: global::Phoenix.AutoSDKHttpResponse.CreateHeaders(__response),
-                                        requestUri: __response.RequestMessage?.RequestUri);
+                                        requestUri: __response.RequestMessage?.RequestUri,
+                                        body: __value);
                                 }
                                 catch (global::System.Exception __ex)
                                 {
@@ -495,10 +509,19 @@ namespace Phoenix
                                 try
                                 {
                                     __response.EnsureSuccessStatusCode();
-                                    return new global::Phoenix.AutoSDKHttpResponse(
+                                    using var __content = await __response.Content.ReadAsStreamAsync(
+                #if NET5_0_OR_GREATER
+                                        __effectiveCancellationToken
+                #endif
+                                    ).ConfigureAwait(false);
+
+                                    var __value = await global::Phoenix.CreatePromptVersionTagResponseBody.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
+                                        throw new global::System.InvalidOperationException("Response deserialization failed.");
+                                    return new global::Phoenix.AutoSDKHttpResponse<global::Phoenix.CreatePromptVersionTagResponseBody>(
                                         statusCode: __response.StatusCode,
                                         headers: global::Phoenix.AutoSDKHttpResponse.CreateHeaders(__response),
-                                        requestUri: __response.RequestMessage?.RequestUri);
+                                        requestUri: __response.RequestMessage?.RequestUri,
+                                        body: __value);
                                 }
                                 catch (global::System.Exception __ex)
                                 {
@@ -536,7 +559,7 @@ namespace Phoenix
         }
         /// <summary>
         /// Add tag to prompt version<br/>
-        /// Add a new tag to a specific prompt version. Tags help identify and categorize different versions of a prompt.
+        /// Point a tag at a prompt version. Tag names are unique within a prompt: if the version's prompt already has a tag of this name, it moves to this version. Returns 201 with the tag when it was created, or 200 when an existing tag moved.
         /// </summary>
         /// <param name="promptVersionId">
         /// The ID of the prompt version.
@@ -546,7 +569,7 @@ namespace Phoenix
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
-        public async global::System.Threading.Tasks.Task CreatePromptVersionTagAsync(
+        public async global::System.Threading.Tasks.Task<global::Phoenix.CreatePromptVersionTagResponseBody> CreatePromptVersionTagAsync(
             string promptVersionId,
             string name,
             string? description = default,
@@ -559,7 +582,7 @@ namespace Phoenix
                 Description = description,
             };
 
-            await CreatePromptVersionTagAsync(
+            return await CreatePromptVersionTagAsync(
                 promptVersionId: promptVersionId,
                 request: __request,
                 requestOptions: requestOptions,

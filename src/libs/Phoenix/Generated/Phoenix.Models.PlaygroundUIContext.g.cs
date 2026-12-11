@@ -16,6 +16,13 @@ namespace Phoenix
         public string Type { get; set; } = "playground";
 
         /// <summary>
+        /// Default Value: prompt
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("taskKind")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Phoenix.JsonConverters.PlaygroundUIContextTaskKindJsonConverter))]
+        public global::Phoenix.PlaygroundUIContextTaskKind? TaskKind { get; set; }
+
+        /// <summary>
         /// Default Value: true
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("recordExperiments")]
@@ -54,6 +61,9 @@ namespace Phoenix
         /// <summary>
         /// Initializes a new instance of the <see cref="PlaygroundUIContext" /> class.
         /// </summary>
+        /// <param name="taskKind">
+        /// Default Value: prompt
+        /// </param>
         /// <param name="recordExperiments">
         /// Default Value: true
         /// </param>
@@ -68,6 +78,7 @@ namespace Phoenix
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public PlaygroundUIContext(
+            global::Phoenix.PlaygroundUIContextTaskKind? taskKind,
             bool? recordExperiments,
             int? repetitions,
             global::Phoenix.PlaygroundExperimentScaffoldUIContext? nextExperimentScaffold,
@@ -76,6 +87,7 @@ namespace Phoenix
             string type = "playground")
         {
             this.Type = type;
+            this.TaskKind = taskKind;
             this.RecordExperiments = recordExperiments;
             this.Repetitions = repetitions;
             this.NextExperimentScaffold = nextExperimentScaffold;

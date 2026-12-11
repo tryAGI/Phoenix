@@ -80,11 +80,41 @@ namespace Phoenix
         public global::Phoenix.ResponseFormatVariant1? ResponseFormat { get; set; }
 
         /// <summary>
+        /// GlobalID of a custom model provider for this version, or null for the built-in provider. The provider's SDK must be compatible with model_provider.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("custom_provider_id")]
+        public string? CustomProviderId { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("id")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string Id { get; set; }
+
+        /// <summary>
+        /// The GlobalID of the prompt this version belongs to.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("prompt_id")]
+        public string? PromptId { get; set; }
+
+        /// <summary>
+        /// The name of the prompt.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("prompt_name")]
+        public string? PromptName { get; set; }
+
+        /// <summary>
+        /// The version's position in its prompt's history, from 1. A version numbered 1 is the prompt's first, so a create-or-append that returns 1 created the prompt.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("version_number")]
+        public int? VersionNumber { get; set; }
+
+        /// <summary>
+        /// The names of the tags pointing at this version.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("tag_names")]
+        public global::System.Collections.Generic.IList<string>? TagNames { get; set; }
 
         /// <summary>
         /// The creation timestamp of the prompt version.
@@ -118,6 +148,21 @@ namespace Phoenix
         /// </param>
         /// <param name="tools"></param>
         /// <param name="responseFormat"></param>
+        /// <param name="customProviderId">
+        /// GlobalID of a custom model provider for this version, or null for the built-in provider. The provider's SDK must be compatible with model_provider.
+        /// </param>
+        /// <param name="promptId">
+        /// The GlobalID of the prompt this version belongs to.
+        /// </param>
+        /// <param name="promptName">
+        /// The name of the prompt.
+        /// </param>
+        /// <param name="versionNumber">
+        /// The version's position in its prompt's history, from 1. A version numbered 1 is the prompt's first, so a create-or-append that returns 1 created the prompt.
+        /// </param>
+        /// <param name="tagNames">
+        /// The names of the tags pointing at this version.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -133,7 +178,12 @@ namespace Phoenix
             string? description,
             object? metadata,
             global::Phoenix.PromptTools? tools,
-            global::Phoenix.ResponseFormatVariant1? responseFormat)
+            global::Phoenix.ResponseFormatVariant1? responseFormat,
+            string? customProviderId,
+            string? promptId,
+            string? promptName,
+            int? versionNumber,
+            global::System.Collections.Generic.IList<string>? tagNames)
         {
             this.Description = description;
             this.Metadata = metadata;
@@ -145,7 +195,12 @@ namespace Phoenix
             this.InvocationParameters = invocationParameters;
             this.Tools = tools;
             this.ResponseFormat = responseFormat;
+            this.CustomProviderId = customProviderId;
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
+            this.PromptId = promptId;
+            this.PromptName = promptName;
+            this.VersionNumber = versionNumber;
+            this.TagNames = tagNames;
             this.CreatedAt = createdAt;
         }
 
