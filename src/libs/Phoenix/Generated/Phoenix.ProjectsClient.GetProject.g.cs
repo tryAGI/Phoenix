@@ -27,11 +27,15 @@ namespace Phoenix
             };
         partial void PrepareGetProjectArguments(
             global::System.Net.Http.HttpClient httpClient,
-            ref string projectIdentifier);
+            ref string projectIdentifier,
+            ref bool? includeCost,
+            ref bool? includeCostDetails);
         partial void PrepareGetProjectRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
-            string projectIdentifier);
+            string projectIdentifier,
+            bool? includeCost,
+            bool? includeCostDetails);
         partial void ProcessGetProjectResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -48,16 +52,28 @@ namespace Phoenix
         /// <param name="projectIdentifier">
         /// The project identifier: either project ID or project name. If using a project name, it cannot contain slash (/), question mark (?), or pound sign (#) characters.
         /// </param>
+        /// <param name="includeCost">
+        /// Include prompt, completion, and total costs (USD) and token counts.<br/>
+        /// Default Value: false
+        /// </param>
+        /// <param name="includeCostDetails">
+        /// Include the cost summary and details by token type and prompt or completion.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Phoenix.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Phoenix.GetProjectResponseBody> GetProjectAsync(
             string projectIdentifier,
+            bool? includeCost = default,
+            bool? includeCostDetails = default,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             var __response = await GetProjectAsResponseAsync(
                 projectIdentifier: projectIdentifier,
+                includeCost: includeCost,
+                includeCostDetails: includeCostDetails,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
             ).ConfigureAwait(false);
@@ -71,11 +87,21 @@ namespace Phoenix
         /// <param name="projectIdentifier">
         /// The project identifier: either project ID or project name. If using a project name, it cannot contain slash (/), question mark (?), or pound sign (#) characters.
         /// </param>
+        /// <param name="includeCost">
+        /// Include prompt, completion, and total costs (USD) and token counts.<br/>
+        /// Default Value: false
+        /// </param>
+        /// <param name="includeCostDetails">
+        /// Include the cost summary and details by token type and prompt or completion.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Phoenix.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Phoenix.AutoSDKHttpResponse<global::Phoenix.GetProjectResponseBody>> GetProjectAsResponseAsync(
             string projectIdentifier,
+            bool? includeCost = default,
+            bool? includeCostDetails = default,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -83,7 +109,9 @@ namespace Phoenix
                 client: HttpClient);
             PrepareGetProjectArguments(
                 httpClient: HttpClient,
-                projectIdentifier: ref projectIdentifier);
+                projectIdentifier: ref projectIdentifier,
+                includeCost: ref includeCost,
+                includeCostDetails: ref includeCostDetails);
 
 
             var __authorizations = global::Phoenix.EndPointSecurityResolver.ResolveAuthorizations(
@@ -111,6 +139,10 @@ namespace Phoenix
                             var __pathBuilder = new global::Phoenix.PathBuilder(
                                 path: $"/v1/projects/{projectIdentifier}",
                                 baseUri: HttpClient.BaseAddress);
+                            __pathBuilder
+                                .AddOptionalParameter("include_cost", includeCost?.ToString().ToLowerInvariant())
+                                .AddOptionalParameter("include_cost_details", includeCostDetails?.ToString().ToLowerInvariant())
+                                ;
                             var __path = __pathBuilder.ToString();
                 __path = global::Phoenix.AutoSDKRequestOptionsSupport.AppendQueryParameters(
                     path: __path,
@@ -151,7 +183,9 @@ namespace Phoenix
                 PrepareGetProjectRequest(
                     httpClient: HttpClient,
                     httpRequestMessage: __httpRequest,
-                    projectIdentifier: projectIdentifier);
+                    projectIdentifier: projectIdentifier,
+                    includeCost: includeCost,
+                    includeCostDetails: includeCostDetails);
 
                 return __httpRequest;
             }
