@@ -32,7 +32,9 @@ namespace Phoenix
             ref bool? includeExperimentProjects,
             ref bool? includeDatasetEvaluatorProjects,
             ref bool? includeProjectEvaluatorTraceProjects,
-            ref string? nameContains);
+            ref string? nameContains,
+            ref bool? includeCost,
+            ref bool? includeCostDetails);
         partial void PrepareGetProjectsRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
@@ -41,7 +43,9 @@ namespace Phoenix
             bool? includeExperimentProjects,
             bool? includeDatasetEvaluatorProjects,
             bool? includeProjectEvaluatorTraceProjects,
-            string? nameContains);
+            string? nameContains,
+            bool? includeCost,
+            bool? includeCostDetails);
         partial void ProcessGetProjectsResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -77,6 +81,14 @@ namespace Phoenix
         /// <param name="nameContains">
         /// Return only projects whose name contains this substring (case-insensitive).
         /// </param>
+        /// <param name="includeCost">
+        /// Include prompt, completion, and total costs (USD) and token counts.<br/>
+        /// Default Value: false
+        /// </param>
+        /// <param name="includeCostDetails">
+        /// Include the cost summary and details by token type and prompt or completion.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Phoenix.ApiException"></exception>
@@ -87,6 +99,8 @@ namespace Phoenix
             bool? includeDatasetEvaluatorProjects = default,
             bool? includeProjectEvaluatorTraceProjects = default,
             string? nameContains = default,
+            bool? includeCost = default,
+            bool? includeCostDetails = default,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -97,6 +111,8 @@ namespace Phoenix
                 includeDatasetEvaluatorProjects: includeDatasetEvaluatorProjects,
                 includeProjectEvaluatorTraceProjects: includeProjectEvaluatorTraceProjects,
                 nameContains: nameContains,
+                includeCost: includeCost,
+                includeCostDetails: includeCostDetails,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
             ).ConfigureAwait(false);
@@ -129,6 +145,14 @@ namespace Phoenix
         /// <param name="nameContains">
         /// Return only projects whose name contains this substring (case-insensitive).
         /// </param>
+        /// <param name="includeCost">
+        /// Include prompt, completion, and total costs (USD) and token counts.<br/>
+        /// Default Value: false
+        /// </param>
+        /// <param name="includeCostDetails">
+        /// Include the cost summary and details by token type and prompt or completion.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Phoenix.ApiException"></exception>
@@ -139,6 +163,8 @@ namespace Phoenix
             bool? includeDatasetEvaluatorProjects = default,
             bool? includeProjectEvaluatorTraceProjects = default,
             string? nameContains = default,
+            bool? includeCost = default,
+            bool? includeCostDetails = default,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -151,7 +177,9 @@ namespace Phoenix
                 includeExperimentProjects: ref includeExperimentProjects,
                 includeDatasetEvaluatorProjects: ref includeDatasetEvaluatorProjects,
                 includeProjectEvaluatorTraceProjects: ref includeProjectEvaluatorTraceProjects,
-                nameContains: ref nameContains);
+                nameContains: ref nameContains,
+                includeCost: ref includeCost,
+                includeCostDetails: ref includeCostDetails);
 
 
             var __authorizations = global::Phoenix.EndPointSecurityResolver.ResolveAuthorizations(
@@ -186,6 +214,8 @@ namespace Phoenix
                                 .AddOptionalParameter("include_dataset_evaluator_projects", includeDatasetEvaluatorProjects?.ToString().ToLowerInvariant())
                                 .AddOptionalParameter("include_project_evaluator_trace_projects", includeProjectEvaluatorTraceProjects?.ToString().ToLowerInvariant())
                                 .AddOptionalParameter("name_contains", nameContains)
+                                .AddOptionalParameter("include_cost", includeCost?.ToString().ToLowerInvariant())
+                                .AddOptionalParameter("include_cost_details", includeCostDetails?.ToString().ToLowerInvariant())
                                 ;
                             var __path = __pathBuilder.ToString();
                 __path = global::Phoenix.AutoSDKRequestOptionsSupport.AppendQueryParameters(
@@ -232,7 +262,9 @@ namespace Phoenix
                     includeExperimentProjects: includeExperimentProjects,
                     includeDatasetEvaluatorProjects: includeDatasetEvaluatorProjects,
                     includeProjectEvaluatorTraceProjects: includeProjectEvaluatorTraceProjects,
-                    nameContains: nameContains);
+                    nameContains: nameContains,
+                    includeCost: includeCost,
+                    includeCostDetails: includeCostDetails);
 
                 return __httpRequest;
             }
