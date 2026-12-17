@@ -1526,1575 +1526,1555 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ProjectWithCost? Type372 { get; set; }
+        public global::Phoenix.GetProjectsResponseBody? Type372 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetProjectsResponseBody? Type373 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.Project>? Type373 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.ProjectWithCost>? Type374 { get; set; }
+        public global::Phoenix.GetPromptResponseBody? Type374 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetPromptResponseBody? Type375 { get; set; }
+        public global::Phoenix.GetPromptVersionTagsResponseBody? Type375 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetPromptVersionTagsResponseBody? Type376 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.PromptVersionTag>? Type376 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.PromptVersionTag>? Type377 { get; set; }
+        public global::Phoenix.GetPromptVersionsResponseBody? Type377 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetPromptVersionsResponseBody? Type378 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.PromptVersion>? Type378 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.PromptVersion>? Type379 { get; set; }
+        public global::Phoenix.GetPromptsResponseBody? Type379 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetPromptsResponseBody? Type380 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.Prompt>? Type380 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.Prompt>? Type381 { get; set; }
+        public global::Phoenix.GetSessionResponseBody? Type381 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetSessionResponseBody? Type382 { get; set; }
+        public global::Phoenix.SessionData? Type382 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SessionData? Type383 { get; set; }
+        public global::Phoenix.GetSessionsResponseBody? Type383 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetSessionsResponseBody? Type384 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.SessionData>? Type384 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.SessionData>? Type385 { get; set; }
+        public global::Phoenix.GetSpanResponseBody? Type385 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetSpanResponseBody? Type386 { get; set; }
+        public global::Phoenix.GetTracesResponseBody? Type386 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetTracesResponseBody? Type387 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.TraceData>? Type387 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.TraceData>? Type388 { get; set; }
+        public global::Phoenix.TraceData? Type388 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TraceData? Type389 { get; set; }
+        public global::Phoenix.GetUsersResponseBody? Type389 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetUsersResponseBody? Type390 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.DataItem>? Type390 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.DataItem>? Type391 { get; set; }
+        public global::Phoenix.DataItem? Type391 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.DataItem? Type392 { get; set; }
+        public global::Phoenix.GetUsersResponseBodyDataItemDiscriminator? Type392 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetUsersResponseBodyDataItemDiscriminator? Type393 { get; set; }
+        public global::Phoenix.GetUsersResponseBodyDataItemDiscriminatorAuthMethod? Type393 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetUsersResponseBodyDataItemDiscriminatorAuthMethod? Type394 { get; set; }
+        public global::Phoenix.GetViewerResponseBody? Type394 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetViewerResponseBody? Type395 { get; set; }
+        public global::Phoenix.Data? Type395 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.Data? Type396 { get; set; }
+        public global::Phoenix.GetViewerResponseBodyDataDiscriminator? Type396 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetViewerResponseBodyDataDiscriminator? Type397 { get; set; }
+        public global::Phoenix.GetViewerResponseBodyDataDiscriminatorAuthMethod? Type397 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetViewerResponseBodyDataDiscriminatorAuthMethod? Type398 { get; set; }
+        public global::Phoenix.HTTPValidationError? Type398 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.HTTPValidationError? Type399 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.ValidationError>? Type399 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.ValidationError>? Type400 { get; set; }
+        public global::Phoenix.ValidationError? Type400 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ValidationError? Type401 { get; set; }
+        public global::System.Collections.Generic.IList<int>? Type401 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<int>? Type402 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, string>? Type402 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, string>? Type403 { get; set; }
+        public global::Phoenix.LDAPUserRole? Type403 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LDAPUserRole? Type404 { get; set; }
+        public global::Phoenix.LDAPUserDataRole? Type404 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LDAPUserDataRole? Type405 { get; set; }
+        public global::Phoenix.LLMEvaluatorPrompt? Type405 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LLMEvaluatorPrompt? Type406 { get; set; }
+        public global::Phoenix.Selector? Type406 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.Selector? Type407 { get; set; }
+        public global::Phoenix.PromptVersionSelector? Type407 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionSelector? Type408 { get; set; }
+        public global::Phoenix.LatestPromptVersionSelector? Type408 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LatestPromptVersionSelector? Type409 { get; set; }
+        public global::Phoenix.LLMEvaluatorPromptSelectorDiscriminator? Type409 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LLMEvaluatorPromptSelectorDiscriminator? Type410 { get; set; }
+        public global::Phoenix.LLMEvaluatorPromptSelectorDiscriminatorType? Type410 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LLMEvaluatorPromptSelectorDiscriminatorType? Type411 { get; set; }
+        public global::Phoenix.LegacyAssistantMessageMetadata? Type411 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LegacyAssistantMessageMetadata? Type412 { get; set; }
+        public global::Phoenix.TurnTraceContext? Type412 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TurnTraceContext? Type413 { get; set; }
+        public global::Phoenix.LegacyAssistantMetadataUIMessage? Type413 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LegacyAssistantMetadataUIMessage? Type414 { get; set; }
+        public global::Phoenix.LegacyAssistantMetadataUIMessageRole? Type414 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LegacyAssistantMetadataUIMessageRole? Type415 { get; set; }
+        public global::Phoenix.TextUIPart? Type415 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TextUIPart? Type416 { get; set; }
+        public global::Phoenix.ReasoningUIPart? Type416 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ReasoningUIPart? Type417 { get; set; }
+        public global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart? Type417 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart? Type418 { get; set; }
+        public global::Phoenix.ToolInputAvailablePart? Type418 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ToolInputAvailablePart? Type419 { get; set; }
+        public global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart? Type419 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart? Type420 { get; set; }
+        public global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart? Type420 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart? Type421 { get; set; }
+        public global::Phoenix.ToolApprovalRequestedPart? Type421 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ToolApprovalRequestedPart? Type422 { get; set; }
+        public global::Phoenix.ToolApprovalRespondedPart? Type422 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ToolApprovalRespondedPart? Type423 { get; set; }
+        public global::Phoenix.ToolOutputDeniedPart? Type423 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ToolOutputDeniedPart? Type424 { get; set; }
+        public global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart? Type424 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart? Type425 { get; set; }
+        public global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart? Type425 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart? Type426 { get; set; }
+        public global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart? Type426 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart? Type427 { get; set; }
+        public global::Phoenix.SourceUrlUIPart? Type427 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SourceUrlUIPart? Type428 { get; set; }
+        public global::Phoenix.SourceDocumentUIPart? Type428 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SourceDocumentUIPart? Type429 { get; set; }
+        public global::Phoenix.StepStartUIPart? Type429 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.StepStartUIPart? Type430 { get; set; }
+        public global::Phoenix.LegacyChatRegenerateMessage? Type430 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LegacyChatRegenerateMessage? Type431 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.LegacyAssistantMetadataUIMessage>? Type431 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.LegacyAssistantMetadataUIMessage>? Type432 { get; set; }
+        public global::Phoenix.LegacyChatRegenerateMessageEditPermission? Type432 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LegacyChatRegenerateMessageEditPermission? Type433 { get; set; }
+        public global::Phoenix.LegacyChatRequest? Type433 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LegacyChatRequest? Type434 { get; set; }
+        public global::Phoenix.LegacyChatSubmitMessage? Type434 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LegacyChatSubmitMessage? Type435 { get; set; }
+        public global::Phoenix.LegacyChatRequestDiscriminator? Type435 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LegacyChatRequestDiscriminator? Type436 { get; set; }
+        public global::Phoenix.LegacyChatRequestDiscriminatorTrigger? Type436 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LegacyChatRequestDiscriminatorTrigger? Type437 { get; set; }
+        public global::Phoenix.LegacyChatSubmitMessageEditPermission? Type437 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LegacyChatSubmitMessageEditPermission? Type438 { get; set; }
+        public global::Phoenix.ListAgentSessionMessagesResponseBody? Type438 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListAgentSessionMessagesResponseBody? Type439 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.PhoenixUIMessage>? Type439 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.PhoenixUIMessage>? Type440 { get; set; }
+        public global::Phoenix.ListAgentSessionsResponseBody? Type440 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListAgentSessionsResponseBody? Type441 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.AgentSessionSummary>? Type441 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.AgentSessionSummary>? Type442 { get; set; }
+        public global::Phoenix.ListDatasetExamplesData? Type442 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListDatasetExamplesData? Type443 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.DatasetExample>? Type443 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.DatasetExample>? Type444 { get; set; }
+        public global::Phoenix.ListDatasetExamplesResponseBody? Type444 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListDatasetExamplesResponseBody? Type445 { get; set; }
+        public global::Phoenix.ListDatasetLabelsForDatasetResponseBody? Type445 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListDatasetLabelsForDatasetResponseBody? Type446 { get; set; }
+        public global::Phoenix.ListDatasetSplitsResponseBody? Type446 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListDatasetSplitsResponseBody? Type447 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.DatasetSplit>? Type447 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.DatasetSplit>? Type448 { get; set; }
+        public global::Phoenix.ListDatasetVersionsResponseBody? Type448 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListDatasetVersionsResponseBody? Type449 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.DatasetVersion>? Type449 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.DatasetVersion>? Type450 { get; set; }
+        public global::Phoenix.ListDatasetsResponseBody? Type450 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListDatasetsResponseBody? Type451 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.Dataset>? Type451 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.Dataset>? Type452 { get; set; }
+        public global::Phoenix.ListExperimentRunsResponseBody? Type452 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListExperimentRunsResponseBody? Type453 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.ExperimentRun>? Type453 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.ExperimentRun>? Type454 { get; set; }
+        public global::Phoenix.ListExperimentTagsResponseBody? Type454 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListExperimentTagsResponseBody? Type455 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.ExperimentTag>? Type455 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.ExperimentTag>? Type456 { get; set; }
+        public global::Phoenix.ListExperimentsResponseBody? Type456 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListExperimentsResponseBody? Type457 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.Experiment>? Type457 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.Experiment>? Type458 { get; set; }
+        public global::Phoenix.LocalUserRole? Type458 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LocalUserRole? Type459 { get; set; }
+        public global::Phoenix.LocalUserDataRole? Type459 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LocalUserDataRole? Type460 { get; set; }
+        public global::Phoenix.MessageMetadata? Type460 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.MessageMetadata? Type461 { get; set; }
+        public global::Phoenix.PhoenixVariant1? Type461 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PhoenixVariant1? Type462 { get; set; }
+        public global::Phoenix.PhoenixAssistantMessageMetadata? Type462 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PhoenixAssistantMessageMetadata? Type463 { get; set; }
+        public global::Phoenix.PhoenixUserMessageMetadata? Type463 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PhoenixUserMessageMetadata? Type464 { get; set; }
+        public global::Phoenix.MessageMetadataPhoenixVariant1Discriminator? Type464 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.MessageMetadataPhoenixVariant1Discriminator? Type465 { get; set; }
+        public global::Phoenix.MessageMetadataPhoenixVariant1DiscriminatorType? Type465 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.MessageMetadataPhoenixVariant1DiscriminatorType? Type466 { get; set; }
+        public global::Phoenix.PydanticAIMessageMetadata? Type466 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PydanticAIMessageMetadata? Type467 { get; set; }
+        public global::Phoenix.OAuth2UserRole? Type467 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OAuth2UserRole? Type468 { get; set; }
+        public global::Phoenix.OAuth2UserDataRole? Type468 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OAuth2UserDataRole? Type469 { get; set; }
+        public global::Phoenix.OtlpAnyValue? Type469 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OtlpAnyValue? Type470 { get; set; }
+        public global::Phoenix.OtlpArrayValue? Type470 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OtlpArrayValue? Type471 { get; set; }
+        public global::Phoenix.AnyOf<double?, global::Phoenix.OtlpDoubleValue?, string>? Type471 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.AnyOf<double?, global::Phoenix.OtlpDoubleValue?, string>? Type472 { get; set; }
+        public global::Phoenix.OtlpDoubleValue? Type472 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OtlpDoubleValue? Type473 { get; set; }
+        public global::Phoenix.AnyOf<int?, string>? Type473 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.AnyOf<int?, string>? Type474 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.OtlpAnyValue>? Type474 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.OtlpAnyValue>? Type475 { get; set; }
+        public global::Phoenix.OtlpEvent? Type475 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OtlpEvent? Type476 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.OtlpKeyValue>? Type476 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.OtlpKeyValue>? Type477 { get; set; }
+        public global::Phoenix.OtlpKeyValue? Type477 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OtlpKeyValue? Type478 { get; set; }
+        public global::Phoenix.AnyOf<long?, string>? Type478 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.AnyOf<long?, string>? Type479 { get; set; }
+        public long? Type479 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public long? Type480 { get; set; }
+        public global::Phoenix.OtlpKind? Type480 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OtlpKind? Type481 { get; set; }
+        public global::Phoenix.OtlpSpan? Type481 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OtlpSpan? Type482 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.OtlpEvent>? Type482 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.OtlpEvent>? Type483 { get; set; }
+        public global::Phoenix.AnyOf<global::Phoenix.OtlpKind?, int?>? Type483 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.AnyOf<global::Phoenix.OtlpKind?, int?>? Type484 { get; set; }
+        public global::Phoenix.OtlpStatus? Type484 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OtlpStatus? Type485 { get; set; }
+        public global::Phoenix.OtlpSpansResponseBody? Type485 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OtlpSpansResponseBody? Type486 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.OtlpSpan>? Type486 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.OtlpSpan>? Type487 { get; set; }
+        public global::Phoenix.PatchAgentSessionRequestBody? Type487 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchAgentSessionRequestBody? Type488 { get; set; }
+        public global::Phoenix.PatchAgentSessionResponseBody? Type488 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchAgentSessionResponseBody? Type489 { get; set; }
+        public global::Phoenix.PatchCodeEvaluatorRequest? Type489 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchCodeEvaluatorRequest? Type490 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.OutputConfigsItem2>? Type490 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.OutputConfigsItem2>? Type491 { get; set; }
+        public global::Phoenix.OutputConfigsItem2? Type491 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OutputConfigsItem2? Type492 { get; set; }
+        public global::Phoenix.PatchCodeEvaluatorRequestOutputConfigDiscriminator? Type492 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchCodeEvaluatorRequestOutputConfigDiscriminator? Type493 { get; set; }
+        public global::Phoenix.PatchCodeEvaluatorRequestOutputConfigDiscriminatorType? Type493 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchCodeEvaluatorRequestOutputConfigDiscriminatorType? Type494 { get; set; }
+        public global::Phoenix.PatchDatasetEvaluatorRequest? Type494 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchDatasetEvaluatorRequest? Type495 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.OutputConfigsVariant1Item2>? Type495 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.OutputConfigsVariant1Item2>? Type496 { get; set; }
+        public global::Phoenix.OutputConfigsVariant1Item2? Type496 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OutputConfigsVariant1Item2? Type497 { get; set; }
+        public global::Phoenix.PatchDatasetEvaluatorRequestOutputConfigsVariant1ItemDiscriminator? Type497 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchDatasetEvaluatorRequestOutputConfigsVariant1ItemDiscriminator? Type498 { get; set; }
+        public global::Phoenix.PatchDatasetEvaluatorRequestOutputConfigsVariant1ItemDiscriminatorType? Type498 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchDatasetEvaluatorRequestOutputConfigsVariant1ItemDiscriminatorType? Type499 { get; set; }
+        public global::Phoenix.PatchDecisionEvaluatorRequest? Type499 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchDecisionEvaluatorRequest? Type500 { get; set; }
+        public global::Phoenix.PatchDecisionLabelRequestBody? Type500 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchDecisionLabelRequestBody? Type501 { get; set; }
+        public global::Phoenix.PatchDecisionRequestBody? Type501 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchDecisionRequestBody? Type502 { get; set; }
+        public global::Phoenix.PatchDecisionResponseBody? Type502 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchDecisionResponseBody? Type503 { get; set; }
+        public global::Phoenix.PatchLLMEvaluatorRequest? Type503 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchLLMEvaluatorRequest? Type504 { get; set; }
+        public global::Phoenix.PatchProjectEvaluatorRequest? Type504 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchProjectEvaluatorRequest? Type505 { get; set; }
+        public global::Phoenix.PatchPromptRequestBody? Type505 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchPromptRequestBody? Type506 { get; set; }
+        public global::Phoenix.PatchPromptResponseBody? Type506 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchPromptResponseBody? Type507 { get; set; }
+        public global::Phoenix.PhoenixUIMessageRole? Type507 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PhoenixUIMessageRole? Type508 { get; set; }
+        public global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart? Type508 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart? Type509 { get; set; }
+        public global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart? Type509 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart? Type510 { get; set; }
+        public global::Phoenix.UIContexts? Type510 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UIContexts? Type511 { get; set; }
+        public global::Phoenix.PhoenixUserMessageMetadataEditPermission? Type511 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PhoenixUserMessageMetadataEditPermission? Type512 { get; set; }
+        public global::Phoenix.PlaygroundBuiltinModelUIContext? Type512 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundBuiltinModelUIContext? Type513 { get; set; }
+        public global::Phoenix.PlaygroundCustomProviderModelUIContext? Type513 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundCustomProviderModelUIContext? Type514 { get; set; }
+        public global::Phoenix.PlaygroundEvaluatorTaskUIContext? Type514 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundEvaluatorTaskUIContext? Type515 { get; set; }
+        public global::Phoenix.PlaygroundEvaluatorTaskUIContextEvaluatorKind? Type515 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundEvaluatorTaskUIContextEvaluatorKind? Type516 { get; set; }
+        public global::Phoenix.PlaygroundEvaluatorUIContext? Type516 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundEvaluatorUIContext? Type517 { get; set; }
+        public global::Phoenix.PlaygroundEvaluatorUIContextKind? Type517 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundEvaluatorUIContextKind? Type518 { get; set; }
+        public global::Phoenix.PlaygroundExperimentScaffoldUIContext? Type518 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundExperimentScaffoldUIContext? Type519 { get; set; }
+        public global::Phoenix.PlaygroundInstanceUIContext? Type519 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundInstanceUIContext? Type520 { get; set; }
+        public global::Phoenix.ModelVariant1? Type520 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ModelVariant1? Type521 { get; set; }
+        public global::Phoenix.PlaygroundInstanceUIContextModelVariant1Discriminator? Type521 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundInstanceUIContextModelVariant1Discriminator? Type522 { get; set; }
+        public global::Phoenix.PlaygroundInstanceUIContextModelVariant1DiscriminatorType? Type522 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundInstanceUIContextModelVariant1DiscriminatorType? Type523 { get; set; }
+        public global::Phoenix.TaskVariant1? Type523 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TaskVariant1? Type524 { get; set; }
+        public global::Phoenix.PlaygroundPromptTaskUIContext? Type524 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundPromptTaskUIContext? Type525 { get; set; }
+        public global::Phoenix.PlaygroundInstanceUIContextTaskVariant1Discriminator? Type525 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundInstanceUIContextTaskVariant1Discriminator? Type526 { get; set; }
+        public global::Phoenix.PlaygroundInstanceUIContextTaskVariant1DiscriminatorKind? Type526 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundInstanceUIContextTaskVariant1DiscriminatorKind? Type527 { get; set; }
+        public global::Phoenix.PlaygroundUIContextTaskKind? Type527 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PlaygroundUIContextTaskKind? Type528 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.PlaygroundInstanceUIContext>? Type528 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.PlaygroundInstanceUIContext>? Type529 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.PlaygroundEvaluatorUIContext>? Type529 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.PlaygroundEvaluatorUIContext>? Type530 { get; set; }
+        public global::Phoenix.ProjectEvaluator? Type530 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ProjectCost? Type531 { get; set; }
+        public global::Phoenix.ProjectEvaluatorEvaluatorType? Type531 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ProjectCostBreakdown? Type532 { get; set; }
+        public global::Phoenix.ProjectEvaluatorResponseBody? Type532 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.ProjectCostDetail>? Type533 { get; set; }
+        public global::Phoenix.ProjectEvaluatorsResponseBody? Type533 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ProjectCostDetail? Type534 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.ProjectEvaluator>? Type534 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ProjectEvaluator? Type535 { get; set; }
+        public global::Phoenix.ProjectRetentionPolicyData? Type535 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ProjectEvaluatorEvaluatorType? Type536 { get; set; }
+        public global::Phoenix.PromptAnthropicInvocationParameters? Type536 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ProjectEvaluatorResponseBody? Type537 { get; set; }
+        public global::Phoenix.PromptAnthropicInvocationParametersContent? Type537 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ProjectEvaluatorsResponseBody? Type538 { get; set; }
+        public global::Phoenix.PromptAnthropicOutputConfig? Type538 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.ProjectEvaluator>? Type539 { get; set; }
+        public global::Phoenix.Thinking? Type539 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ProjectRetentionPolicyData? Type540 { get; set; }
+        public global::Phoenix.PromptAnthropicThinkingConfigDisabled? Type540 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAnthropicInvocationParameters? Type541 { get; set; }
+        public global::Phoenix.PromptAnthropicThinkingConfigEnabled? Type541 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAnthropicInvocationParametersContent? Type542 { get; set; }
+        public global::Phoenix.PromptAnthropicThinkingConfigAdaptive? Type542 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAnthropicOutputConfig? Type543 { get; set; }
+        public global::Phoenix.PromptAnthropicInvocationParametersContentThinkingDiscriminator? Type543 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.Thinking? Type544 { get; set; }
+        public global::Phoenix.PromptAnthropicInvocationParametersContentThinkingDiscriminatorType? Type544 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAnthropicThinkingConfigDisabled? Type545 { get; set; }
+        public global::Phoenix.PromptAnthropicOutputConfigEffort? Type545 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAnthropicThinkingConfigEnabled? Type546 { get; set; }
+        public global::Phoenix.PromptAnthropicThinkingConfigAdaptiveDisplay? Type546 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAnthropicThinkingConfigAdaptive? Type547 { get; set; }
+        public global::Phoenix.PromptAnthropicThinkingConfigEnabledDisplay? Type547 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAnthropicInvocationParametersContentThinkingDiscriminator? Type548 { get; set; }
+        public global::Phoenix.PromptAwsInvocationParameters? Type548 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAnthropicInvocationParametersContentThinkingDiscriminatorType? Type549 { get; set; }
+        public global::Phoenix.PromptAwsInvocationParametersContent? Type549 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAnthropicOutputConfigEffort? Type550 { get; set; }
+        public global::Phoenix.PromptAzureOpenAIInvocationParameters? Type550 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAnthropicThinkingConfigAdaptiveDisplay? Type551 { get; set; }
+        public global::Phoenix.PromptAzureOpenAIInvocationParametersContent? Type551 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAnthropicThinkingConfigEnabledDisplay? Type552 { get; set; }
+        public global::Phoenix.PromptAzureOpenAIInvocationParametersContentReasoningEffort? Type552 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAwsInvocationParameters? Type553 { get; set; }
+        public global::Phoenix.PromptCerebrasInvocationParameters? Type553 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAwsInvocationParametersContent? Type554 { get; set; }
+        public global::Phoenix.PromptCerebrasInvocationParametersContent? Type554 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAzureOpenAIInvocationParameters? Type555 { get; set; }
+        public global::Phoenix.PromptCerebrasInvocationParametersContentReasoningEffort? Type555 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAzureOpenAIInvocationParametersContent? Type556 { get; set; }
+        public global::Phoenix.PromptChatTemplate? Type556 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptAzureOpenAIInvocationParametersContentReasoningEffort? Type557 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.PromptMessage>? Type557 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptCerebrasInvocationParameters? Type558 { get; set; }
+        public global::Phoenix.PromptMessage? Type558 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptCerebrasInvocationParametersContent? Type559 { get; set; }
+        public global::Phoenix.PromptDeepSeekInvocationParameters? Type559 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptCerebrasInvocationParametersContentReasoningEffort? Type560 { get; set; }
+        public global::Phoenix.PromptDeepSeekInvocationParametersContent? Type560 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptChatTemplate? Type561 { get; set; }
+        public global::Phoenix.PromptDeepSeekInvocationParametersContentReasoningEffort? Type561 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.PromptMessage>? Type562 { get; set; }
+        public global::Phoenix.PromptFireworksInvocationParameters? Type562 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptMessage? Type563 { get; set; }
+        public global::Phoenix.PromptFireworksInvocationParametersContent? Type563 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptDeepSeekInvocationParameters? Type564 { get; set; }
+        public global::Phoenix.PromptFireworksInvocationParametersContentReasoningEffort? Type564 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptDeepSeekInvocationParametersContent? Type565 { get; set; }
+        public global::Phoenix.PromptGoogleInvocationParameters? Type565 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptDeepSeekInvocationParametersContentReasoningEffort? Type566 { get; set; }
+        public global::Phoenix.PromptGoogleInvocationParametersContent? Type566 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptFireworksInvocationParameters? Type567 { get; set; }
+        public global::Phoenix.PromptGoogleThinkingConfig? Type567 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptFireworksInvocationParametersContent? Type568 { get; set; }
+        public global::Phoenix.PromptGoogleThinkingConfigThinkingLevel? Type568 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptFireworksInvocationParametersContentReasoningEffort? Type569 { get; set; }
+        public global::Phoenix.PromptGroqInvocationParameters? Type569 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptGoogleInvocationParameters? Type570 { get; set; }
+        public global::Phoenix.PromptGroqInvocationParametersContent? Type570 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptGoogleInvocationParametersContent? Type571 { get; set; }
+        public global::Phoenix.PromptGroqInvocationParametersContentReasoningEffort? Type571 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptGoogleThinkingConfig? Type572 { get; set; }
+        public global::Phoenix.PromptMessageRole? Type572 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptGoogleThinkingConfigThinkingLevel? Type573 { get; set; }
+        public global::Phoenix.AnyOf<string, global::System.Collections.Generic.IList<global::Phoenix.ContentVariant2Item>>? Type573 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptGroqInvocationParameters? Type574 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.ContentVariant2Item>? Type574 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptGroqInvocationParametersContent? Type575 { get; set; }
+        public global::Phoenix.ContentVariant2Item? Type575 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptGroqInvocationParametersContentReasoningEffort? Type576 { get; set; }
+        public global::Phoenix.TextContentPart? Type576 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptMessageRole? Type577 { get; set; }
+        public global::Phoenix.ToolCallContentPart? Type577 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.AnyOf<string, global::System.Collections.Generic.IList<global::Phoenix.ContentVariant2Item>>? Type578 { get; set; }
+        public global::Phoenix.ToolResultContentPart? Type578 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.ContentVariant2Item>? Type579 { get; set; }
+        public global::Phoenix.PromptMessageContentVariant2ItemDiscriminator? Type579 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ContentVariant2Item? Type580 { get; set; }
+        public global::Phoenix.PromptMessageContentVariant2ItemDiscriminatorType? Type580 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TextContentPart? Type581 { get; set; }
+        public global::Phoenix.PromptMetaInvocationParameters? Type581 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ToolCallContentPart? Type582 { get; set; }
+        public global::Phoenix.PromptMetaInvocationParametersContent? Type582 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ToolResultContentPart? Type583 { get; set; }
+        public global::Phoenix.PromptMetaInvocationParametersContentReasoningEffort? Type583 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptMessageContentVariant2ItemDiscriminator? Type584 { get; set; }
+        public global::Phoenix.PromptMoonshotInvocationParameters? Type584 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptMessageContentVariant2ItemDiscriminatorType? Type585 { get; set; }
+        public global::Phoenix.PromptMoonshotInvocationParametersContent? Type585 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptMetaInvocationParameters? Type586 { get; set; }
+        public global::Phoenix.PromptMoonshotInvocationParametersContentReasoningEffort? Type586 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptMetaInvocationParametersContent? Type587 { get; set; }
+        public global::Phoenix.PromptOllamaInvocationParameters? Type587 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptMetaInvocationParametersContentReasoningEffort? Type588 { get; set; }
+        public global::Phoenix.PromptOllamaInvocationParametersContent? Type588 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptMoonshotInvocationParameters? Type589 { get; set; }
+        public global::Phoenix.PromptOllamaInvocationParametersContentReasoningEffort? Type589 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptMoonshotInvocationParametersContent? Type590 { get; set; }
+        public global::Phoenix.PromptOpenAIInvocationParameters? Type590 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptMoonshotInvocationParametersContentReasoningEffort? Type591 { get; set; }
+        public global::Phoenix.PromptOpenAIInvocationParametersContent? Type591 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptOllamaInvocationParameters? Type592 { get; set; }
+        public global::Phoenix.PromptOpenAIInvocationParametersContentReasoningEffort? Type592 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptOllamaInvocationParametersContent? Type593 { get; set; }
+        public global::Phoenix.PromptPerplexityInvocationParameters? Type593 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptOllamaInvocationParametersContentReasoningEffort? Type594 { get; set; }
+        public global::Phoenix.PromptPerplexityInvocationParametersContent? Type594 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptOpenAIInvocationParameters? Type595 { get; set; }
+        public global::Phoenix.PromptPerplexityInvocationParametersContentReasoningEffort? Type595 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptOpenAIInvocationParametersContent? Type596 { get; set; }
+        public global::Phoenix.PromptResponseFormatJSONSchema? Type596 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptOpenAIInvocationParametersContentReasoningEffort? Type597 { get; set; }
+        public global::Phoenix.PromptResponseFormatJSONSchemaDefinition? Type597 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptPerplexityInvocationParameters? Type598 { get; set; }
+        public global::Phoenix.PromptStringTemplate? Type598 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptPerplexityInvocationParametersContent? Type599 { get; set; }
+        public global::Phoenix.PromptTemplateType? Type599 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptPerplexityInvocationParametersContentReasoningEffort? Type600 { get; set; }
+        public global::Phoenix.PromptTogetherInvocationParameters? Type600 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptResponseFormatJSONSchema? Type601 { get; set; }
+        public global::Phoenix.PromptTogetherInvocationParametersContent? Type601 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptResponseFormatJSONSchemaDefinition? Type602 { get; set; }
+        public global::Phoenix.PromptTogetherInvocationParametersContentReasoningEffort? Type602 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptStringTemplate? Type603 { get; set; }
+        public global::Phoenix.PromptToolChoiceNone? Type603 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptTemplateType? Type604 { get; set; }
+        public global::Phoenix.PromptToolChoiceOneOrMore? Type604 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptTogetherInvocationParameters? Type605 { get; set; }
+        public global::Phoenix.PromptToolChoiceSpecificFunctionTool? Type605 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptTogetherInvocationParametersContent? Type606 { get; set; }
+        public global::Phoenix.PromptToolChoiceZeroOrMore? Type606 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptTogetherInvocationParametersContentReasoningEffort? Type607 { get; set; }
+        public global::Phoenix.PromptToolFunction? Type607 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptToolChoiceNone? Type608 { get; set; }
+        public global::Phoenix.PromptToolFunctionDefinition? Type608 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptToolChoiceOneOrMore? Type609 { get; set; }
+        public global::Phoenix.PromptToolRaw? Type609 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptToolChoiceSpecificFunctionTool? Type610 { get; set; }
+        public global::Phoenix.PromptTools? Type610 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptToolChoiceZeroOrMore? Type611 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.ToolsItem>? Type611 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptToolFunction? Type612 { get; set; }
+        public global::Phoenix.ToolsItem? Type612 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptToolFunctionDefinition? Type613 { get; set; }
+        public global::Phoenix.PromptToolsToolDiscriminator? Type613 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptToolRaw? Type614 { get; set; }
+        public global::Phoenix.PromptToolsToolDiscriminatorType? Type614 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptTools? Type615 { get; set; }
+        public global::Phoenix.ToolChoice? Type615 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.ToolsItem>? Type616 { get; set; }
+        public global::Phoenix.PromptToolsToolChoiceDiscriminator? Type616 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ToolsItem? Type617 { get; set; }
+        public global::Phoenix.PromptToolsToolChoiceDiscriminatorType? Type617 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptToolsToolDiscriminator? Type618 { get; set; }
+        public global::Phoenix.Template? Type618 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptToolsToolDiscriminatorType? Type619 { get; set; }
+        public global::Phoenix.PromptVersionTemplateDiscriminator? Type619 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ToolChoice? Type620 { get; set; }
+        public global::Phoenix.PromptVersionTemplateDiscriminatorType? Type620 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptToolsToolChoiceDiscriminator? Type621 { get; set; }
+        public global::Phoenix.InvocationParameters? Type621 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptToolsToolChoiceDiscriminatorType? Type622 { get; set; }
+        public global::Phoenix.PromptXAIInvocationParameters? Type622 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.Template? Type623 { get; set; }
+        public global::Phoenix.PromptZAIInvocationParameters? Type623 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionTemplateDiscriminator? Type624 { get; set; }
+        public global::Phoenix.PromptVersionInvocationParametersDiscriminator? Type624 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionTemplateDiscriminatorType? Type625 { get; set; }
+        public global::Phoenix.PromptVersionInvocationParametersDiscriminatorType? Type625 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.InvocationParameters? Type626 { get; set; }
+        public global::Phoenix.ResponseFormatVariant1? Type626 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptXAIInvocationParameters? Type627 { get; set; }
+        public global::Phoenix.PromptVersionResponseFormatVariant1Discriminator? Type627 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptZAIInvocationParameters? Type628 { get; set; }
+        public global::Phoenix.PromptVersionResponseFormatVariant1DiscriminatorType? Type628 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionInvocationParametersDiscriminator? Type629 { get; set; }
+        public global::Phoenix.Template2? Type629 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionInvocationParametersDiscriminatorType? Type630 { get; set; }
+        public global::Phoenix.PromptVersionDataTemplateDiscriminator? Type630 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ResponseFormatVariant1? Type631 { get; set; }
+        public global::Phoenix.PromptVersionDataTemplateDiscriminatorType? Type631 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionResponseFormatVariant1Discriminator? Type632 { get; set; }
+        public global::Phoenix.InvocationParameters2? Type632 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionResponseFormatVariant1DiscriminatorType? Type633 { get; set; }
+        public global::Phoenix.PromptVersionDataInvocationParametersDiscriminator? Type633 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.Template2? Type634 { get; set; }
+        public global::Phoenix.PromptVersionDataInvocationParametersDiscriminatorType? Type634 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionDataTemplateDiscriminator? Type635 { get; set; }
+        public global::Phoenix.ResponseFormatVariant12? Type635 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionDataTemplateDiscriminatorType? Type636 { get; set; }
+        public global::Phoenix.PromptVersionDataResponseFormatVariant1Discriminator? Type636 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.InvocationParameters2? Type637 { get; set; }
+        public global::Phoenix.PromptVersionDataResponseFormatVariant1DiscriminatorType? Type637 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionDataInvocationParametersDiscriminator? Type638 { get; set; }
+        public global::Phoenix.PromptXAIInvocationParametersContent? Type638 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionDataInvocationParametersDiscriminatorType? Type639 { get; set; }
+        public global::Phoenix.PromptXAIInvocationParametersContentReasoningEffort? Type639 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ResponseFormatVariant12? Type640 { get; set; }
+        public global::Phoenix.PromptZAIInvocationParametersContent? Type640 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionDataResponseFormatVariant1Discriminator? Type641 { get; set; }
+        public global::Phoenix.PromptZAIInvocationParametersContentReasoningEffort? Type641 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptVersionDataResponseFormatVariant1DiscriminatorType? Type642 { get; set; }
+        public global::Phoenix.ReasoningUIPartState? Type642 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptXAIInvocationParametersContent? Type643 { get; set; }
+        public global::Phoenix.ResponseBodyUpsertOrDeleteSecretsResult? Type643 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptXAIInvocationParametersContentReasoningEffort? Type644 { get; set; }
+        public global::Phoenix.UpsertOrDeleteSecretsResult? Type644 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptZAIInvocationParametersContent? Type645 { get; set; }
+        public global::Phoenix.SandboxConfig? Type645 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PromptZAIInvocationParametersContentReasoningEffort? Type646 { get; set; }
+        public global::Phoenix.SandboxConfigsResponseBody? Type646 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ReasoningUIPartState? Type647 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.SandboxConfig>? Type647 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ResponseBodyUpsertOrDeleteSecretsResult? Type648 { get; set; }
+        public global::Phoenix.SecretKeyValue? Type648 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpsertOrDeleteSecretsResult? Type649 { get; set; }
+        public global::Phoenix.SessionAnnotation? Type649 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SandboxConfig? Type650 { get; set; }
+        public global::Phoenix.SessionAnnotationSource? Type650 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SandboxConfigsResponseBody? Type651 { get; set; }
+        public global::Phoenix.SessionAnnotationAnnotatorKind? Type651 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.SandboxConfig>? Type652 { get; set; }
+        public global::Phoenix.SessionAnnotationDataAnnotatorKind? Type652 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SecretKeyValue? Type653 { get; set; }
+        public global::Phoenix.SessionAnnotationsResponseBody? Type653 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SessionAnnotation? Type654 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.SessionAnnotation>? Type654 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SessionAnnotationSource? Type655 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.SessionTraceData>? Type655 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SessionAnnotationAnnotatorKind? Type656 { get; set; }
+        public global::Phoenix.SessionTraceData? Type656 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SessionAnnotationDataAnnotatorKind? Type657 { get; set; }
+        public global::Phoenix.SetDatasetLabelsForDatasetResponseBody? Type657 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SessionAnnotationsResponseBody? Type658 { get; set; }
+        public global::Phoenix.SetDatasetLabelsRequestBody? Type658 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.SessionAnnotation>? Type659 { get; set; }
+        public global::Phoenix.SetDecisionLabelsRequestBody? Type659 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.SessionTraceData>? Type660 { get; set; }
+        public global::Phoenix.SetExperimentTagRequestBody? Type660 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SessionTraceData? Type661 { get; set; }
+        public global::Phoenix.SetExperimentTagResponseBody? Type661 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SetDatasetLabelsForDatasetResponseBody? Type662 { get; set; }
+        public global::Phoenix.SetProjectAnnotationConfigsRequestBody? Type662 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SetDatasetLabelsRequestBody? Type663 { get; set; }
+        public global::Phoenix.SetProjectAnnotationConfigsResponseBody? Type663 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SetDecisionLabelsRequestBody? Type664 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.DataItem5>? Type664 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SetExperimentTagRequestBody? Type665 { get; set; }
+        public global::Phoenix.DataItem5? Type665 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SetExperimentTagResponseBody? Type666 { get; set; }
+        public global::Phoenix.SetProjectAnnotationConfigsResponseBodyDataItemDiscriminator? Type666 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SetProjectAnnotationConfigsRequestBody? Type667 { get; set; }
+        public global::Phoenix.SetProjectAnnotationConfigsResponseBodyDataItemDiscriminatorType? Type667 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SetProjectAnnotationConfigsResponseBody? Type668 { get; set; }
+        public global::Phoenix.SetProjectRetentionPolicyRequestBody? Type668 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.DataItem5>? Type669 { get; set; }
+        public global::Phoenix.SetProjectRetentionPolicyResponseBody? Type669 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.DataItem5? Type670 { get; set; }
+        public global::Phoenix.SpanContext? Type670 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SetProjectAnnotationConfigsResponseBodyDataItemDiscriminator? Type671 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.SpanEvent>? Type671 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SetProjectAnnotationConfigsResponseBodyDataItemDiscriminatorType? Type672 { get; set; }
+        public global::Phoenix.SpanEvent? Type672 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SetProjectRetentionPolicyRequestBody? Type673 { get; set; }
+        public global::Phoenix.SpanAnnotation? Type673 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SetProjectRetentionPolicyResponseBody? Type674 { get; set; }
+        public global::Phoenix.SpanAnnotationSource? Type674 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SpanContext? Type675 { get; set; }
+        public global::Phoenix.SpanAnnotationAnnotatorKind? Type675 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.SpanEvent>? Type676 { get; set; }
+        public global::Phoenix.SpanAnnotationDataAnnotatorKind? Type676 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SpanEvent? Type677 { get; set; }
+        public global::Phoenix.SpanAnnotationsResponseBody? Type677 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SpanAnnotation? Type678 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.SpanAnnotation>? Type678 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SpanAnnotationSource? Type679 { get; set; }
+        public global::Phoenix.SpanDocumentAnnotationDataAnnotatorKind? Type679 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SpanAnnotationAnnotatorKind? Type680 { get; set; }
+        public global::Phoenix.SpansResponseBody? Type680 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SpanAnnotationDataAnnotatorKind? Type681 { get; set; }
+        public global::Phoenix.SubmitAgentSessionToolApprovalsRequestBody? Type681 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SpanAnnotationsResponseBody? Type682 { get; set; }
+        public global::Phoenix.SubmitAgentSessionToolApprovalsResponseBody? Type682 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.SpanAnnotation>? Type683 { get; set; }
+        public global::Phoenix.SubmitAgentSessionToolOutputsRequestBody? Type683 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SpanDocumentAnnotationDataAnnotatorKind? Type684 { get; set; }
+        public global::Phoenix.SubmitAgentSessionToolOutputsResponseBody? Type684 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SpansResponseBody? Type685 { get; set; }
+        public global::Phoenix.TextUIPartState? Type685 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SubmitAgentSessionToolApprovalsRequestBody? Type686 { get; set; }
+        public global::Phoenix.ToolCallFunction? Type686 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SubmitAgentSessionToolApprovalsResponseBody? Type687 { get; set; }
+        public global::Phoenix.ToolCallContentPartToolCallDiscriminator? Type687 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SubmitAgentSessionToolOutputsRequestBody? Type688 { get; set; }
+        public global::Phoenix.ToolCallContentPartToolCallDiscriminatorType? Type688 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SubmitAgentSessionToolOutputsResponseBody? Type689 { get; set; }
+        public global::Phoenix.AnyOf<bool?, int?, double?, string, object, global::System.Collections.Generic.IList<object>>? Type689 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TextUIPartState? Type690 { get; set; }
+        public global::Phoenix.TraceAnnotation? Type690 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ToolCallFunction? Type691 { get; set; }
+        public global::Phoenix.TraceAnnotationSource? Type691 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ToolCallContentPartToolCallDiscriminator? Type692 { get; set; }
+        public global::Phoenix.TraceAnnotationAnnotatorKind? Type692 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ToolCallContentPartToolCallDiscriminatorType? Type693 { get; set; }
+        public global::Phoenix.TraceAnnotationDataAnnotatorKind? Type693 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.AnyOf<bool?, int?, double?, string, object, global::System.Collections.Generic.IList<object>>? Type694 { get; set; }
+        public global::Phoenix.TraceAnnotationsResponseBody? Type694 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TraceAnnotation? Type695 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.TraceAnnotation>? Type695 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TraceAnnotationSource? Type696 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.TraceSpanData>? Type696 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TraceAnnotationAnnotatorKind? Type697 { get; set; }
+        public global::Phoenix.TraceSpanData? Type697 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TraceAnnotationDataAnnotatorKind? Type698 { get; set; }
+        public global::Phoenix.TransferTracesData? Type698 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TraceAnnotationsResponseBody? Type699 { get; set; }
+        public global::Phoenix.TransferTracesRequestBody? Type699 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.TraceAnnotation>? Type700 { get; set; }
+        public global::Phoenix.TransferTracesResponseBody? Type700 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.TraceSpanData>? Type701 { get; set; }
+        public global::Phoenix.UpdateAnnotationConfigResponseBody? Type701 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TraceSpanData? Type702 { get; set; }
+        public global::Phoenix.Data7? Type702 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TransferTracesData? Type703 { get; set; }
+        public global::Phoenix.UpdateAnnotationConfigResponseBodyDataDiscriminator? Type703 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TransferTracesRequestBody? Type704 { get; set; }
+        public global::Phoenix.UpdateAnnotationConfigResponseBodyDataDiscriminatorType? Type704 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TransferTracesResponseBody? Type705 { get; set; }
+        public global::Phoenix.UpdateDatasetLabelRequestBody? Type705 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpdateAnnotationConfigResponseBody? Type706 { get; set; }
+        public global::Phoenix.UpdateDatasetLabelResponseBody? Type706 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.Data7? Type707 { get; set; }
+        public global::Phoenix.UpdateDatasetSplitRequestBody? Type707 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpdateAnnotationConfigResponseBodyDataDiscriminator? Type708 { get; set; }
+        public global::Phoenix.UpdateDatasetSplitResponseBody? Type708 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpdateAnnotationConfigResponseBodyDataDiscriminatorType? Type709 { get; set; }
+        public global::Phoenix.UpdateExperimentRequestBody? Type709 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpdateDatasetLabelRequestBody? Type710 { get; set; }
+        public global::Phoenix.UpdateExperimentResponseBody? Type710 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpdateDatasetLabelResponseBody? Type711 { get; set; }
+        public global::Phoenix.UpdateProjectRequestBody? Type711 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpdateDatasetSplitRequestBody? Type712 { get; set; }
+        public global::Phoenix.UpdateProjectResponseBody? Type712 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpdateDatasetSplitResponseBody? Type713 { get; set; }
+        public global::Phoenix.UploadDatasetData? Type713 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpdateExperimentRequestBody? Type714 { get; set; }
+        public global::Phoenix.UploadDatasetResponseBody? Type714 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpdateExperimentResponseBody? Type715 { get; set; }
+        public global::Phoenix.UpsertExperimentEvaluationRequestBody? Type715 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpdateProjectRequestBody? Type716 { get; set; }
+        public global::Phoenix.UpsertExperimentEvaluationRequestBodyAnnotatorKind? Type716 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpdateProjectResponseBody? Type717 { get; set; }
+        public global::Phoenix.UpsertExperimentEvaluationResponseBody? Type717 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UploadDatasetData? Type718 { get; set; }
+        public global::Phoenix.UpsertExperimentEvaluationResponseBodyData? Type718 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UploadDatasetResponseBody? Type719 { get; set; }
+        public global::Phoenix.UpsertOrDeleteSecretsRequest? Type719 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpsertExperimentEvaluationRequestBody? Type720 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.SecretKeyValue>? Type720 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpsertExperimentEvaluationRequestBodyAnnotatorKind? Type721 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.AnyOf<string, int?>>? Type721 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpsertExperimentEvaluationResponseBody? Type722 { get; set; }
+        public global::Phoenix.AnyOf<string, int?>? Type722 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpsertExperimentEvaluationResponseBodyData? Type723 { get; set; }
+        public global::Phoenix.AgentErrorChunk? Type723 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UpsertOrDeleteSecretsRequest? Type724 { get; set; }
+        public global::Phoenix.AgentErrorData? Type724 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.SecretKeyValue>? Type725 { get; set; }
+        public global::Phoenix.BindingCounts? Type725 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.AnyOf<string, int?>>? Type726 { get; set; }
+        public global::Phoenix.PhoenixToolCallCallbackProviderMetadata? Type726 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.AnyOf<string, int?>? Type727 { get; set; }
+        public global::Phoenix.PhoenixToolCallCallbackProviderMetadataToolExecutionEnvironment? Type727 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.AgentErrorChunk? Type728 { get; set; }
+        public global::Phoenix.PhoenixToolCallProviderMetadata? Type728 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.AgentErrorData? Type729 { get; set; }
+        public global::Phoenix.PhoenixToolCallProviderMetadataToolExecutionEnvironment? Type729 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.BindingCounts? Type730 { get; set; }
+        public global::Phoenix.ProblemDetail? Type730 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PhoenixToolCallCallbackProviderMetadata? Type731 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.ProblemFieldError>? Type731 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PhoenixToolCallCallbackProviderMetadataToolExecutionEnvironment? Type732 { get; set; }
+        public global::Phoenix.ProblemFieldError? Type732 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PhoenixToolCallProviderMetadata? Type733 { get; set; }
+        public global::Phoenix.SessionSummaryChunk? Type733 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PhoenixToolCallProviderMetadataToolExecutionEnvironment? Type734 { get; set; }
+        public global::Phoenix.TranscriptPersistedChunk? Type734 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ProblemDetail? Type735 { get; set; }
+        public global::Phoenix.TranscriptPersistedData? Type735 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.ProblemFieldError>? Type736 { get; set; }
+        public global::Phoenix.UploadDatasetRequest? Type736 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ProblemFieldError? Type737 { get; set; }
+        public global::Phoenix.UploadDatasetRequestAction? Type737 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SessionSummaryChunk? Type738 { get; set; }
+        public global::System.Collections.Generic.IList<global::Phoenix.OneOf<string, global::System.Collections.Generic.IList<string>>?>? Type738 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TranscriptPersistedChunk? Type739 { get; set; }
+        public global::Phoenix.OneOf<string, global::System.Collections.Generic.IList<string>>? Type739 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.TranscriptPersistedData? Type740 { get; set; }
+        public global::Phoenix.UploadDatasetRequest2? Type740 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UploadDatasetRequest? Type741 { get; set; }
+        public byte[]? Type741 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UploadDatasetRequestAction? Type742 { get; set; }
+        public global::Phoenix.CreateEvaluatorRequest? Type742 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Phoenix.OneOf<string, global::System.Collections.Generic.IList<string>>?>? Type743 { get; set; }
+        public global::Phoenix.CreateEvaluatorRequestDiscriminator? Type743 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OneOf<string, global::System.Collections.Generic.IList<string>>? Type744 { get; set; }
+        public global::Phoenix.CreateEvaluatorRequestDiscriminatorType? Type744 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.UploadDatasetRequest2? Type745 { get; set; }
+        public global::Phoenix.PatchEvaluatorRequest? Type745 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public byte[]? Type746 { get; set; }
+        public global::Phoenix.PatchEvaluatorRequestDiscriminator? Type746 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.CreateEvaluatorRequest? Type747 { get; set; }
+        public global::Phoenix.PatchEvaluatorRequestDiscriminatorType? Type747 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.CreateEvaluatorRequestDiscriminator? Type748 { get; set; }
+        public global::Phoenix.DeleteSpanAnnotationsAnnotatorKind? Type748 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.CreateEvaluatorRequestDiscriminatorType? Type749 { get; set; }
+        public global::Phoenix.DeleteTraceAnnotationsAnnotatorKind? Type749 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchEvaluatorRequest? Type750 { get; set; }
+        public global::Phoenix.DeleteSessionAnnotationsAnnotatorKind? Type750 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchEvaluatorRequestDiscriminator? Type751 { get; set; }
+        public global::Phoenix.GetEvaluatorsType? Type751 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.PatchEvaluatorRequestDiscriminatorType? Type752 { get; set; }
+        public global::Phoenix.ListProjectTracesSort? Type752 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.DeleteSpanAnnotationsAnnotatorKind? Type753 { get; set; }
+        public global::Phoenix.ListProjectTracesOrder? Type753 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.DeleteTraceAnnotationsAnnotatorKind? Type754 { get; set; }
+        public global::Phoenix.SpanSearchSort? Type754 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.DeleteSessionAnnotationsAnnotatorKind? Type755 { get; set; }
+        public global::Phoenix.SpanSearchOrder? Type755 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.GetEvaluatorsType? Type756 { get; set; }
+        public global::Phoenix.GetSpansSort? Type756 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListProjectTracesSort? Type757 { get; set; }
+        public global::Phoenix.GetSpansOrder? Type757 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.ListProjectTracesOrder? Type758 { get; set; }
+        public global::Phoenix.GetModelProvidersModelType? Type758 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.SpanSearchSort? Type759 { get; set; }
-        /// <summary>
-        ///
-        /// </summary>
-        public global::Phoenix.SpanSearchOrder? Type760 { get; set; }
-        /// <summary>
-        ///
-        /// </summary>
-        public global::Phoenix.GetSpansSort? Type761 { get; set; }
-        /// <summary>
-        ///
-        /// </summary>
-        public global::Phoenix.GetSpansOrder? Type762 { get; set; }
-        /// <summary>
-        ///
-        /// </summary>
-        public global::Phoenix.GetModelProvidersModelType? Type763 { get; set; }
-        /// <summary>
-        ///
-        /// </summary>
-        public global::Phoenix.ListProjectSessionsOrder? Type764 { get; set; }
+        public global::Phoenix.ListProjectSessionsOrder? Type759 { get; set; }
 
         /// <summary>
         ///
@@ -3295,7 +3275,7 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.ProjectWithCost>? ListType49 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.Project>? ListType49 { get; set; }
         /// <summary>
         ///
         /// </summary>
@@ -3403,82 +3383,78 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.ProjectCostDetail>? ListType76 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.ProjectEvaluator>? ListType76 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.ProjectEvaluator>? ListType77 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.PromptMessage>? ListType77 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.PromptMessage>? ListType78 { get; set; }
+        public global::Phoenix.AnyOf<string, global::System.Collections.Generic.List<global::Phoenix.ContentVariant2Item>>? ListType78 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.AnyOf<string, global::System.Collections.Generic.List<global::Phoenix.ContentVariant2Item>>? ListType79 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.ContentVariant2Item>? ListType79 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.ContentVariant2Item>? ListType80 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.ToolsItem>? ListType80 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.ToolsItem>? ListType81 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.SandboxConfig>? ListType81 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.SandboxConfig>? ListType82 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.SessionAnnotation>? ListType82 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.SessionAnnotation>? ListType83 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.SessionTraceData>? ListType83 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.SessionTraceData>? ListType84 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.DataItem5>? ListType84 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.DataItem5>? ListType85 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.SpanEvent>? ListType85 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.SpanEvent>? ListType86 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.SpanAnnotation>? ListType86 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.SpanAnnotation>? ListType87 { get; set; }
+        public global::Phoenix.AnyOf<bool?, int?, double?, string, object, global::System.Collections.Generic.List<object>>? ListType87 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.AnyOf<bool?, int?, double?, string, object, global::System.Collections.Generic.List<object>>? ListType88 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.TraceAnnotation>? ListType88 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.TraceAnnotation>? ListType89 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.TraceSpanData>? ListType89 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.TraceSpanData>? ListType90 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.SecretKeyValue>? ListType90 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.SecretKeyValue>? ListType91 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.AnyOf<string, int?>>? ListType91 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.AnyOf<string, int?>>? ListType92 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.ProblemFieldError>? ListType92 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.ProblemFieldError>? ListType93 { get; set; }
+        public global::System.Collections.Generic.List<global::Phoenix.OneOf<string, global::System.Collections.Generic.List<string>>?>? ListType93 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Phoenix.OneOf<string, global::System.Collections.Generic.List<string>>?>? ListType94 { get; set; }
-        /// <summary>
-        ///
-        /// </summary>
-        public global::Phoenix.OneOf<string, global::System.Collections.Generic.List<string>>? ListType95 { get; set; }
+        public global::Phoenix.OneOf<string, global::System.Collections.Generic.List<string>>? ListType94 { get; set; }
     }
 }

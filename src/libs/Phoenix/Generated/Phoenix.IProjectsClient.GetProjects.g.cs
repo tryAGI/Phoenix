@@ -30,14 +30,6 @@ namespace Phoenix
         /// <param name="nameContains">
         /// Return only projects whose name contains this substring (case-insensitive).
         /// </param>
-        /// <param name="includeCost">
-        /// Include prompt, completion, and total costs (USD) and token counts.<br/>
-        /// Default Value: false
-        /// </param>
-        /// <param name="includeCostDetails">
-        /// Include the cost summary and details by token type and prompt or completion.<br/>
-        /// Default Value: false
-        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Phoenix.ApiException"></exception>
@@ -48,8 +40,6 @@ namespace Phoenix
             bool? includeDatasetEvaluatorProjects = default,
             bool? includeProjectEvaluatorTraceProjects = default,
             string? nameContains = default,
-            bool? includeCost = default,
-            bool? includeCostDetails = default,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
@@ -78,14 +68,6 @@ namespace Phoenix
         /// <param name="nameContains">
         /// Return only projects whose name contains this substring (case-insensitive).
         /// </param>
-        /// <param name="includeCost">
-        /// Include prompt, completion, and total costs (USD) and token counts.<br/>
-        /// Default Value: false
-        /// </param>
-        /// <param name="includeCostDetails">
-        /// Include the cost summary and details by token type and prompt or completion.<br/>
-        /// Default Value: false
-        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Phoenix.ApiException"></exception>
@@ -96,8 +78,6 @@ namespace Phoenix
             bool? includeDatasetEvaluatorProjects = default,
             bool? includeProjectEvaluatorTraceProjects = default,
             string? nameContains = default,
-            bool? includeCost = default,
-            bool? includeCostDetails = default,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

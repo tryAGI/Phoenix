@@ -13,7 +13,7 @@ namespace Phoenix
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("data")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Phoenix.ProjectWithCost Data { get; set; }
+        public required global::Phoenix.Project Data { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -29,7 +29,7 @@ namespace Phoenix
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public GetProjectResponseBody(
-            global::Phoenix.ProjectWithCost data)
+            global::Phoenix.Project data)
         {
             this.Data = data ?? throw new global::System.ArgumentNullException(nameof(data));
         }
