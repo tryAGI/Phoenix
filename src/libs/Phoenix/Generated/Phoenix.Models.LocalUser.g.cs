@@ -61,12 +61,6 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("password")]
-        public string? Password { get; set; }
-
-        /// <summary>
-        ///
-        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("password_needs_reset")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required bool PasswordNeedsReset { get; set; }
@@ -87,7 +81,6 @@ namespace Phoenix
         /// <param name="username"></param>
         /// <param name="role"></param>
         /// <param name="passwordNeedsReset"></param>
-        /// <param name="password"></param>
         /// <param name="authMethod"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -100,7 +93,6 @@ namespace Phoenix
             string username,
             global::Phoenix.LocalUserRole role,
             bool passwordNeedsReset,
-            string? password,
             string authMethod = "LOCAL")
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
@@ -110,7 +102,6 @@ namespace Phoenix
             this.Username = username ?? throw new global::System.ArgumentNullException(nameof(username));
             this.Role = role;
             this.AuthMethod = authMethod;
-            this.Password = password;
             this.PasswordNeedsReset = passwordNeedsReset;
         }
 

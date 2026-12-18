@@ -12,9 +12,9 @@ namespace Phoenix
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("user")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Phoenix.JsonConverters.UserJsonConverter))]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Phoenix.JsonConverters.User2JsonConverter))]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Phoenix.User User { get; set; }
+        public required global::Phoenix.User2 User { get; set; }
 
         /// <summary>
         /// Default Value: true
@@ -39,7 +39,7 @@ namespace Phoenix
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CreateUserRequestBody(
-            global::Phoenix.User user,
+            global::Phoenix.User2 user,
             bool? sendWelcomeEmail)
         {
             this.User = user;
