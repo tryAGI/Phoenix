@@ -69,6 +69,22 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotateTracesResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.InsertedTraceAnnotation>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.InsertedTraceAnnotation))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigEventType), TypeInfoPropertyName = "AnnotationConfigEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigEventAction), TypeInfoPropertyName = "AnnotationConfigEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor14), TypeInfoPropertyName = "Actor142")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserActor))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemApiKeyActor))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemActor))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigEventActorDiscriminatorType), TypeInfoPropertyName = "AnnotationConfigEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigEventData))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfig), TypeInfoPropertyName = "AnnotationConfig2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CategoricalAnnotationConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ContinuousAnnotationConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.FreeformAnnotationConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigEventDataAnnotationConfigDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigEventDataAnnotationConfigDiscriminatorType), TypeInfoPropertyName = "AnnotationConfigEventDataAnnotationConfigDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationResult))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnonymousUser))]
@@ -78,9 +94,6 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AppContext))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AssignAnnotationConfigToProjectResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Data8), TypeInfoPropertyName = "Data82")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CategoricalAnnotationConfig))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ContinuousAnnotationConfig))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.FreeformAnnotationConfig))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AssignAnnotationConfigToProjectResponseBodyDataDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AssignAnnotationConfigToProjectResponseBodyDataDiscriminatorType), TypeInfoPropertyName = "AssignAnnotationConfigToProjectResponseBodyDataDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AssistantMessageMetadataUsage))]
@@ -254,7 +267,7 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.TraceNoteData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CreateTraceNoteResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CreateUserRequestBody))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.User), TypeInfoPropertyName = "User2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.User2), TypeInfoPropertyName = "User22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.LocalUserData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.OAuth2UserData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.LDAPUserData))]
@@ -271,6 +284,13 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CreatedCodeEvaluatorVersionResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProvider))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderSdk), TypeInfoPropertyName = "CustomModelProviderSdk2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderEventType), TypeInfoPropertyName = "CustomModelProviderEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderEventAction), TypeInfoPropertyName = "CustomModelProviderEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor19), TypeInfoPropertyName = "Actor192")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderEventActorDiscriminatorType), TypeInfoPropertyName = "CustomModelProviderEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderEventData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DataUIPart))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Dataset))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluator))]
@@ -279,12 +299,32 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.OutputConfigsVariant1Item), TypeInfoPropertyName = "OutputConfigsVariant1Item2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorOutputConfigsVariant1ItemDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorOutputConfigsVariant1ItemDiscriminatorType), TypeInfoPropertyName = "DatasetEvaluatorOutputConfigsVariant1ItemDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorEventType), TypeInfoPropertyName = "DatasetEvaluatorEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorEventAction), TypeInfoPropertyName = "DatasetEvaluatorEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor15), TypeInfoPropertyName = "Actor152")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorEventActorDiscriminatorType), TypeInfoPropertyName = "DatasetEvaluatorEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorEventData))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.NamedParentReference))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorsResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.DatasetEvaluator>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEventType), TypeInfoPropertyName = "DatasetEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEventAction), TypeInfoPropertyName = "DatasetEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor2), TypeInfoPropertyName = "Actor22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEventActorDiscriminatorType), TypeInfoPropertyName = "DatasetEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEventData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetExample))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetExampleSource))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetVersion))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetVersionEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor12), TypeInfoPropertyName = "Actor122")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetVersionEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetVersionEventActorDiscriminatorType), TypeInfoPropertyName = "DatasetVersionEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetVersionEventData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetWithExampleCount))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionChoiceOption))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionChoiceQuestion))]
@@ -300,6 +340,13 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.OutputConfigsItem6), TypeInfoPropertyName = "OutputConfigsItem62")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEvaluatorDefinitionOutputConfigDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEvaluatorDefinitionOutputConfigDiscriminatorType), TypeInfoPropertyName = "DecisionEvaluatorDefinitionOutputConfigDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEventType), TypeInfoPropertyName = "DecisionEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEventAction), TypeInfoPropertyName = "DecisionEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor4), TypeInfoPropertyName = "Actor42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEventActorDiscriminatorType), TypeInfoPropertyName = "DecisionEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEventData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionJsonState))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionLabel))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionLabelData))]
@@ -332,6 +379,19 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.QuestionsItem2), TypeInfoPropertyName = "QuestionsItem22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionDataQuestionDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionDataQuestionDiscriminatorType), TypeInfoPropertyName = "DecisionVersionDataQuestionDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor13), TypeInfoPropertyName = "Actor132")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionEventActorDiscriminatorType), TypeInfoPropertyName = "DecisionVersionEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionEventData))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionTagEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionTagEventType), TypeInfoPropertyName = "DecisionVersionTagEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionTagEventAction), TypeInfoPropertyName = "DecisionVersionTagEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor18), TypeInfoPropertyName = "Actor182")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionTagEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionTagEventActorDiscriminatorType), TypeInfoPropertyName = "DecisionVersionTagEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionTagEventData))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ParentReference))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DeleteAnnotationConfigResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Data6), TypeInfoPropertyName = "Data62")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DeleteAnnotationConfigResponseBodyDataDiscriminator))]
@@ -354,7 +414,24 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DataItem2), TypeInfoPropertyName = "DataItem22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorDefinitionsResponseBodyDataItemDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorDefinitionsResponseBodyDataItemDiscriminatorType), TypeInfoPropertyName = "EvaluatorDefinitionsResponseBodyDataItemDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorEventType), TypeInfoPropertyName = "EvaluatorEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorEventAction), TypeInfoPropertyName = "EvaluatorEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor5), TypeInfoPropertyName = "Actor52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorEventActorDiscriminatorType), TypeInfoPropertyName = "EvaluatorEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorEventData))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Evaluator), TypeInfoPropertyName = "Evaluator2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorEventDataEvaluatorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorEventDataEvaluatorDiscriminatorType), TypeInfoPropertyName = "EvaluatorEventDataEvaluatorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentEvaluationResult))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentEventType), TypeInfoPropertyName = "ExperimentEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentEventAction), TypeInfoPropertyName = "ExperimentEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor6), TypeInfoPropertyName = "Actor62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentEventActorDiscriminatorType), TypeInfoPropertyName = "ExperimentEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentEventData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentRun))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentTag))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.FileUIPart))]
@@ -434,6 +511,32 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ValidationError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<int>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.LDAPUserRole), TypeInfoPropertyName = "LDAPUserRole2")]
+    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>>), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_198866db9addcf54")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_faea56e939e4c398")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_1873dc82871ea34e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>), TypeInfoPropertyName = "StepStartUIPart_1023cff21bdca7d4")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_3d85a0fe326f6ee5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>), TypeInfoPropertyName = "StepStartUIPart_bc3aa05c8ac58594")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string?>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>?), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_97ffa9ad92186672")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>?), TypeInfoPropertyName = "StepStartUIPart_70bb74bf04dc68d4")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>?), TypeInfoPropertyName = "StepStartUIPart_6cbf993acdef2ce4")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>>), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_811717ac8070147c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_d7a2cfec0a90ed64")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_290b1268de5c71fc")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string?>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.LDAPUserDataRole), TypeInfoPropertyName = "LDAPUserDataRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.LLMEvaluatorPrompt))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Selector), TypeInfoPropertyName = "Selector2_3")]
@@ -511,32 +614,6 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<long?, string>), TypeInfoPropertyName = "AnyOfInt64String2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(long))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.OtlpKind), TypeInfoPropertyName = "OtlpKind2")]
-    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>>), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_198866db9addcf54")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_faea56e939e4c398")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_1873dc82871ea34e")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>), TypeInfoPropertyName = "StepStartUIPart_1023cff21bdca7d4")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_3d85a0fe326f6ee5")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>), TypeInfoPropertyName = "StepStartUIPart_bc3aa05c8ac58594")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string?>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>?), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_97ffa9ad92186672")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>?), TypeInfoPropertyName = "StepStartUIPart_70bb74bf04dc68d4")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>?), TypeInfoPropertyName = "StepStartUIPart_6cbf993acdef2ce4")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>>), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_811717ac8070147c")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_d7a2cfec0a90ed64")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_290b1268de5c71fc")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string?>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.OtlpSpan))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.OtlpEvent>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.OtlpKind?, int?>), TypeInfoPropertyName = "AnyOfOtlpKindInt322")]
@@ -588,9 +665,23 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.PlaygroundEvaluatorUIContext>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorEvaluatorType), TypeInfoPropertyName = "ProjectEvaluatorEvaluatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorEventType), TypeInfoPropertyName = "ProjectEvaluatorEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorEventAction), TypeInfoPropertyName = "ProjectEvaluatorEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor16), TypeInfoPropertyName = "Actor162")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorEventActorDiscriminatorType), TypeInfoPropertyName = "ProjectEvaluatorEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorEventData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorsResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.ProjectEvaluator>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEventType), TypeInfoPropertyName = "ProjectEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEventAction), TypeInfoPropertyName = "ProjectEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor3), TypeInfoPropertyName = "Actor32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEventActorDiscriminatorType), TypeInfoPropertyName = "ProjectEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEventData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectRetentionPolicyData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptAnthropicInvocationParameters))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptAnthropicInvocationParametersContent))]
@@ -618,6 +709,13 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptDeepSeekInvocationParameters))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptDeepSeekInvocationParametersContent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptDeepSeekInvocationParametersContentReasoningEffort), TypeInfoPropertyName = "PromptDeepSeekInvocationParametersContentReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptEventType), TypeInfoPropertyName = "PromptEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptEventAction), TypeInfoPropertyName = "PromptEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor), TypeInfoPropertyName = "Actor2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptEventActorDiscriminatorType), TypeInfoPropertyName = "PromptEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptEventData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptFireworksInvocationParameters))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptFireworksInvocationParametersContent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptFireworksInvocationParametersContentReasoningEffort), TypeInfoPropertyName = "PromptFireworksInvocationParametersContentReasoningEffort2")]
@@ -694,6 +792,18 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ResponseFormatVariant12))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionDataResponseFormatVariant1Discriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionDataResponseFormatVariant1DiscriminatorType), TypeInfoPropertyName = "PromptVersionDataResponseFormatVariant1DiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor10), TypeInfoPropertyName = "Actor102")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionEventActorDiscriminatorType), TypeInfoPropertyName = "PromptVersionEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionEventData))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionTagEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionTagEventType), TypeInfoPropertyName = "PromptVersionTagEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionTagEventAction), TypeInfoPropertyName = "PromptVersionTagEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor17), TypeInfoPropertyName = "Actor172")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionTagEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionTagEventActorDiscriminatorType), TypeInfoPropertyName = "PromptVersionTagEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionTagEventData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptXAIInvocationParametersContent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptXAIInvocationParametersContentReasoningEffort), TypeInfoPropertyName = "PromptXAIInvocationParametersContentReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptZAIInvocationParametersContent))]
@@ -702,6 +812,13 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ResponseBodyUpsertOrDeleteSecretsResult))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UpsertOrDeleteSecretsResult))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigEventType), TypeInfoPropertyName = "SandboxConfigEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigEventAction), TypeInfoPropertyName = "SandboxConfigEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor11), TypeInfoPropertyName = "Actor112")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigEventActorDiscriminatorType), TypeInfoPropertyName = "SandboxConfigEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigEventData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigsResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.SandboxConfig>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SecretKeyValue))]
@@ -741,6 +858,13 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SubmitAgentSessionToolApprovalsResponseBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SubmitAgentSessionToolOutputsRequestBody))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SubmitAgentSessionToolOutputsResponseBody))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemApiKeyEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemApiKeyEventType), TypeInfoPropertyName = "SystemApiKeyEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemApiKeyEventAction), TypeInfoPropertyName = "SystemApiKeyEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor9), TypeInfoPropertyName = "Actor92")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemApiKeyEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemApiKeyEventActorDiscriminatorType), TypeInfoPropertyName = "SystemApiKeyEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemApiKeyEventData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.TextUIPartState), TypeInfoPropertyName = "TextUIPartState2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ToolCallFunction))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ToolCallContentPartToolCallDiscriminator))]
@@ -777,8 +901,30 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UpsertExperimentEvaluationResponseBodyData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UpsertOrDeleteSecretsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.SecretKeyValue>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserApiKeyEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserApiKeyEventType), TypeInfoPropertyName = "UserApiKeyEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserApiKeyEventAction), TypeInfoPropertyName = "UserApiKeyEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor7), TypeInfoPropertyName = "Actor72")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserApiKeyEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserApiKeyEventActorDiscriminatorType), TypeInfoPropertyName = "UserApiKeyEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserApiKeyEventData))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserEventType), TypeInfoPropertyName = "UserEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserEventAction), TypeInfoPropertyName = "UserEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor20), TypeInfoPropertyName = "Actor202")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserEventActorDiscriminatorType), TypeInfoPropertyName = "UserEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserEventData))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.User), TypeInfoPropertyName = "User2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserEventDataUserDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserEventDataUserDiscriminatorAuthMethod), TypeInfoPropertyName = "UserEventDataUserDiscriminatorAuthMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<string, int?>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<string, int?>), TypeInfoPropertyName = "AnyOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.WebhookTestEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor8), TypeInfoPropertyName = "Actor82")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.WebhookTestEventActorDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.WebhookTestEventActorDiscriminatorType), TypeInfoPropertyName = "WebhookTestEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.WebhookTestEventData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AgentErrorChunk))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AgentErrorData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.BindingCounts))]
@@ -816,11 +962,143 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetSpansOrder), TypeInfoPropertyName = "GetSpansOrder2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetModelProvidersModelType), TypeInfoPropertyName = "GetModelProvidersModelType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ListProjectSessionsOrder), TypeInfoPropertyName = "ListProjectSessionsOrder2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ProjectEvent, global::Phoenix.ProjectCreatedRequest2>), TypeInfoPropertyName = "AllOfProjectEventProjectCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ProjectEvent, global::Phoenix.ProjectUpdatedRequest2>), TypeInfoPropertyName = "AllOfProjectEventProjectUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ProjectEvent, global::Phoenix.ProjectDeletedRequest2>), TypeInfoPropertyName = "AllOfProjectEventProjectDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetEvent, global::Phoenix.DatasetCreatedRequest2>), TypeInfoPropertyName = "AllOfDatasetEventDatasetCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetEvent, global::Phoenix.DatasetUpdatedRequest2>), TypeInfoPropertyName = "AllOfDatasetEventDatasetUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetEvent, global::Phoenix.DatasetDeletedRequest2>), TypeInfoPropertyName = "AllOfDatasetEventDatasetDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetVersionEvent, global::Phoenix.DatasetVersionCreatedRequest2>), TypeInfoPropertyName = "AllOfDatasetVersionEventDatasetVersionCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetVersionCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ExperimentEvent, global::Phoenix.ExperimentCreatedRequest2>), TypeInfoPropertyName = "AllOfExperimentEventExperimentCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ExperimentEvent, global::Phoenix.ExperimentUpdatedRequest2>), TypeInfoPropertyName = "AllOfExperimentEventExperimentUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ExperimentEvent, global::Phoenix.ExperimentDeletedRequest2>), TypeInfoPropertyName = "AllOfExperimentEventExperimentDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptEvent, global::Phoenix.PromptCreatedRequest2>), TypeInfoPropertyName = "AllOfPromptEventPromptCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptEvent, global::Phoenix.PromptUpdatedRequest2>), TypeInfoPropertyName = "AllOfPromptEventPromptUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptEvent, global::Phoenix.PromptDeletedRequest2>), TypeInfoPropertyName = "AllOfPromptEventPromptDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptVersionEvent, global::Phoenix.PromptVersionCreatedRequest2>), TypeInfoPropertyName = "AllOfPromptVersionEventPromptVersionCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptVersionTagEvent, global::Phoenix.PromptVersionTagCreatedRequest2>), TypeInfoPropertyName = "AllOfPromptVersionTagEventPromptVersionTagCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionTagCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptVersionTagEvent, global::Phoenix.PromptVersionTagUpdatedRequest2>), TypeInfoPropertyName = "AllOfPromptVersionTagEventPromptVersionTagUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionTagUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptVersionTagEvent, global::Phoenix.PromptVersionTagDeletedRequest2>), TypeInfoPropertyName = "AllOfPromptVersionTagEventPromptVersionTagDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionTagDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionEvent, global::Phoenix.DecisionCreatedRequest2>), TypeInfoPropertyName = "AllOfDecisionEventDecisionCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionEvent, global::Phoenix.DecisionUpdatedRequest2>), TypeInfoPropertyName = "AllOfDecisionEventDecisionUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionEvent, global::Phoenix.DecisionDeletedRequest2>), TypeInfoPropertyName = "AllOfDecisionEventDecisionDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionVersionEvent, global::Phoenix.DecisionVersionCreatedRequest2>), TypeInfoPropertyName = "AllOfDecisionVersionEventDecisionVersionCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionVersionTagEvent, global::Phoenix.DecisionVersionTagCreatedRequest2>), TypeInfoPropertyName = "AllOfDecisionVersionTagEventDecisionVersionTagCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionTagCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionVersionTagEvent, global::Phoenix.DecisionVersionTagUpdatedRequest2>), TypeInfoPropertyName = "AllOfDecisionVersionTagEventDecisionVersionTagUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionTagUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionVersionTagEvent, global::Phoenix.DecisionVersionTagDeletedRequest2>), TypeInfoPropertyName = "AllOfDecisionVersionTagEventDecisionVersionTagDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionTagDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.EvaluatorEvent, global::Phoenix.EvaluatorCreatedRequest2>), TypeInfoPropertyName = "AllOfEvaluatorEventEvaluatorCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.EvaluatorEvent, global::Phoenix.EvaluatorUpdatedRequest2>), TypeInfoPropertyName = "AllOfEvaluatorEventEvaluatorUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.EvaluatorEvent, global::Phoenix.EvaluatorDeletedRequest2>), TypeInfoPropertyName = "AllOfEvaluatorEventEvaluatorDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ProjectEvaluatorEvent, global::Phoenix.ProjectEvaluatorCreatedRequest2>), TypeInfoPropertyName = "AllOfProjectEvaluatorEventProjectEvaluatorCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ProjectEvaluatorEvent, global::Phoenix.ProjectEvaluatorUpdatedRequest2>), TypeInfoPropertyName = "AllOfProjectEvaluatorEventProjectEvaluatorUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ProjectEvaluatorEvent, global::Phoenix.ProjectEvaluatorDeletedRequest2>), TypeInfoPropertyName = "AllOfProjectEvaluatorEventProjectEvaluatorDeletedRequest22")]
+    internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>>), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_198866db9addcf54")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_faea56e939e4c398")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_1873dc82871ea34e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>), TypeInfoPropertyName = "StepStartUIPart_1023cff21bdca7d4")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_3d85a0fe326f6ee5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>), TypeInfoPropertyName = "StepStartUIPart_bc3aa05c8ac58594")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string?>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>?), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_97ffa9ad92186672")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>?), TypeInfoPropertyName = "StepStartUIPart_70bb74bf04dc68d4")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>?), TypeInfoPropertyName = "StepStartUIPart_6cbf993acdef2ce4")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>>), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_811717ac8070147c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_d7a2cfec0a90ed64")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_290b1268de5c71fc")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string?>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetEvaluatorEvent, global::Phoenix.DatasetEvaluatorCreatedRequest2>), TypeInfoPropertyName = "AllOfDatasetEvaluatorEventDatasetEvaluatorCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetEvaluatorEvent, global::Phoenix.DatasetEvaluatorUpdatedRequest2>), TypeInfoPropertyName = "AllOfDatasetEvaluatorEventDatasetEvaluatorUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetEvaluatorEvent, global::Phoenix.DatasetEvaluatorDeletedRequest2>), TypeInfoPropertyName = "AllOfDatasetEvaluatorEventDatasetEvaluatorDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.AnnotationConfigEvent, global::Phoenix.AnnotationConfigCreatedRequest2>), TypeInfoPropertyName = "AllOfAnnotationConfigEventAnnotationConfigCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.AnnotationConfigEvent, global::Phoenix.AnnotationConfigUpdatedRequest2>), TypeInfoPropertyName = "AllOfAnnotationConfigEventAnnotationConfigUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.AnnotationConfigEvent, global::Phoenix.AnnotationConfigDeletedRequest2>), TypeInfoPropertyName = "AllOfAnnotationConfigEventAnnotationConfigDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.UserEvent, global::Phoenix.UserCreatedRequest2>), TypeInfoPropertyName = "AllOfUserEventUserCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.UserEvent, global::Phoenix.UserUpdatedRequest2>), TypeInfoPropertyName = "AllOfUserEventUserUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.UserEvent, global::Phoenix.UserDeletedRequest2>), TypeInfoPropertyName = "AllOfUserEventUserDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.UserApiKeyEvent, global::Phoenix.UserApiKeyCreatedRequest2>), TypeInfoPropertyName = "AllOfUserApiKeyEventUserApiKeyCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserApiKeyCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.UserApiKeyEvent, global::Phoenix.UserApiKeyDeletedRequest2>), TypeInfoPropertyName = "AllOfUserApiKeyEventUserApiKeyDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserApiKeyDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.SystemApiKeyEvent, global::Phoenix.SystemApiKeyCreatedRequest2>), TypeInfoPropertyName = "AllOfSystemApiKeyEventSystemApiKeyCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemApiKeyCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.SystemApiKeyEvent, global::Phoenix.SystemApiKeyDeletedRequest2>), TypeInfoPropertyName = "AllOfSystemApiKeyEventSystemApiKeyDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemApiKeyDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.CustomModelProviderEvent, global::Phoenix.CustomModelProviderCreatedRequest2>), TypeInfoPropertyName = "AllOfCustomModelProviderEventCustomModelProviderCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.CustomModelProviderEvent, global::Phoenix.CustomModelProviderUpdatedRequest2>), TypeInfoPropertyName = "AllOfCustomModelProviderEventCustomModelProviderUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.CustomModelProviderEvent, global::Phoenix.CustomModelProviderDeletedRequest2>), TypeInfoPropertyName = "AllOfCustomModelProviderEventCustomModelProviderDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.SandboxConfigEvent, global::Phoenix.SandboxConfigCreatedRequest2>), TypeInfoPropertyName = "AllOfSandboxConfigEventSandboxConfigCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigCreatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.SandboxConfigEvent, global::Phoenix.SandboxConfigUpdatedRequest2>), TypeInfoPropertyName = "AllOfSandboxConfigEventSandboxConfigUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigUpdatedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.SandboxConfigEvent, global::Phoenix.SandboxConfigDeletedRequest2>), TypeInfoPropertyName = "AllOfSandboxConfigEventSandboxConfigDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigDeletedRequest2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.WebhookTestEvent, global::Phoenix.WebhookTestRequest2>), TypeInfoPropertyName = "AllOfWebhookTestEventWebhookTestRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.WebhookTestRequest2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AgentModelSelection?), TypeInfoPropertyName = "NullableAgentModelSelection2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AgentModelSelectionDiscriminatorProviderType?), TypeInfoPropertyName = "NullableAgentModelSelectionDiscriminatorProviderType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AgentSessionConflictErrorCode?), TypeInfoPropertyName = "NullableAgentSessionConflictErrorCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigEventType?), TypeInfoPropertyName = "NullableAnnotationConfigEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigEventAction?), TypeInfoPropertyName = "NullableAnnotationConfigEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor14?), TypeInfoPropertyName = "NullableActor142")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableAnnotationConfigEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfig?), TypeInfoPropertyName = "NullableAnnotationConfig2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnnotationConfigEventDataAnnotationConfigDiscriminatorType?), TypeInfoPropertyName = "NullableAnnotationConfigEventDataAnnotationConfigDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Data8?), TypeInfoPropertyName = "NullableData82")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AssignAnnotationConfigToProjectResponseBodyDataDiscriminatorType?), TypeInfoPropertyName = "NullableAssignAnnotationConfigToProjectResponseBodyDataDiscriminatorType2")]
@@ -849,18 +1127,36 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.OutputConfigsVariant1Item3?), TypeInfoPropertyName = "NullableOutputConfigsVariant1Item32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CreateDatasetEvaluatorRequestOutputConfigsVariant1ItemDiscriminatorType?), TypeInfoPropertyName = "NullableCreateDatasetEvaluatorRequestOutputConfigsVariant1ItemDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluationTarget?), TypeInfoPropertyName = "NullableEvaluationTarget2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.User?), TypeInfoPropertyName = "NullableUser2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.User2?), TypeInfoPropertyName = "NullableUser22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CreateUserRequestBodyUserDiscriminatorAuthMethod?), TypeInfoPropertyName = "NullableCreateUserRequestBodyUserDiscriminatorAuthMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Data2?), TypeInfoPropertyName = "NullableData22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CreateUserResponseBodyDataDiscriminatorAuthMethod?), TypeInfoPropertyName = "NullableCreateUserResponseBodyDataDiscriminatorAuthMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderSdk?), TypeInfoPropertyName = "NullableCustomModelProviderSdk2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderEventType?), TypeInfoPropertyName = "NullableCustomModelProviderEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderEventAction?), TypeInfoPropertyName = "NullableCustomModelProviderEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor19?), TypeInfoPropertyName = "NullableActor192")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.CustomModelProviderEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableCustomModelProviderEventActorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorEvaluatorType?), TypeInfoPropertyName = "NullableDatasetEvaluatorEvaluatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.OutputConfigsVariant1Item?), TypeInfoPropertyName = "NullableOutputConfigsVariant1Item2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorOutputConfigsVariant1ItemDiscriminatorType?), TypeInfoPropertyName = "NullableDatasetEvaluatorOutputConfigsVariant1ItemDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorEventType?), TypeInfoPropertyName = "NullableDatasetEvaluatorEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorEventAction?), TypeInfoPropertyName = "NullableDatasetEvaluatorEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor15?), TypeInfoPropertyName = "NullableActor152")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEvaluatorEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableDatasetEvaluatorEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEventType?), TypeInfoPropertyName = "NullableDatasetEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEventAction?), TypeInfoPropertyName = "NullableDatasetEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor2?), TypeInfoPropertyName = "NullableActor22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableDatasetEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor12?), TypeInfoPropertyName = "NullableActor122")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DatasetVersionEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableDatasetVersionEventActorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Selector2?), TypeInfoPropertyName = "NullableSelector22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEvaluatorDecisionSelectorDiscriminatorType?), TypeInfoPropertyName = "NullableDecisionEvaluatorDecisionSelectorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.OutputConfigsItem6?), TypeInfoPropertyName = "NullableOutputConfigsItem62")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEvaluatorDefinitionOutputConfigDiscriminatorType?), TypeInfoPropertyName = "NullableDecisionEvaluatorDefinitionOutputConfigDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEventType?), TypeInfoPropertyName = "NullableDecisionEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEventAction?), TypeInfoPropertyName = "NullableDecisionEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor4?), TypeInfoPropertyName = "NullableActor42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableDecisionEventActorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Questions?), TypeInfoPropertyName = "NullableQuestions2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionScoringConfigQuestionsDiscriminatorType?), TypeInfoPropertyName = "NullableDecisionScoringConfigQuestionsDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptTemplateFormat?), TypeInfoPropertyName = "NullablePromptTemplateFormat2")]
@@ -872,6 +1168,12 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionDataStateDiscriminatorType?), TypeInfoPropertyName = "NullableDecisionVersionDataStateDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.QuestionsItem2?), TypeInfoPropertyName = "NullableQuestionsItem22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionDataQuestionDiscriminatorType?), TypeInfoPropertyName = "NullableDecisionVersionDataQuestionDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor13?), TypeInfoPropertyName = "NullableActor132")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableDecisionVersionEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionTagEventType?), TypeInfoPropertyName = "NullableDecisionVersionTagEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionTagEventAction?), TypeInfoPropertyName = "NullableDecisionVersionTagEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor18?), TypeInfoPropertyName = "NullableActor182")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DecisionVersionTagEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableDecisionVersionTagEventActorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Data6?), TypeInfoPropertyName = "NullableData62")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DeleteAnnotationConfigResponseBodyDataDiscriminatorType?), TypeInfoPropertyName = "NullableDeleteAnnotationConfigResponseBodyDataDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.ToolApprovalRequested, global::Phoenix.ToolApprovalResponded>?), TypeInfoPropertyName = "NullableAnyOfToolApprovalRequestedToolApprovalResponded2")]
@@ -879,6 +1181,16 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorDefinitionResponseBodyDataDiscriminatorType?), TypeInfoPropertyName = "NullableEvaluatorDefinitionResponseBodyDataDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DataItem2?), TypeInfoPropertyName = "NullableDataItem22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorDefinitionsResponseBodyDataItemDiscriminatorType?), TypeInfoPropertyName = "NullableEvaluatorDefinitionsResponseBodyDataItemDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorEventType?), TypeInfoPropertyName = "NullableEvaluatorEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorEventAction?), TypeInfoPropertyName = "NullableEvaluatorEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor5?), TypeInfoPropertyName = "NullableActor52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableEvaluatorEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Evaluator?), TypeInfoPropertyName = "NullableEvaluator2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorEventDataEvaluatorDiscriminatorType?), TypeInfoPropertyName = "NullableEvaluatorEventDataEvaluatorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentEventType?), TypeInfoPropertyName = "NullableExperimentEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentEventAction?), TypeInfoPropertyName = "NullableExperimentEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor6?), TypeInfoPropertyName = "NullableActor62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ExperimentEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableExperimentEventActorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Data4?), TypeInfoPropertyName = "NullableData42")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetAnnotationConfigResponseBodyDataDiscriminatorType?), TypeInfoPropertyName = "NullableGetAnnotationConfigResponseBodyDataDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DataItem3?), TypeInfoPropertyName = "NullableDataItem32")]
@@ -922,6 +1234,14 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundInstanceUIContextTaskVariant1DiscriminatorKind?), TypeInfoPropertyName = "NullablePlaygroundInstanceUIContextTaskVariant1DiscriminatorKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PlaygroundUIContextTaskKind?), TypeInfoPropertyName = "NullablePlaygroundUIContextTaskKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorEvaluatorType?), TypeInfoPropertyName = "NullableProjectEvaluatorEvaluatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorEventType?), TypeInfoPropertyName = "NullableProjectEvaluatorEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorEventAction?), TypeInfoPropertyName = "NullableProjectEvaluatorEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor16?), TypeInfoPropertyName = "NullableActor162")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEvaluatorEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableProjectEvaluatorEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEventType?), TypeInfoPropertyName = "NullableProjectEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEventAction?), TypeInfoPropertyName = "NullableProjectEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor3?), TypeInfoPropertyName = "NullableActor32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ProjectEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableProjectEventActorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Thinking?), TypeInfoPropertyName = "NullableThinking2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptAnthropicInvocationParametersContentThinkingDiscriminatorType?), TypeInfoPropertyName = "NullablePromptAnthropicInvocationParametersContentThinkingDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptAnthropicOutputConfigEffort?), TypeInfoPropertyName = "NullablePromptAnthropicOutputConfigEffort2")]
@@ -930,6 +1250,10 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptAzureOpenAIInvocationParametersContentReasoningEffort?), TypeInfoPropertyName = "NullablePromptAzureOpenAIInvocationParametersContentReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptCerebrasInvocationParametersContentReasoningEffort?), TypeInfoPropertyName = "NullablePromptCerebrasInvocationParametersContentReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptDeepSeekInvocationParametersContentReasoningEffort?), TypeInfoPropertyName = "NullablePromptDeepSeekInvocationParametersContentReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptEventType?), TypeInfoPropertyName = "NullablePromptEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptEventAction?), TypeInfoPropertyName = "NullablePromptEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor?), TypeInfoPropertyName = "NullableActor2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptEventActorDiscriminatorType?), TypeInfoPropertyName = "NullablePromptEventActorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptFireworksInvocationParametersContentReasoningEffort?), TypeInfoPropertyName = "NullablePromptFireworksInvocationParametersContentReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptGoogleThinkingConfigThinkingLevel?), TypeInfoPropertyName = "NullablePromptGoogleThinkingConfigThinkingLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptGroqInvocationParametersContentReasoningEffort?), TypeInfoPropertyName = "NullablePromptGroqInvocationParametersContentReasoningEffort2")]
@@ -958,9 +1282,19 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.InvocationParameters2?), TypeInfoPropertyName = "NullableInvocationParameters22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionDataInvocationParametersDiscriminatorType?), TypeInfoPropertyName = "NullablePromptVersionDataInvocationParametersDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionDataResponseFormatVariant1DiscriminatorType?), TypeInfoPropertyName = "NullablePromptVersionDataResponseFormatVariant1DiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor10?), TypeInfoPropertyName = "NullableActor102")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionEventActorDiscriminatorType?), TypeInfoPropertyName = "NullablePromptVersionEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionTagEventType?), TypeInfoPropertyName = "NullablePromptVersionTagEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionTagEventAction?), TypeInfoPropertyName = "NullablePromptVersionTagEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor17?), TypeInfoPropertyName = "NullableActor172")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionTagEventActorDiscriminatorType?), TypeInfoPropertyName = "NullablePromptVersionTagEventActorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptXAIInvocationParametersContentReasoningEffort?), TypeInfoPropertyName = "NullablePromptXAIInvocationParametersContentReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptZAIInvocationParametersContentReasoningEffort?), TypeInfoPropertyName = "NullablePromptZAIInvocationParametersContentReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ReasoningUIPartState?), TypeInfoPropertyName = "NullableReasoningUIPartState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigEventType?), TypeInfoPropertyName = "NullableSandboxConfigEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigEventAction?), TypeInfoPropertyName = "NullableSandboxConfigEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor11?), TypeInfoPropertyName = "NullableActor112")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SandboxConfigEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableSandboxConfigEventActorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SessionAnnotationSource?), TypeInfoPropertyName = "NullableSessionAnnotationSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SessionAnnotationAnnotatorKind?), TypeInfoPropertyName = "NullableSessionAnnotationAnnotatorKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SessionAnnotationDataAnnotatorKind?), TypeInfoPropertyName = "NullableSessionAnnotationDataAnnotatorKind2")]
@@ -970,6 +1304,10 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanAnnotationAnnotatorKind?), TypeInfoPropertyName = "NullableSpanAnnotationAnnotatorKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanAnnotationDataAnnotatorKind?), TypeInfoPropertyName = "NullableSpanAnnotationDataAnnotatorKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SpanDocumentAnnotationDataAnnotatorKind?), TypeInfoPropertyName = "NullableSpanDocumentAnnotationDataAnnotatorKind2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemApiKeyEventType?), TypeInfoPropertyName = "NullableSystemApiKeyEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemApiKeyEventAction?), TypeInfoPropertyName = "NullableSystemApiKeyEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor9?), TypeInfoPropertyName = "NullableActor92")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.SystemApiKeyEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableSystemApiKeyEventActorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.TextUIPartState?), TypeInfoPropertyName = "NullableTextUIPartState2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ToolCallContentPartToolCallDiscriminatorType?), TypeInfoPropertyName = "NullableToolCallContentPartToolCallDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<bool?, int?, double?, string, object, global::System.Collections.Generic.IList<object>>?), TypeInfoPropertyName = "NullableAnyOfBooleanInt32DoubleStringObjectIListObject2")]
@@ -979,7 +1317,19 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Data7?), TypeInfoPropertyName = "NullableData72")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UpdateAnnotationConfigResponseBodyDataDiscriminatorType?), TypeInfoPropertyName = "NullableUpdateAnnotationConfigResponseBodyDataDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UpsertExperimentEvaluationRequestBodyAnnotatorKind?), TypeInfoPropertyName = "NullableUpsertExperimentEvaluationRequestBodyAnnotatorKind2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserApiKeyEventType?), TypeInfoPropertyName = "NullableUserApiKeyEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserApiKeyEventAction?), TypeInfoPropertyName = "NullableUserApiKeyEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor7?), TypeInfoPropertyName = "NullableActor72")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserApiKeyEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableUserApiKeyEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserEventType?), TypeInfoPropertyName = "NullableUserEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserEventAction?), TypeInfoPropertyName = "NullableUserEventAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor20?), TypeInfoPropertyName = "NullableActor202")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableUserEventActorDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.User?), TypeInfoPropertyName = "NullableUser2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UserEventDataUserDiscriminatorAuthMethod?), TypeInfoPropertyName = "NullableUserEventDataUserDiscriminatorAuthMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<string, int?>?), TypeInfoPropertyName = "NullableAnyOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Actor8?), TypeInfoPropertyName = "NullableActor82")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.WebhookTestEventActorDiscriminatorType?), TypeInfoPropertyName = "NullableWebhookTestEventActorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PhoenixToolCallCallbackProviderMetadataToolExecutionEnvironment?), TypeInfoPropertyName = "NullablePhoenixToolCallCallbackProviderMetadataToolExecutionEnvironment2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PhoenixToolCallProviderMetadataToolExecutionEnvironment?), TypeInfoPropertyName = "NullablePhoenixToolCallProviderMetadataToolExecutionEnvironment2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.UploadDatasetRequestAction?), TypeInfoPropertyName = "NullableUploadDatasetRequestAction2")]
@@ -1000,6 +1350,56 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetSpansOrder?), TypeInfoPropertyName = "NullableGetSpansOrder2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.GetModelProvidersModelType?), TypeInfoPropertyName = "NullableGetModelProvidersModelType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.ListProjectSessionsOrder?), TypeInfoPropertyName = "NullableListProjectSessionsOrder2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ProjectEvent, global::Phoenix.ProjectCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfProjectEventProjectCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ProjectEvent, global::Phoenix.ProjectUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfProjectEventProjectUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ProjectEvent, global::Phoenix.ProjectDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfProjectEventProjectDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetEvent, global::Phoenix.DatasetCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfDatasetEventDatasetCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetEvent, global::Phoenix.DatasetUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfDatasetEventDatasetUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetEvent, global::Phoenix.DatasetDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfDatasetEventDatasetDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetVersionEvent, global::Phoenix.DatasetVersionCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfDatasetVersionEventDatasetVersionCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ExperimentEvent, global::Phoenix.ExperimentCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfExperimentEventExperimentCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ExperimentEvent, global::Phoenix.ExperimentUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfExperimentEventExperimentUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ExperimentEvent, global::Phoenix.ExperimentDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfExperimentEventExperimentDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptEvent, global::Phoenix.PromptCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfPromptEventPromptCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptEvent, global::Phoenix.PromptUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfPromptEventPromptUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptEvent, global::Phoenix.PromptDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfPromptEventPromptDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptVersionEvent, global::Phoenix.PromptVersionCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfPromptVersionEventPromptVersionCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptVersionTagEvent, global::Phoenix.PromptVersionTagCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfPromptVersionTagEventPromptVersionTagCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptVersionTagEvent, global::Phoenix.PromptVersionTagUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfPromptVersionTagEventPromptVersionTagUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.PromptVersionTagEvent, global::Phoenix.PromptVersionTagDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfPromptVersionTagEventPromptVersionTagDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionEvent, global::Phoenix.DecisionCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfDecisionEventDecisionCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionEvent, global::Phoenix.DecisionUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfDecisionEventDecisionUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionEvent, global::Phoenix.DecisionDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfDecisionEventDecisionDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionVersionEvent, global::Phoenix.DecisionVersionCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfDecisionVersionEventDecisionVersionCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionVersionTagEvent, global::Phoenix.DecisionVersionTagCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfDecisionVersionTagEventDecisionVersionTagCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionVersionTagEvent, global::Phoenix.DecisionVersionTagUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfDecisionVersionTagEventDecisionVersionTagUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DecisionVersionTagEvent, global::Phoenix.DecisionVersionTagDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfDecisionVersionTagEventDecisionVersionTagDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.EvaluatorEvent, global::Phoenix.EvaluatorCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfEvaluatorEventEvaluatorCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.EvaluatorEvent, global::Phoenix.EvaluatorUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfEvaluatorEventEvaluatorUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.EvaluatorEvent, global::Phoenix.EvaluatorDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfEvaluatorEventEvaluatorDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ProjectEvaluatorEvent, global::Phoenix.ProjectEvaluatorCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfProjectEvaluatorEventProjectEvaluatorCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ProjectEvaluatorEvent, global::Phoenix.ProjectEvaluatorUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfProjectEvaluatorEventProjectEvaluatorUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.ProjectEvaluatorEvent, global::Phoenix.ProjectEvaluatorDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfProjectEvaluatorEventProjectEvaluatorDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetEvaluatorEvent, global::Phoenix.DatasetEvaluatorCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfDatasetEvaluatorEventDatasetEvaluatorCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetEvaluatorEvent, global::Phoenix.DatasetEvaluatorUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfDatasetEvaluatorEventDatasetEvaluatorUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.DatasetEvaluatorEvent, global::Phoenix.DatasetEvaluatorDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfDatasetEvaluatorEventDatasetEvaluatorDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.AnnotationConfigEvent, global::Phoenix.AnnotationConfigCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfAnnotationConfigEventAnnotationConfigCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.AnnotationConfigEvent, global::Phoenix.AnnotationConfigUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfAnnotationConfigEventAnnotationConfigUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.AnnotationConfigEvent, global::Phoenix.AnnotationConfigDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfAnnotationConfigEventAnnotationConfigDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.UserEvent, global::Phoenix.UserCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfUserEventUserCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.UserEvent, global::Phoenix.UserUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfUserEventUserUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.UserEvent, global::Phoenix.UserDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfUserEventUserDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.UserApiKeyEvent, global::Phoenix.UserApiKeyCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfUserApiKeyEventUserApiKeyCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.UserApiKeyEvent, global::Phoenix.UserApiKeyDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfUserApiKeyEventUserApiKeyDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.SystemApiKeyEvent, global::Phoenix.SystemApiKeyCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfSystemApiKeyEventSystemApiKeyCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.SystemApiKeyEvent, global::Phoenix.SystemApiKeyDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfSystemApiKeyEventSystemApiKeyDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.CustomModelProviderEvent, global::Phoenix.CustomModelProviderCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfCustomModelProviderEventCustomModelProviderCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.CustomModelProviderEvent, global::Phoenix.CustomModelProviderUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfCustomModelProviderEventCustomModelProviderUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.CustomModelProviderEvent, global::Phoenix.CustomModelProviderDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfCustomModelProviderEventCustomModelProviderDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.SandboxConfigEvent, global::Phoenix.SandboxConfigCreatedRequest2>?), TypeInfoPropertyName = "NullableAllOfSandboxConfigEventSandboxConfigCreatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.SandboxConfigEvent, global::Phoenix.SandboxConfigUpdatedRequest2>?), TypeInfoPropertyName = "NullableAllOfSandboxConfigEventSandboxConfigUpdatedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.SandboxConfigEvent, global::Phoenix.SandboxConfigDeletedRequest2>?), TypeInfoPropertyName = "NullableAllOfSandboxConfigEventSandboxConfigDeletedRequest22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AllOf<global::Phoenix.WebhookTestEvent, global::Phoenix.WebhookTestRequest2>?), TypeInfoPropertyName = "NullableAllOfWebhookTestEventWebhookTestRequest22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.SessionAnnotationData>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.InsertedSessionAnnotation>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.SpanDocumentAnnotationData>))]
@@ -1021,32 +1421,6 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.CodeEvaluatorVersion>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.ChatCompletionRequestMessage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<string, global::System.Collections.Generic.List<string>>))]
-    internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>>), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_198866db9addcf54")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_faea56e939e4c398")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_1873dc82871ea34e")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>), TypeInfoPropertyName = "StepStartUIPart_1023cff21bdca7d4")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_3d85a0fe326f6ee5")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>), TypeInfoPropertyName = "StepStartUIPart_bc3aa05c8ac58594")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string?>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>?), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_97ffa9ad92186672")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>?), TypeInfoPropertyName = "StepStartUIPart_70bb74bf04dc68d4")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>?), TypeInfoPropertyName = "StepStartUIPart_6cbf993acdef2ce4")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart>>), TypeInfoPropertyName = "PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart_811717ac8070147c")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PydanticAiUiVercelAiRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_d7a2cfec0a90ed64")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.AnyOf<global::Phoenix.TextUIPart, global::Phoenix.ReasoningUIPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolInputStreamingPart, global::Phoenix.ToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesToolOutputErrorPart, global::Phoenix.ToolApprovalRequestedPart, global::Phoenix.ToolApprovalRespondedPart, global::Phoenix.ToolOutputDeniedPart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolInputStreamingPart, global::Phoenix.DynamicToolInputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputAvailablePart, global::Phoenix.PhoenixDbTypesDataStreamProtocolRequestTypesDynamicToolOutputErrorPart, global::Phoenix.DynamicToolApprovalRequestedPart, global::Phoenix.DynamicToolApprovalRespondedPart, global::Phoenix.DynamicToolOutputDeniedPart, global::Phoenix.SourceUrlUIPart, global::Phoenix.SourceDocumentUIPart, global::Phoenix.FileUIPart, global::Phoenix.DataUIPart, global::Phoenix.StepStartUIPart>>), TypeInfoPropertyName = "StepStartUIPart_290b1268de5c71fc")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string?>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.OutputConfigsItem4>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.OutputConfigsVariant1Item3>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Phoenix.DecisionVersionTagData>))]
@@ -1158,6 +1532,8 @@ namespace Phoenix
                 internal static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
             options.Converters.Add(new global::Phoenix.JsonConverters.AgentModelSelectionJsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor14JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AnnotationConfigJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.Data8JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.OutputConfigsItem3JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.ChatContextJsonConverter());
@@ -1167,19 +1543,29 @@ namespace Phoenix
             options.Converters.Add(new global::Phoenix.JsonConverters.Data5JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.OutputConfigsItem4JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.OutputConfigsVariant1Item3JsonConverter());
-            options.Converters.Add(new global::Phoenix.JsonConverters.UserJsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.User2JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.Data2JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor19JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.OutputConfigsVariant1ItemJsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor15JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor2JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor12JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.Selector2JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.OutputConfigsItem6JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor4JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.QuestionsJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.StateJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.QuestionsItemJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.State2JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.QuestionsItem2JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor13JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor18JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.Data6JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.Data3JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.DataItem2JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor5JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.EvaluatorJsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor6JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.Data4JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.DataItem3JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.DataItem4JsonConverter());
@@ -1192,7 +1578,10 @@ namespace Phoenix
             options.Converters.Add(new global::Phoenix.JsonConverters.OutputConfigsVariant1Item2JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.ModelVariant1JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.TaskVariant1JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor16JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor3JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.ThinkingJsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.ActorJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.ContentVariant2ItemJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.ToolsItemJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.ToolChoiceJsonConverter());
@@ -1202,8 +1591,16 @@ namespace Phoenix
             options.Converters.Add(new global::Phoenix.JsonConverters.Template2JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.InvocationParameters2JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.ResponseFormatVariant12JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor10JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor17JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor11JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.DataItem5JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor9JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.Data7JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor7JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor20JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.UserJsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.Actor8JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.CreateEvaluatorRequestJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.PatchEvaluatorRequestJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::Phoenix.ChatCompletionTextPart>>());
@@ -1242,6 +1639,56 @@ namespace Phoenix
             options.Converters.Add(new global::Phoenix.JsonConverters.AnyOfJsonConverter<global::Phoenix.ToolApprovalRequested, global::Phoenix.ToolApprovalResponded>());
             options.Converters.Add(new global::Phoenix.JsonConverters.AnyOfJsonConverter<global::Phoenix.ToolApprovalRequested, global::Phoenix.ToolApprovalResponded>());
             options.Converters.Add(new global::Phoenix.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.ProjectEvent, global::Phoenix.ProjectCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.ProjectEvent, global::Phoenix.ProjectUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.ProjectEvent, global::Phoenix.ProjectDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DatasetEvent, global::Phoenix.DatasetCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DatasetEvent, global::Phoenix.DatasetUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DatasetEvent, global::Phoenix.DatasetDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DatasetVersionEvent, global::Phoenix.DatasetVersionCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.ExperimentEvent, global::Phoenix.ExperimentCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.ExperimentEvent, global::Phoenix.ExperimentUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.ExperimentEvent, global::Phoenix.ExperimentDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.PromptEvent, global::Phoenix.PromptCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.PromptEvent, global::Phoenix.PromptUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.PromptEvent, global::Phoenix.PromptDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.PromptVersionEvent, global::Phoenix.PromptVersionCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.PromptVersionTagEvent, global::Phoenix.PromptVersionTagCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.PromptVersionTagEvent, global::Phoenix.PromptVersionTagUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.PromptVersionTagEvent, global::Phoenix.PromptVersionTagDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DecisionEvent, global::Phoenix.DecisionCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DecisionEvent, global::Phoenix.DecisionUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DecisionEvent, global::Phoenix.DecisionDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DecisionVersionEvent, global::Phoenix.DecisionVersionCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DecisionVersionTagEvent, global::Phoenix.DecisionVersionTagCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DecisionVersionTagEvent, global::Phoenix.DecisionVersionTagUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DecisionVersionTagEvent, global::Phoenix.DecisionVersionTagDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.EvaluatorEvent, global::Phoenix.EvaluatorCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.EvaluatorEvent, global::Phoenix.EvaluatorUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.EvaluatorEvent, global::Phoenix.EvaluatorDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.ProjectEvaluatorEvent, global::Phoenix.ProjectEvaluatorCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.ProjectEvaluatorEvent, global::Phoenix.ProjectEvaluatorUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.ProjectEvaluatorEvent, global::Phoenix.ProjectEvaluatorDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DatasetEvaluatorEvent, global::Phoenix.DatasetEvaluatorCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DatasetEvaluatorEvent, global::Phoenix.DatasetEvaluatorUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.DatasetEvaluatorEvent, global::Phoenix.DatasetEvaluatorDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.AnnotationConfigEvent, global::Phoenix.AnnotationConfigCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.AnnotationConfigEvent, global::Phoenix.AnnotationConfigUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.AnnotationConfigEvent, global::Phoenix.AnnotationConfigDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.UserEvent, global::Phoenix.UserCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.UserEvent, global::Phoenix.UserUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.UserEvent, global::Phoenix.UserDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.UserApiKeyEvent, global::Phoenix.UserApiKeyCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.UserApiKeyEvent, global::Phoenix.UserApiKeyDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.SystemApiKeyEvent, global::Phoenix.SystemApiKeyCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.SystemApiKeyEvent, global::Phoenix.SystemApiKeyDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.CustomModelProviderEvent, global::Phoenix.CustomModelProviderCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.CustomModelProviderEvent, global::Phoenix.CustomModelProviderUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.CustomModelProviderEvent, global::Phoenix.CustomModelProviderDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.SandboxConfigEvent, global::Phoenix.SandboxConfigCreatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.SandboxConfigEvent, global::Phoenix.SandboxConfigUpdatedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.SandboxConfigEvent, global::Phoenix.SandboxConfigDeletedRequest2>());
+            options.Converters.Add(new global::Phoenix.JsonConverters.AllOfJsonConverter<global::Phoenix.WebhookTestEvent, global::Phoenix.WebhookTestRequest2>());
             options.Converters.Add(new global::Phoenix.JsonConverters.UnixTimestampJsonConverter());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
         }
@@ -1271,6 +1718,22 @@ namespace Phoenix
                     || typeToConvert == typeof(global::Phoenix.AgentSessionConflictErrorCode)
 
                     || typeToConvert == typeof(global::Phoenix.AgentSessionConflictErrorCode?)
+
+                    || typeToConvert == typeof(global::Phoenix.AnnotationConfigEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.AnnotationConfigEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.AnnotationConfigEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.AnnotationConfigEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.AnnotationConfigEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.AnnotationConfigEventActorDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.AnnotationConfigEventDataAnnotationConfigDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.AnnotationConfigEventDataAnnotationConfigDiscriminatorType?)
 
                     || typeToConvert == typeof(global::Phoenix.AssignAnnotationConfigToProjectResponseBodyDataDiscriminatorType)
 
@@ -1328,6 +1791,18 @@ namespace Phoenix
 
                     || typeToConvert == typeof(global::Phoenix.CustomModelProviderSdk?)
 
+                    || typeToConvert == typeof(global::Phoenix.CustomModelProviderEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.CustomModelProviderEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.CustomModelProviderEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.CustomModelProviderEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.CustomModelProviderEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.CustomModelProviderEventActorDiscriminatorType?)
+
                     || typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEvaluatorType)
 
                     || typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEvaluatorType?)
@@ -1336,6 +1811,34 @@ namespace Phoenix
 
                     || typeToConvert == typeof(global::Phoenix.DatasetEvaluatorOutputConfigsVariant1ItemDiscriminatorType?)
 
+                    || typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEventActorDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetEventActorDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetVersionEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.DatasetVersionEventActorDiscriminatorType?)
+
                     || typeToConvert == typeof(global::Phoenix.DecisionEvaluatorDecisionSelectorDiscriminatorType)
 
                     || typeToConvert == typeof(global::Phoenix.DecisionEvaluatorDecisionSelectorDiscriminatorType?)
@@ -1343,6 +1846,18 @@ namespace Phoenix
                     || typeToConvert == typeof(global::Phoenix.DecisionEvaluatorDefinitionOutputConfigDiscriminatorType)
 
                     || typeToConvert == typeof(global::Phoenix.DecisionEvaluatorDefinitionOutputConfigDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionEventActorDiscriminatorType?)
 
                     || typeToConvert == typeof(global::Phoenix.DecisionScoringConfigQuestionsDiscriminatorType)
 
@@ -1364,6 +1879,22 @@ namespace Phoenix
 
                     || typeToConvert == typeof(global::Phoenix.DecisionVersionDataQuestionDiscriminatorType?)
 
+                    || typeToConvert == typeof(global::Phoenix.DecisionVersionEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionVersionEventActorDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionVersionTagEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionVersionTagEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionVersionTagEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionVersionTagEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionVersionTagEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.DecisionVersionTagEventActorDiscriminatorType?)
+
                     || typeToConvert == typeof(global::Phoenix.DeleteAnnotationConfigResponseBodyDataDiscriminatorType)
 
                     || typeToConvert == typeof(global::Phoenix.DeleteAnnotationConfigResponseBodyDataDiscriminatorType?)
@@ -1379,6 +1910,34 @@ namespace Phoenix
                     || typeToConvert == typeof(global::Phoenix.EvaluatorDefinitionsResponseBodyDataItemDiscriminatorType)
 
                     || typeToConvert == typeof(global::Phoenix.EvaluatorDefinitionsResponseBodyDataItemDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.EvaluatorEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.EvaluatorEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.EvaluatorEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.EvaluatorEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.EvaluatorEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.EvaluatorEventActorDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.EvaluatorEventDataEvaluatorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.EvaluatorEventDataEvaluatorDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.ExperimentEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.ExperimentEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.ExperimentEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.ExperimentEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.ExperimentEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.ExperimentEventActorDiscriminatorType?)
 
                     || typeToConvert == typeof(global::Phoenix.GetAnnotationConfigResponseBodyDataDiscriminatorType)
 
@@ -1508,6 +2067,30 @@ namespace Phoenix
 
                     || typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEvaluatorType?)
 
+                    || typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEventActorDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.ProjectEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.ProjectEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.ProjectEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.ProjectEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.ProjectEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.ProjectEventActorDiscriminatorType?)
+
                     || typeToConvert == typeof(global::Phoenix.PromptAnthropicInvocationParametersContentThinkingDiscriminatorType)
 
                     || typeToConvert == typeof(global::Phoenix.PromptAnthropicInvocationParametersContentThinkingDiscriminatorType?)
@@ -1535,6 +2118,18 @@ namespace Phoenix
                     || typeToConvert == typeof(global::Phoenix.PromptDeepSeekInvocationParametersContentReasoningEffort)
 
                     || typeToConvert == typeof(global::Phoenix.PromptDeepSeekInvocationParametersContentReasoningEffort?)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptEventActorDiscriminatorType?)
 
                     || typeToConvert == typeof(global::Phoenix.PromptFireworksInvocationParametersContentReasoningEffort)
 
@@ -1620,6 +2215,22 @@ namespace Phoenix
 
                     || typeToConvert == typeof(global::Phoenix.PromptVersionDataResponseFormatVariant1DiscriminatorType?)
 
+                    || typeToConvert == typeof(global::Phoenix.PromptVersionEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptVersionEventActorDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptVersionTagEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptVersionTagEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptVersionTagEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptVersionTagEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptVersionTagEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.PromptVersionTagEventActorDiscriminatorType?)
+
                     || typeToConvert == typeof(global::Phoenix.PromptXAIInvocationParametersContentReasoningEffort)
 
                     || typeToConvert == typeof(global::Phoenix.PromptXAIInvocationParametersContentReasoningEffort?)
@@ -1631,6 +2242,18 @@ namespace Phoenix
                     || typeToConvert == typeof(global::Phoenix.ReasoningUIPartState)
 
                     || typeToConvert == typeof(global::Phoenix.ReasoningUIPartState?)
+
+                    || typeToConvert == typeof(global::Phoenix.SandboxConfigEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.SandboxConfigEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.SandboxConfigEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.SandboxConfigEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.SandboxConfigEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.SandboxConfigEventActorDiscriminatorType?)
 
                     || typeToConvert == typeof(global::Phoenix.SessionAnnotationSource)
 
@@ -1664,6 +2287,18 @@ namespace Phoenix
 
                     || typeToConvert == typeof(global::Phoenix.SpanDocumentAnnotationDataAnnotatorKind?)
 
+                    || typeToConvert == typeof(global::Phoenix.SystemApiKeyEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.SystemApiKeyEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.SystemApiKeyEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.SystemApiKeyEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.SystemApiKeyEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.SystemApiKeyEventActorDiscriminatorType?)
+
                     || typeToConvert == typeof(global::Phoenix.TextUIPartState)
 
                     || typeToConvert == typeof(global::Phoenix.TextUIPartState?)
@@ -1691,6 +2326,38 @@ namespace Phoenix
                     || typeToConvert == typeof(global::Phoenix.UpsertExperimentEvaluationRequestBodyAnnotatorKind)
 
                     || typeToConvert == typeof(global::Phoenix.UpsertExperimentEvaluationRequestBodyAnnotatorKind?)
+
+                    || typeToConvert == typeof(global::Phoenix.UserApiKeyEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.UserApiKeyEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.UserApiKeyEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.UserApiKeyEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.UserApiKeyEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.UserApiKeyEventActorDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.UserEventType)
+
+                    || typeToConvert == typeof(global::Phoenix.UserEventType?)
+
+                    || typeToConvert == typeof(global::Phoenix.UserEventAction)
+
+                    || typeToConvert == typeof(global::Phoenix.UserEventAction?)
+
+                    || typeToConvert == typeof(global::Phoenix.UserEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.UserEventActorDiscriminatorType?)
+
+                    || typeToConvert == typeof(global::Phoenix.UserEventDataUserDiscriminatorAuthMethod)
+
+                    || typeToConvert == typeof(global::Phoenix.UserEventDataUserDiscriminatorAuthMethod?)
+
+                    || typeToConvert == typeof(global::Phoenix.WebhookTestEventActorDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Phoenix.WebhookTestEventActorDiscriminatorType?)
 
                     || typeToConvert == typeof(global::Phoenix.PhoenixToolCallCallbackProviderMetadataToolExecutionEnvironment)
 
@@ -1783,6 +2450,46 @@ namespace Phoenix
                 if (typeToConvert == typeof(global::Phoenix.AgentSessionConflictErrorCode?))
                 {
                     return new global::Phoenix.JsonConverters.AgentSessionConflictErrorCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.AnnotationConfigEventType))
+                {
+                    return new global::Phoenix.JsonConverters.AnnotationConfigEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.AnnotationConfigEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.AnnotationConfigEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.AnnotationConfigEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.AnnotationConfigEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.AnnotationConfigEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.AnnotationConfigEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.AnnotationConfigEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.AnnotationConfigEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.AnnotationConfigEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.AnnotationConfigEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.AnnotationConfigEventDataAnnotationConfigDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.AnnotationConfigEventDataAnnotationConfigDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.AnnotationConfigEventDataAnnotationConfigDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.AnnotationConfigEventDataAnnotationConfigDiscriminatorTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Phoenix.AssignAnnotationConfigToProjectResponseBodyDataDiscriminatorType))
@@ -1925,6 +2632,36 @@ namespace Phoenix
                     return new global::Phoenix.JsonConverters.CustomModelProviderSdkNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Phoenix.CustomModelProviderEventType))
+                {
+                    return new global::Phoenix.JsonConverters.CustomModelProviderEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.CustomModelProviderEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.CustomModelProviderEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.CustomModelProviderEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.CustomModelProviderEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.CustomModelProviderEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.CustomModelProviderEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.CustomModelProviderEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.CustomModelProviderEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.CustomModelProviderEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.CustomModelProviderEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEvaluatorType))
                 {
                     return new global::Phoenix.JsonConverters.DatasetEvaluatorEvaluatorTypeJsonConverter();
@@ -1945,6 +2682,76 @@ namespace Phoenix
                     return new global::Phoenix.JsonConverters.DatasetEvaluatorOutputConfigsVariant1ItemDiscriminatorTypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEventType))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetEvaluatorEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetEvaluatorEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetEvaluatorEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetEvaluatorEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetEvaluatorEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetEvaluatorEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetEvaluatorEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetEventType))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetVersionEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetVersionEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DatasetVersionEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.DatasetVersionEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Phoenix.DecisionEvaluatorDecisionSelectorDiscriminatorType))
                 {
                     return new global::Phoenix.JsonConverters.DecisionEvaluatorDecisionSelectorDiscriminatorTypeJsonConverter();
@@ -1963,6 +2770,36 @@ namespace Phoenix
                 if (typeToConvert == typeof(global::Phoenix.DecisionEvaluatorDefinitionOutputConfigDiscriminatorType?))
                 {
                     return new global::Phoenix.JsonConverters.DecisionEvaluatorDefinitionOutputConfigDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionEventType))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionEventActorDiscriminatorTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Phoenix.DecisionScoringConfigQuestionsDiscriminatorType))
@@ -2015,6 +2852,46 @@ namespace Phoenix
                     return new global::Phoenix.JsonConverters.DecisionVersionDataQuestionDiscriminatorTypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Phoenix.DecisionVersionEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionVersionEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionVersionEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionVersionEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionVersionTagEventType))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionVersionTagEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionVersionTagEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionVersionTagEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionVersionTagEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionVersionTagEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionVersionTagEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionVersionTagEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionVersionTagEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionVersionTagEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.DecisionVersionTagEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.DecisionVersionTagEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Phoenix.DeleteAnnotationConfigResponseBodyDataDiscriminatorType))
                 {
                     return new global::Phoenix.JsonConverters.DeleteAnnotationConfigResponseBodyDataDiscriminatorTypeJsonConverter();
@@ -2053,6 +2930,76 @@ namespace Phoenix
                 if (typeToConvert == typeof(global::Phoenix.EvaluatorDefinitionsResponseBodyDataItemDiscriminatorType?))
                 {
                     return new global::Phoenix.JsonConverters.EvaluatorDefinitionsResponseBodyDataItemDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.EvaluatorEventType))
+                {
+                    return new global::Phoenix.JsonConverters.EvaluatorEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.EvaluatorEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.EvaluatorEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.EvaluatorEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.EvaluatorEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.EvaluatorEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.EvaluatorEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.EvaluatorEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.EvaluatorEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.EvaluatorEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.EvaluatorEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.EvaluatorEventDataEvaluatorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.EvaluatorEventDataEvaluatorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.EvaluatorEventDataEvaluatorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.EvaluatorEventDataEvaluatorDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ExperimentEventType))
+                {
+                    return new global::Phoenix.JsonConverters.ExperimentEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ExperimentEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.ExperimentEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ExperimentEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.ExperimentEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ExperimentEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.ExperimentEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ExperimentEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.ExperimentEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ExperimentEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.ExperimentEventActorDiscriminatorTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Phoenix.GetAnnotationConfigResponseBodyDataDiscriminatorType))
@@ -2375,6 +3322,66 @@ namespace Phoenix
                     return new global::Phoenix.JsonConverters.ProjectEvaluatorEvaluatorTypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEventType))
+                {
+                    return new global::Phoenix.JsonConverters.ProjectEvaluatorEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.ProjectEvaluatorEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.ProjectEvaluatorEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.ProjectEvaluatorEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.ProjectEvaluatorEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ProjectEvaluatorEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.ProjectEvaluatorEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ProjectEventType))
+                {
+                    return new global::Phoenix.JsonConverters.ProjectEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ProjectEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.ProjectEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ProjectEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.ProjectEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ProjectEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.ProjectEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ProjectEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.ProjectEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.ProjectEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.ProjectEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Phoenix.PromptAnthropicInvocationParametersContentThinkingDiscriminatorType))
                 {
                     return new global::Phoenix.JsonConverters.PromptAnthropicInvocationParametersContentThinkingDiscriminatorTypeJsonConverter();
@@ -2443,6 +3450,36 @@ namespace Phoenix
                 if (typeToConvert == typeof(global::Phoenix.PromptDeepSeekInvocationParametersContentReasoningEffort?))
                 {
                     return new global::Phoenix.JsonConverters.PromptDeepSeekInvocationParametersContentReasoningEffortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptEventType))
+                {
+                    return new global::Phoenix.JsonConverters.PromptEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.PromptEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.PromptEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.PromptEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.PromptEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.PromptEventActorDiscriminatorTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Phoenix.PromptFireworksInvocationParametersContentReasoningEffort))
@@ -2655,6 +3692,46 @@ namespace Phoenix
                     return new global::Phoenix.JsonConverters.PromptVersionDataResponseFormatVariant1DiscriminatorTypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Phoenix.PromptVersionEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.PromptVersionEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptVersionEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.PromptVersionEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptVersionTagEventType))
+                {
+                    return new global::Phoenix.JsonConverters.PromptVersionTagEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptVersionTagEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.PromptVersionTagEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptVersionTagEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.PromptVersionTagEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptVersionTagEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.PromptVersionTagEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptVersionTagEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.PromptVersionTagEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.PromptVersionTagEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.PromptVersionTagEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Phoenix.PromptXAIInvocationParametersContentReasoningEffort))
                 {
                     return new global::Phoenix.JsonConverters.PromptXAIInvocationParametersContentReasoningEffortJsonConverter();
@@ -2683,6 +3760,36 @@ namespace Phoenix
                 if (typeToConvert == typeof(global::Phoenix.ReasoningUIPartState?))
                 {
                     return new global::Phoenix.JsonConverters.ReasoningUIPartStateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SandboxConfigEventType))
+                {
+                    return new global::Phoenix.JsonConverters.SandboxConfigEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SandboxConfigEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.SandboxConfigEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SandboxConfigEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.SandboxConfigEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SandboxConfigEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.SandboxConfigEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SandboxConfigEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.SandboxConfigEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SandboxConfigEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.SandboxConfigEventActorDiscriminatorTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Phoenix.SessionAnnotationSource))
@@ -2765,6 +3872,36 @@ namespace Phoenix
                     return new global::Phoenix.JsonConverters.SpanDocumentAnnotationDataAnnotatorKindNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Phoenix.SystemApiKeyEventType))
+                {
+                    return new global::Phoenix.JsonConverters.SystemApiKeyEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SystemApiKeyEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.SystemApiKeyEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SystemApiKeyEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.SystemApiKeyEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SystemApiKeyEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.SystemApiKeyEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SystemApiKeyEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.SystemApiKeyEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.SystemApiKeyEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.SystemApiKeyEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Phoenix.TextUIPartState))
                 {
                     return new global::Phoenix.JsonConverters.TextUIPartStateJsonConverter();
@@ -2833,6 +3970,86 @@ namespace Phoenix
                 if (typeToConvert == typeof(global::Phoenix.UpsertExperimentEvaluationRequestBodyAnnotatorKind?))
                 {
                     return new global::Phoenix.JsonConverters.UpsertExperimentEvaluationRequestBodyAnnotatorKindNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserApiKeyEventType))
+                {
+                    return new global::Phoenix.JsonConverters.UserApiKeyEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserApiKeyEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.UserApiKeyEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserApiKeyEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.UserApiKeyEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserApiKeyEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.UserApiKeyEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserApiKeyEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.UserApiKeyEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserApiKeyEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.UserApiKeyEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserEventType))
+                {
+                    return new global::Phoenix.JsonConverters.UserEventTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserEventType?))
+                {
+                    return new global::Phoenix.JsonConverters.UserEventTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserEventAction))
+                {
+                    return new global::Phoenix.JsonConverters.UserEventActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserEventAction?))
+                {
+                    return new global::Phoenix.JsonConverters.UserEventActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.UserEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.UserEventActorDiscriminatorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserEventDataUserDiscriminatorAuthMethod))
+                {
+                    return new global::Phoenix.JsonConverters.UserEventDataUserDiscriminatorAuthMethodJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.UserEventDataUserDiscriminatorAuthMethod?))
+                {
+                    return new global::Phoenix.JsonConverters.UserEventDataUserDiscriminatorAuthMethodNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.WebhookTestEventActorDiscriminatorType))
+                {
+                    return new global::Phoenix.JsonConverters.WebhookTestEventActorDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Phoenix.WebhookTestEventActorDiscriminatorType?))
+                {
+                    return new global::Phoenix.JsonConverters.WebhookTestEventActorDiscriminatorTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Phoenix.PhoenixToolCallCallbackProviderMetadataToolExecutionEnvironment))

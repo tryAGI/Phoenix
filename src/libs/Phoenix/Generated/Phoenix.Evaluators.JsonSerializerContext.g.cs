@@ -105,6 +105,7 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DataItem2), TypeInfoPropertyName = "DataItem22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorDefinitionsResponseBodyDataItemDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorDefinitionsResponseBodyDataItemDiscriminatorType), TypeInfoPropertyName = "EvaluatorDefinitionsResponseBodyDataItemDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Evaluator), TypeInfoPropertyName = "Evaluator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.LLMEvaluatorPrompt))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Selector), TypeInfoPropertyName = "Selector2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.PromptVersionSelector))]
@@ -171,6 +172,7 @@ namespace Phoenix
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorDefinitionResponseBodyDataDiscriminatorType?), TypeInfoPropertyName = "NullableEvaluatorDefinitionResponseBodyDataDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.DataItem2?), TypeInfoPropertyName = "NullableDataItem22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.EvaluatorDefinitionsResponseBodyDataItemDiscriminatorType?), TypeInfoPropertyName = "NullableEvaluatorDefinitionsResponseBodyDataItemDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Evaluator?), TypeInfoPropertyName = "NullableEvaluator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.Selector?), TypeInfoPropertyName = "NullableSelector2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.LLMEvaluatorPromptSelectorDiscriminatorType?), TypeInfoPropertyName = "NullableLLMEvaluatorPromptSelectorDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Phoenix.OutputConfigsItem2?), TypeInfoPropertyName = "NullableOutputConfigsItem22")]
@@ -259,6 +261,7 @@ namespace Phoenix
             options.Converters.Add(new global::Phoenix.JsonConverters.QuestionsJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.Data3JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.DataItem2JsonConverter());
+            options.Converters.Add(new global::Phoenix.JsonConverters.EvaluatorJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.SelectorJsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.OutputConfigsItem2JsonConverter());
             options.Converters.Add(new global::Phoenix.JsonConverters.OutputConfigsVariant1Item2JsonConverter());

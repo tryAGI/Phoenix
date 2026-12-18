@@ -17,29 +17,29 @@ namespace Phoenix.JsonConverters
 
 
             var readerCopy = reader;
-            var discriminatorTypeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.CreateUserRequestBodyUserDiscriminator), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.CreateUserRequestBodyUserDiscriminator> ??
-                            throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.CreateUserRequestBodyUserDiscriminator)}");
+            var discriminatorTypeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.UserEventDataUserDiscriminator), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.UserEventDataUserDiscriminator> ??
+                            throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.UserEventDataUserDiscriminator)}");
             var discriminator = global::System.Text.Json.JsonSerializer.Deserialize(ref readerCopy, discriminatorTypeInfo);
 
-            global::Phoenix.LocalUserData? local = default;
-            if (discriminator?.AuthMethod == global::Phoenix.CreateUserRequestBodyUserDiscriminatorAuthMethod.Local)
+            global::Phoenix.LocalUser? local = default;
+            if (discriminator?.AuthMethod == global::Phoenix.UserEventDataUserDiscriminatorAuthMethod.Local)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.LocalUserData), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.LocalUserData> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.LocalUserData)}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.LocalUser), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.LocalUser> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.LocalUser)}");
                 local = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
-            global::Phoenix.OAuth2UserData? oauth2 = default;
-            if (discriminator?.AuthMethod == global::Phoenix.CreateUserRequestBodyUserDiscriminatorAuthMethod.Oauth2)
+            global::Phoenix.OAuth2User? oauth2 = default;
+            if (discriminator?.AuthMethod == global::Phoenix.UserEventDataUserDiscriminatorAuthMethod.Oauth2)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.OAuth2UserData), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.OAuth2UserData> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.OAuth2UserData)}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.OAuth2User), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.OAuth2User> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.OAuth2User)}");
                 oauth2 = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
-            global::Phoenix.LDAPUserData? ldap = default;
-            if (discriminator?.AuthMethod == global::Phoenix.CreateUserRequestBodyUserDiscriminatorAuthMethod.Ldap)
+            global::Phoenix.LDAPUser? ldap = default;
+            if (discriminator?.AuthMethod == global::Phoenix.UserEventDataUserDiscriminatorAuthMethod.Ldap)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.LDAPUserData), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.LDAPUserData> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.LDAPUserData)}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.LDAPUser), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.LDAPUser> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Phoenix.LDAPUser)}");
                 ldap = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
 
@@ -66,20 +66,20 @@ namespace Phoenix.JsonConverters
 
             if (value.IsLocal)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.LocalUserData), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.LocalUserData?> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.LocalUserData).Name}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.LocalUser), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.LocalUser?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.LocalUser).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLocal(), typeInfo);
             }
             else if (value.IsOauth2)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.OAuth2UserData), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.OAuth2UserData?> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.OAuth2UserData).Name}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.OAuth2User), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.OAuth2User?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.OAuth2User).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickOauth2(), typeInfo);
             }
             else if (value.IsLdap)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.LDAPUserData), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.LDAPUserData?> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.LDAPUserData).Name}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Phoenix.LDAPUser), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Phoenix.LDAPUser?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Phoenix.LDAPUser).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLdap(), typeInfo);
             }
         }

@@ -12,15 +12,15 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.CreateUserRequestBodyUserDiscriminatorAuthMethod? AuthMethod { get; }
+        public global::Phoenix.UserEventDataUserDiscriminatorAuthMethod? AuthMethod { get; }
 
         /// <summary>
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        public global::Phoenix.LocalUserData? Local { get; init; }
+        public global::Phoenix.LocalUser? Local { get; init; }
 #else
-        public global::Phoenix.LocalUserData? Local { get; }
+        public global::Phoenix.LocalUser? Local { get; }
 #endif
 
         /// <summary>
@@ -38,7 +38,7 @@ namespace Phoenix
 #if NET6_0_OR_GREATER
             [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
 #endif
-            out global::Phoenix.LocalUserData? value)
+            out global::Phoenix.LocalUser? value)
         {
             value = Local;
             return IsLocal;
@@ -47,7 +47,7 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LocalUserData PickLocal() => Local is { } value
+        public global::Phoenix.LocalUser PickLocal() => Local is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'Local' but the value was {ToString()}.");
 
@@ -55,9 +55,9 @@ namespace Phoenix
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        public global::Phoenix.OAuth2UserData? Oauth2 { get; init; }
+        public global::Phoenix.OAuth2User? Oauth2 { get; init; }
 #else
-        public global::Phoenix.OAuth2UserData? Oauth2 { get; }
+        public global::Phoenix.OAuth2User? Oauth2 { get; }
 #endif
 
         /// <summary>
@@ -75,7 +75,7 @@ namespace Phoenix
 #if NET6_0_OR_GREATER
             [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
 #endif
-            out global::Phoenix.OAuth2UserData? value)
+            out global::Phoenix.OAuth2User? value)
         {
             value = Oauth2;
             return IsOauth2;
@@ -84,7 +84,7 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.OAuth2UserData PickOauth2() => Oauth2 is { } value
+        public global::Phoenix.OAuth2User PickOauth2() => Oauth2 is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'Oauth2' but the value was {ToString()}.");
 
@@ -92,9 +92,9 @@ namespace Phoenix
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        public global::Phoenix.LDAPUserData? Ldap { get; init; }
+        public global::Phoenix.LDAPUser? Ldap { get; init; }
 #else
-        public global::Phoenix.LDAPUserData? Ldap { get; }
+        public global::Phoenix.LDAPUser? Ldap { get; }
 #endif
 
         /// <summary>
@@ -112,7 +112,7 @@ namespace Phoenix
 #if NET6_0_OR_GREATER
             [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
 #endif
-            out global::Phoenix.LDAPUserData? value)
+            out global::Phoenix.LDAPUser? value)
         {
             value = Ldap;
             return IsLdap;
@@ -121,23 +121,23 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public global::Phoenix.LDAPUserData PickLdap() => Ldap is { } value
+        public global::Phoenix.LDAPUser PickLdap() => Ldap is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'Ldap' but the value was {ToString()}.");
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator User(global::Phoenix.LocalUserData value) => new User((global::Phoenix.LocalUserData?)value);
+        public static implicit operator User(global::Phoenix.LocalUser value) => new User((global::Phoenix.LocalUser?)value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator global::Phoenix.LocalUserData?(User @this) => @this.Local;
+        public static implicit operator global::Phoenix.LocalUser?(User @this) => @this.Local;
 
         /// <summary>
         ///
         /// </summary>
-        public User(global::Phoenix.LocalUserData? value)
+        public User(global::Phoenix.LocalUser? value)
         {
             Local = value;
         }
@@ -145,22 +145,22 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public static User FromLocal(global::Phoenix.LocalUserData? value) => new User(value);
+        public static User FromLocal(global::Phoenix.LocalUser? value) => new User(value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator User(global::Phoenix.OAuth2UserData value) => new User((global::Phoenix.OAuth2UserData?)value);
+        public static implicit operator User(global::Phoenix.OAuth2User value) => new User((global::Phoenix.OAuth2User?)value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator global::Phoenix.OAuth2UserData?(User @this) => @this.Oauth2;
+        public static implicit operator global::Phoenix.OAuth2User?(User @this) => @this.Oauth2;
 
         /// <summary>
         ///
         /// </summary>
-        public User(global::Phoenix.OAuth2UserData? value)
+        public User(global::Phoenix.OAuth2User? value)
         {
             Oauth2 = value;
         }
@@ -168,22 +168,22 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public static User FromOauth2(global::Phoenix.OAuth2UserData? value) => new User(value);
+        public static User FromOauth2(global::Phoenix.OAuth2User? value) => new User(value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator User(global::Phoenix.LDAPUserData value) => new User((global::Phoenix.LDAPUserData?)value);
+        public static implicit operator User(global::Phoenix.LDAPUser value) => new User((global::Phoenix.LDAPUser?)value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator global::Phoenix.LDAPUserData?(User @this) => @this.Ldap;
+        public static implicit operator global::Phoenix.LDAPUser?(User @this) => @this.Ldap;
 
         /// <summary>
         ///
         /// </summary>
-        public User(global::Phoenix.LDAPUserData? value)
+        public User(global::Phoenix.LDAPUser? value)
         {
             Ldap = value;
         }
@@ -191,16 +191,16 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
-        public static User FromLdap(global::Phoenix.LDAPUserData? value) => new User(value);
+        public static User FromLdap(global::Phoenix.LDAPUser? value) => new User(value);
 
         /// <summary>
         ///
         /// </summary>
         public User(
-            global::Phoenix.CreateUserRequestBodyUserDiscriminatorAuthMethod? authMethod,
-            global::Phoenix.LocalUserData? local,
-            global::Phoenix.OAuth2UserData? oauth2,
-            global::Phoenix.LDAPUserData? ldap
+            global::Phoenix.UserEventDataUserDiscriminatorAuthMethod? authMethod,
+            global::Phoenix.LocalUser? local,
+            global::Phoenix.OAuth2User? oauth2,
+            global::Phoenix.LDAPUser? ldap
             )
         {
             AuthMethod = authMethod;
@@ -240,9 +240,9 @@ namespace Phoenix
         ///
         /// </summary>
         public TResult? Match<TResult>(
-            global::System.Func<global::Phoenix.LocalUserData, TResult>? local = null,
-            global::System.Func<global::Phoenix.OAuth2UserData, TResult>? oauth2 = null,
-            global::System.Func<global::Phoenix.LDAPUserData, TResult>? ldap = null,
+            global::System.Func<global::Phoenix.LocalUser, TResult>? local = null,
+            global::System.Func<global::Phoenix.OAuth2User, TResult>? oauth2 = null,
+            global::System.Func<global::Phoenix.LDAPUser, TResult>? ldap = null,
             bool validate = true)
         {
             if (validate)
@@ -270,11 +270,11 @@ namespace Phoenix
         ///
         /// </summary>
         public void Match(
-            global::System.Action<global::Phoenix.LocalUserData>? local = null,
+            global::System.Action<global::Phoenix.LocalUser>? local = null,
 
-            global::System.Action<global::Phoenix.OAuth2UserData>? oauth2 = null,
+            global::System.Action<global::Phoenix.OAuth2User>? oauth2 = null,
 
-            global::System.Action<global::Phoenix.LDAPUserData>? ldap = null,
+            global::System.Action<global::Phoenix.LDAPUser>? ldap = null,
             bool validate = true)
         {
             if (validate)
@@ -300,9 +300,9 @@ namespace Phoenix
         ///
         /// </summary>
         public void Switch(
-            global::System.Action<global::Phoenix.LocalUserData>? local = null,
-            global::System.Action<global::Phoenix.OAuth2UserData>? oauth2 = null,
-            global::System.Action<global::Phoenix.LDAPUserData>? ldap = null,
+            global::System.Action<global::Phoenix.LocalUser>? local = null,
+            global::System.Action<global::Phoenix.OAuth2User>? oauth2 = null,
+            global::System.Action<global::Phoenix.LDAPUser>? ldap = null,
             bool validate = true)
         {
             if (validate)
@@ -332,11 +332,11 @@ namespace Phoenix
             var fields = new object?[]
             {
                 Local,
-                typeof(global::Phoenix.LocalUserData),
+                typeof(global::Phoenix.LocalUser),
                 Oauth2,
-                typeof(global::Phoenix.OAuth2UserData),
+                typeof(global::Phoenix.OAuth2User),
                 Ldap,
-                typeof(global::Phoenix.LDAPUserData),
+                typeof(global::Phoenix.LDAPUser),
             };
             const int offset = unchecked((int)2166136261);
             const int prime = 16777619;
@@ -353,9 +353,9 @@ namespace Phoenix
         public bool Equals(User other)
         {
             return
-                global::System.Collections.Generic.EqualityComparer<global::Phoenix.LocalUserData?>.Default.Equals(Local, other.Local) &&
-                global::System.Collections.Generic.EqualityComparer<global::Phoenix.OAuth2UserData?>.Default.Equals(Oauth2, other.Oauth2) &&
-                global::System.Collections.Generic.EqualityComparer<global::Phoenix.LDAPUserData?>.Default.Equals(Ldap, other.Ldap)
+                global::System.Collections.Generic.EqualityComparer<global::Phoenix.LocalUser?>.Default.Equals(Local, other.Local) &&
+                global::System.Collections.Generic.EqualityComparer<global::Phoenix.OAuth2User?>.Default.Equals(Oauth2, other.Oauth2) &&
+                global::System.Collections.Generic.EqualityComparer<global::Phoenix.LDAPUser?>.Default.Equals(Ldap, other.Ldap)
                 ;
         }
 

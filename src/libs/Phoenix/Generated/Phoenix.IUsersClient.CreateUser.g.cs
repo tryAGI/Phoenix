@@ -42,7 +42,7 @@ namespace Phoenix
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
         global::System.Threading.Tasks.Task<global::Phoenix.CreateUserResponseBody> CreateUserAsync(
-            global::Phoenix.User user,
+            global::Phoenix.User2 user,
             bool? sendWelcomeEmail = default,
             global::Phoenix.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
