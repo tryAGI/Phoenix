@@ -29,14 +29,14 @@ namespace Phoenix
         public string? Description { get; set; }
 
         /// <summary>
-        /// The prompt version to run. Create the prompt and its version through the prompts API first.
+        /// The prompt version to run. Create the prompt and its version through the prompts API first. It must define a function tool named after each output config, with a tool_choice that lets the model call all of them, such as 'one_or_more'; otherwise the create is refused with 422.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("prompt")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::Phoenix.LLMEvaluatorPromptInput Prompt { get; set; }
 
         /// <summary>
-        ///
+        /// The outputs the evaluator scores. The model answers each one by calling the prompt's function tool of the same name with one of the output's labels.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("output_configs")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -61,9 +61,11 @@ namespace Phoenix
         /// Unique among evaluators.
         /// </param>
         /// <param name="prompt">
-        /// The prompt version to run. Create the prompt and its version through the prompts API first.
+        /// The prompt version to run. Create the prompt and its version through the prompts API first. It must define a function tool named after each output config, with a tool_choice that lets the model call all of them, such as 'one_or_more'; otherwise the create is refused with 422.
         /// </param>
-        /// <param name="outputConfigs"></param>
+        /// <param name="outputConfigs">
+        /// The outputs the evaluator scores. The model answers each one by calling the prompt's function tool of the same name with one of the output's labels.
+        /// </param>
         /// <param name="description"></param>
         /// <param name="inputSchema">
         /// Describes the evaluator's inputs, in the shape input_schema is returned. Only each property's description is stored; the inputs themselves come from the prompt's variables or the code's parameters, and describing one they do not declare is refused with 422.
