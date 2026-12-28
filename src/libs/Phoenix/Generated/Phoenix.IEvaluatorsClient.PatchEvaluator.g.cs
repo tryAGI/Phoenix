@@ -8,7 +8,10 @@ namespace Phoenix
         /// Patch Evaluator<br/>
         /// Edit a definition; the change applies to every binding that references it.<br/>
         /// Omitted fields keep their values. Code is appended through the versions endpoint and<br/>
-        /// prompt content through the prompts API; this route only moves pointers to them.
+        /// prompt content through the prompts API; this route only moves pointers to them.<br/>
+        /// A patch to an LLM evaluator's prompt or output configs is checked as a create is: the<br/>
+        /// prompt version must define a function tool for each output config, or the patch is<br/>
+        /// refused with 422 `invalid_argument` and nothing changes.
         /// </summary>
         /// <param name="evaluatorId"></param>
         /// <param name="request"></param>
@@ -25,7 +28,10 @@ namespace Phoenix
         /// Patch Evaluator<br/>
         /// Edit a definition; the change applies to every binding that references it.<br/>
         /// Omitted fields keep their values. Code is appended through the versions endpoint and<br/>
-        /// prompt content through the prompts API; this route only moves pointers to them.
+        /// prompt content through the prompts API; this route only moves pointers to them.<br/>
+        /// A patch to an LLM evaluator's prompt or output configs is checked as a create is: the<br/>
+        /// prompt version must define a function tool for each output config, or the patch is<br/>
+        /// refused with 422 `invalid_argument` and nothing changes.
         /// </summary>
         /// <param name="evaluatorId"></param>
         /// <param name="request"></param>
@@ -42,7 +48,10 @@ namespace Phoenix
         /// Patch Evaluator<br/>
         /// Edit a definition; the change applies to every binding that references it.<br/>
         /// Omitted fields keep their values. Code is appended through the versions endpoint and<br/>
-        /// prompt content through the prompts API; this route only moves pointers to them.
+        /// prompt content through the prompts API; this route only moves pointers to them.<br/>
+        /// A patch to an LLM evaluator's prompt or output configs is checked as a create is: the<br/>
+        /// prompt version must define a function tool for each output config, or the patch is<br/>
+        /// refused with 422 `invalid_argument` and nothing changes.
         /// </summary>
         /// <param name="evaluatorId"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
