@@ -63,6 +63,10 @@ namespace Phoenix
         /// <summary>
         ///
         /// </summary>
+        Openrouter,
+        /// <summary>
+        ///
+        /// </summary>
         Perplexity,
         /// <summary>
         ///
@@ -107,6 +111,7 @@ namespace Phoenix
                 ModelProvider.Moonshot => "MOONSHOT",
                 ModelProvider.Ollama => "OLLAMA",
                 ModelProvider.Openai => "OPENAI",
+                ModelProvider.Openrouter => "OPENROUTER",
                 ModelProvider.Perplexity => "PERPLEXITY",
                 ModelProvider.Together => "TOGETHER",
                 ModelProvider.Typesafe => "TYPESAFE",
@@ -135,6 +140,7 @@ namespace Phoenix
                 "MOONSHOT" => ModelProvider.Moonshot,
                 "OLLAMA" => ModelProvider.Ollama,
                 "OPENAI" => ModelProvider.Openai,
+                "OPENROUTER" => ModelProvider.Openrouter,
                 "PERPLEXITY" => ModelProvider.Perplexity,
                 "TOGETHER" => ModelProvider.Together,
                 "TYPESAFE" => ModelProvider.Typesafe,
